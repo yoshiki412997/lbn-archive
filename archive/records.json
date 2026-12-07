@@ -277,7 +277,8 @@
     },
     "issue": 6,
     "queued": "2026-12-07T15:45:18Z",
-    "status": "pending"
+    "reviewer": "yoshiki412997",
+    "status": "rejected"
   },
   "972e06651db29776f00f28c472c06d23": {
     "article": {
@@ -364,7 +365,8 @@
     },
     "issue": 7,
     "queued": "2026-12-07T15:45:19Z",
-    "status": "pending"
+    "reviewer": "yoshiki412997",
+    "status": "published"
   },
   "cc1455e58f1d20de5cf98516ac38d8ed": {
     "article": {
