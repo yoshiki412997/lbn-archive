@@ -19,7 +19,8 @@
     },
     "issue": 1,
     "queued": "2026-12-07T15:45:13Z",
-    "status": "pending"
+    "reviewer": "yoshiki412997",
+    "status": "rejected"
   },
   "054d3cb07989a551694b446ec96cf58a": {
     "article": {
@@ -95,7 +96,8 @@
     },
     "issue": 2,
     "queued": "2026-12-07T15:45:14Z",
-    "status": "pending"
+    "reviewer": "yoshiki412997",
+    "status": "rejected"
   },
   "0fd7ef48cfb236490d22e29489e69c09": {
     "article": {
@@ -169,7 +171,8 @@
     },
     "issue": 3,
     "queued": "2026-12-07T15:45:15Z",
-    "status": "pending"
+    "reviewer": "yoshiki412997",
+    "status": "rejected"
   },
   "595aca502eaacb9d5ae6b1f5efdb85d6": {
     "article": {
@@ -205,7 +208,8 @@
     },
     "issue": 4,
     "queued": "2026-12-07T15:45:16Z",
-    "status": "pending"
+    "reviewer": "yoshiki412997",
+    "status": "rejected"
   },
   "70c391fdec7d9897f0af4f624de2ac3a": {
     "article": {
@@ -257,7 +261,8 @@
     },
     "issue": 5,
     "queued": "2026-12-07T15:45:17Z",
-    "status": "pending"
+    "reviewer": "yoshiki412997",
+    "status": "rejected"
   },
   "92fb6d3aa3fa2a3f24e7d9a5694733e0": {
     "article": {
