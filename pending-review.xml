@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>LBN · Pending Review</title>
+    <link>https://github.com/yoshiki412997/lbn-archive/issues?q=is%3Aissue+is%3Aopen+label%3A%22lbn+pending+review%22</link>
+    <description>《La bola negra》待审核的公开文章。每条附 GitHub 审核入口及原文。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://yoshiki412997.github.io/lbn-archive/pending-review.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

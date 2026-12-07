@@ -10,6 +10,7 @@
       <outline text="LBN · 03 · Música y cuerpo" title="LBN · 03 · Música y cuerpo" type="rss" xmlUrl="https://yoshiki412997.github.io/lbn-archive/musica-y-cuerpo.xml" htmlUrl="https://yoshiki412997.github.io/lbn-archive/#musica-y-cuerpo" />
       <outline text="LBN · 04 · Fotografía y arte" title="LBN · 04 · Fotografía y arte" type="rss" xmlUrl="https://yoshiki412997.github.io/lbn-archive/fotografia-y-arte.xml" htmlUrl="https://yoshiki412997.github.io/lbn-archive/#fotografia-y-arte" />
       <outline text="LBN · 05 · Producción" title="LBN · 05 · Producción" type="rss" xmlUrl="https://yoshiki412997.github.io/lbn-archive/produccion.xml" htmlUrl="https://yoshiki412997.github.io/lbn-archive/#produccion" />
+      <outline text="LBN · Pending Review" title="LBN · Pending Review" type="rss" xmlUrl="https://yoshiki412997.github.io/lbn-archive/pending-review.xml" htmlUrl="https://github.com/yoshiki412997/lbn-archive/issues?q=is%3Aissue+is%3Aopen+label%3A%22lbn+pending+review%22" />
     </outline>
   </body>
 </opml>
