@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>LBN · Creative Research</title>
+  </head>
+  <body>
+    <outline text="LBN · Creative Research" title="LBN · Creative Research">
+      <outline text="LBN · 01 · Dirección y guion" title="LBN · 01 · Dirección y guion" type="rss" xmlUrl="https://yoshiki412997.github.io/lbn-archive/direccion-y-guion.xml" htmlUrl="https://yoshiki412997.github.io/lbn-archive/#direccion-y-guion" />
+      <outline text="LBN · 02 · Reparto" title="LBN · 02 · Reparto" type="rss" xmlUrl="https://yoshiki412997.github.io/lbn-archive/reparto.xml" htmlUrl="https://yoshiki412997.github.io/lbn-archive/#reparto" />
+      <outline text="LBN · 03 · Música y cuerpo" title="LBN · 03 · Música y cuerpo" type="rss" xmlUrl="https://yoshiki412997.github.io/lbn-archive/musica-y-cuerpo.xml" htmlUrl="https://yoshiki412997.github.io/lbn-archive/#musica-y-cuerpo" />
+      <outline text="LBN · 04 · Fotografía y arte" title="LBN · 04 · Fotografía y arte" type="rss" xmlUrl="https://yoshiki412997.github.io/lbn-archive/fotografia-y-arte.xml" htmlUrl="https://yoshiki412997.github.io/lbn-archive/#fotografia-y-arte" />
+      <outline text="LBN · 05 · Producción" title="LBN · 05 · Producción" type="rss" xmlUrl="https://yoshiki412997.github.io/lbn-archive/produccion.xml" htmlUrl="https://yoshiki412997.github.io/lbn-archive/#produccion" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>LBN · 04 · Fotografía y arte</title>
+    <link>https://yoshiki412997.github.io/lbn-archive/#fotografia-y-arte</link>
+    <description>《La bola negra》精选历史资料｜摄影与美术</description>
+    <language>zh-CN</language>
+    <atom:link href="https://yoshiki412997.github.io/lbn-archive/fotografia-y-arte.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What's on Netflix · 35mm 胶片视觉</title>
+      <link>https://www.whats-on-netflix.com/interviews/la-bola-negra-netflix-gris-jordana-interview/</link>
+      <description>Gris Jordana 谈 35 毫米胶片摄影与影片色彩。</description>
+      <category>Fotografía y arte</category>
+      <guid isPermaLink="true">https://www.whats-on-netflix.com/interviews/la-bola-negra-netflix-gris-jordana-interview/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Esquire · Granada 的王家卫式视觉</title>
+      <link>https://www.esquire.com/es/actualidad/cine/a73820419/la-bola-negra-gris-jordana-directora-fotografia-los-javis-entrevista/</link>
+      <description>摄影指导 Gris Jordana 谈格拉纳达段落的影像风格与视觉参考。</description>
+      <category>Fotografía y arte</category>
+      <guid isPermaLink="true">https://www.esquire.com/es/actualidad/cine/a73820419/la-bola-negra-gris-jordana-directora-fotografia-los-javis-entrevista/</guid>
+    </item>
+    <item>
+      <title>Esquire · San Sebastián 雕像与美术</title>
+      <link>https://www.esquire.com/es/actualidad/cine/a73851439/roger-belles-director-arte-la-bola-negra-los-javis-entrevista/</link>
+      <description>美术指导 Roger Bellés 谈场景设计及圣塞巴斯蒂安雕像。</description>
+      <category>Fotografía y arte</category>
+      <guid isPermaLink="true">https://www.esquire.com/es/actualidad/cine/a73851439/roger-belles-director-arte-la-bola-negra-los-javis-entrevista/</guid>
+    </item>
+    <item>
+      <title>Esquire · 服装与 Penélope Cruz</title>
+      <link>https://www.esquire.com/es/actualidad/cine/a73869776/ana-lopez-cobos-directora-vestuario-la-bola-negra-los-javis-entrevista/</link>
+      <description>服装设计师 Ana López Cobos 谈 Penélope Cruz 的造型与服装。</description>
+      <category>Fotografía y arte</category>
+      <guid isPermaLink="true">https://www.esquire.com/es/actualidad/cine/a73869776/ana-lopez-cobos-directora-vestuario-la-bola-negra-los-javis-entrevista/</guid>
+    </item>
+  </channel>
+</rss>

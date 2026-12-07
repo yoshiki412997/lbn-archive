@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>LBN · 03 · Música y cuerpo</title>
+    <link>https://yoshiki412997.github.io/lbn-archive/#musica-y-cuerpo</link>
+    <description>《La bola negra》精选历史资料｜音乐与身体</description>
+    <language>zh-CN</language>
+    <atom:link href="https://yoshiki412997.github.io/lbn-archive/musica-y-cuerpo.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Infobae · Seguiriya 与情感宣泄</title>
+      <link>https://www.infobae.com/espana/cultura/2026/10/28/maria-terremoto-la-cantaora-que-da-voz-a-la-mejor-escena-de-la-bola-negra-es-un-momento-de-catarsis-de-pena-de-dolor-y-de-angustia-en-el-rodaje-se-respiraba-magia/</link>
+      <description>歌手 María Terremoto 谈 seguiriya 在酒吧段落中如何表达情绪。</description>
+      <category>Música y cuerpo</category>
+      <guid isPermaLink="true">https://www.infobae.com/espana/cultura/2026/10/28/maria-terremoto-la-cantaora-que-da-voz-a-la-mejor-escena-de-la-bola-negra-es-un-momento-de-catarsis-de-pena-de-dolor-y-de-angustia-en-el-rodaje-se-respiraba-magia/</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>elDiario.es · 从 Rosalía 到 LBN 的配乐</title>
+      <link>https://www.eldiario.es/cultura/musica/raul-refree-producir-rosalia-poner-musica-bola-negra-exagera-figura-artista-si-tuviera-conexion-dios_128_13590339.html</link>
+      <description>作曲家 Raül Refree 谈与 Rosalía 的合作及本片的配乐。</description>
+      <category>Música y cuerpo</category>
+      <guid isPermaLink="true">https://www.eldiario.es/cultura/musica/raul-refree-producir-rosalia-poner-musica-bola-negra-exagera-figura-artista-si-tuviera-conexion-dios_128_13590339.html</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>LOS40 · Seguiriya de los valientes 的诞生</title>
+      <link>https://los40.com/2026/10/18/la-historia-detras-de-seguiriya-de-los-valientes-de-la-bola-negra-se-creo-en-la-bilblioteca-de-los-javis/</link>
+      <description>María Terremoto 回顾歌曲《Seguiriya de los valientes》的创作。</description>
+      <category>Música y cuerpo</category>
+      <guid isPermaLink="true">https://los40.com/2026/10/18/la-historia-detras-de-seguiriya-de-los-valientes-de-la-bola-negra-se-creo-en-la-bilblioteca-de-los-javis/</guid>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Atresmedia · 官方原声带公告</title>
+      <link>https://www.atresmedia.com/prensa/notas/cine/bola-negra-publica-banda-sonora-original_202610166ad1f209fb06971aad049863.html</link>
+      <description>Atresmedia 公布的电影原声带与曲目信息。</description>
+      <category>Música y cuerpo</category>
+      <guid isPermaLink="true">https://www.atresmedia.com/prensa/notas/cine/bola-negra-publica-banda-sonora-original_202610166ad1f209fb06971aad049863.html</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Público · 被规训的身体与舞蹈</title>
+      <link>https://www.publico.es/culturas/cine-tv/cuerpos-personajes-bola-negra-atravesados-podian.html</link>
+      <description>动作指导 Belén Martí Lluch 谈舞蹈、身体与 Carlos 的动作设计。</description>
+      <category>Música y cuerpo</category>
+      <guid isPermaLink="true">https://www.publico.es/culturas/cine-tv/cuerpos-personajes-bola-negra-atravesados-podian.html</guid>
+    </item>
+    <item>
+      <title>Shangay · 读剧本时就知道这会是好电影</title>
+      <link>https://shangay.com/cultura/raul-refree-bola-negra-banda-sonora-entrevista/</link>
+      <description>Raül Refree 谈初读剧本的印象及为影片配乐的经历。</description>
+      <category>Música y cuerpo</category>
+      <guid isPermaLink="true">https://shangay.com/cultura/raul-refree-bola-negra-banda-sonora-entrevista/</guid>
+    </item>
+    <item>
+      <title>Esquire · Flamenco 与 Lorca</title>
+      <link>https://www.esquire.com/es/actualidad/musica/a73666009/maria-terremoto-la-bola-negra-disco-manifiesto-bienal-sevilla/</link>
+      <description>María Terremoto 谈弗拉门戈传统、Lorca 与自己的创作。</description>
+      <category>Música y cuerpo</category>
+      <guid isPermaLink="true">https://www.esquire.com/es/actualidad/musica/a73666009/maria-terremoto-la-bola-negra-disco-manifiesto-bienal-sevilla/</guid>
+    </item>
+  </channel>
+</rss>
