@@ -472,6 +472,7 @@
     },
     "issue": 8,
     "queued": "2026-12-07T15:45:19Z",
-    "status": "pending"
+    "reviewer": "yoshiki412997",
+    "status": "published"
   }
 }
