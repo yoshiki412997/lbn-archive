@@ -1,0 +1,93 @@
+name: LBN archive and Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 0,12 * * *'
+  workflow_dispatch:
+    inputs:
+      discover:
+        description: Search for new articles as part of this run
+        type: boolean
+        default: false
+  issues:
+    types: [labeled, unlabeled, reopened]
+
+permissions: {}
+
+concurrency:
+  group: lbn-archive-main
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: >-
+      github.repository == 'yoshiki412997/lbn-archive' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'issues' ||
+       (github.event.issue.user.id == 41898282 &&
+        (github.event.action == 'reopened' ||
+         contains(fromJSON('["approved","rejected","duplicate"]'), github.event.label.name) ||
+         startsWith(github.event.label.name, 'category: '))))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+      pages: read
+    env:
+      LBN_AUTHORIZED_REVIEWERS: ${{ vars.LBN_AUTHORIZED_REVIEWERS }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test archive fixtures
+        run: python3 -m unittest discover -s tests -v
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Reconcile decisions, discover articles, and sync review issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_DISCOVERY: ${{ github.event_name == 'schedule' || inputs.discover == true }}
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          save_archive() {
+            git add -- archive/records.json index.html direccion-y-guion.xml reparto.xml musica-y-cuerpo.xml fotografia-y-arte.xml produccion.xml pending-review.xml
+            if ! git diff --cached --quiet; then
+              git commit -m "$1"
+              git push origin HEAD:refs/heads/main
+            fi
+          }
+          if [[ "$RUN_DISCOVERY" == 'true' ]]; then
+            python3 -m archive update --discover
+          else
+            python3 -m archive update
+          fi
+          save_archive 'Update research archive records'
+          python3 -m archive sync
+          save_archive 'Sync public article review queue'
+          python3 -m archive close
+          save_archive 'Record closed review issues'
+          python3 -m archive stage
+      - name: Upload public site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy public site
+        id: deployment
+        uses: actions/deploy-pages@v4
