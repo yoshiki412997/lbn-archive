@@ -212,6 +212,42 @@
     "queued": "2026-12-08T01:43:14Z",
     "status": "pending"
   },
+  "234a3b660725e43dee59d36efdcd0fec": {
+    "article": {
+      "aliases": [
+        "234a3b660725e43dee59d36efdcd0fec"
+      ],
+      "category": "reparto",
+      "people": [
+        "Alberto Conejero",
+        "Carlos González"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "GQ España",
+      "title": "Carlos González: “Después de rodar La bola negra tuve una época de mucha tristeza”",
+      "url": "https://www.revistagq.com/articulo/carlos-gonzalez-la-bola-negra-entrevista"
+    },
+    "status": "pending"
+  },
+  "2684dead6c75be0ea25b97f599ceed2e": {
+    "article": {
+      "aliases": [
+        "2684dead6c75be0ea25b97f599ceed2e"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mundo Deportivo",
+      "title": "'La bola negra' dará la bienvenida al 2027 con su esperado estreno en Movistar Plus",
+      "url": "https://www.mundodeportivo.com/elotromundo/television/20261208/1004260558/bola-negra-dara-bienvenida-2027-esperado-estreno-movistar-plus-tvp-dct.html"
+    },
+    "status": "pending"
+  },
   "285650129aa007f94f38778b20e5e2a9": {
     "article": {
       "aliases": [
@@ -232,6 +268,21 @@
     "issue": 12,
     "queued": "2026-12-08T01:43:15Z",
     "status": "pending"
+  },
+  "28d1e916b6847b30e74dac56aa10b598": {
+    "article": {
+      "aliases": [
+        "28d1e916b6847b30e74dac56aa10b598"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-08T05:55:00+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "EL PAÍS",
+      "title": "‘La bola negra’ triunfa en Hollywood con siete nominaciones a los Globos de Oro 2027",
+      "url": "https://elpais.com/expres/2026-12-08/la-bola-negra-triunfa-en-hollywood-con-siete-nominaciones-a-los-globos-de-oro-2027.html"
+    },
+    "status": "excluded"
   },
   "2a5384f79a537f94c3410cb8ffbbdda5": {
     "article": {
@@ -270,6 +321,23 @@
       "url": "https://cronicaglobal.elespanol.com/creacion/20261207/raul-refree-globos-oro-fotografia-gris-jordana/1003742818541_0.html"
     },
     "status": "excluded"
+  },
+  "35b0828b1175cf67749747115b10a163": {
+    "article": {
+      "aliases": [
+        "35b0828b1175cf67749747115b10a163"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mundo Deportivo",
+      "title": "Victoria Luengo, actriz, sobre 'La bola negra': \"No siento envidia. Lo que sí pienso es que deben estar agotados. La película está muy bien rodada y la fotografía es ...",
+      "url": "https://www.mundodeportivo.com/elotromundo/television/20261208/1004260501/victoria-luengo-actriz-sobre-bola-negra-no-siento-envidia-pienso-deben-agotados-pelicula-esta-rodada-fotografia-preciosa-ojala-traigan-espana-todos-oscar-merecen-dct.html"
+    },
+    "status": "pending"
   },
   "3933802e2ab9d470e5cfb741fde9ea31": {
     "article": {
@@ -801,6 +869,23 @@
       "url": "https://www.abc.es/play/cine/noticias/bola-negra-fecha-estreno-espana-podra-ver-20261207131438-nt.html"
     },
     "status": "excluded"
+  },
+  "f8df96153b00f4459f0cbd9accbc29ad": {
+    "article": {
+      "aliases": [
+        "f8df96153b00f4459f0cbd9accbc29ad"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "MARCA",
+      "title": "'La Bola Negra' casi se queda fuera de Cannes: el contratiempo que puso en jaque a Los Javis",
+      "url": "https://www.marca.com/tiramillas/cine/2026/12/07/bola-negra-queda-fuera-cannes-contratiempo-puso-jaque-javis.html"
+    },
+    "status": "pending"
   },
   "f94fef94fb7f669ba50af63babcfa32c": {
     "article": {
