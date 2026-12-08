@@ -1,4 +1,21 @@
 {
+  "02504839261f7ca53c212d56df2cad67": {
+    "article": {
+      "aliases": [
+        "02504839261f7ca53c212d56df2cad67"
+      ],
+      "category": "reparto",
+      "people": [
+        "Milo Quifes"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujerhoy",
+      "title": "Milo Quifes, 25 años, sobre la conexión con su personaje en La bola negra: «Carlos y yo somos uno»",
+      "url": "https://www.mujerhoy.com/celebrities/milo-quifes-bola-negra-personaje-javis-entrevista-20261023120920-nt.html"
+    },
+    "status": "pending"
+  },
   "032a6c8bdbe507784fdb98a47cd2ac79": {
     "article": {
       "aliases": [
@@ -38,6 +55,40 @@
       "source": "La Razón",
       "title": "'La bola negra' en Movistar Plus en enero: fecha de estreno en streaming de la gran triunfadora del cine español del año",
       "url": "https://www.larazon.es/tecnologia-consumo/series/bola-negra-movistar-plus-enero-fecha-estreno-streaming-gran-triunfadora-cine-espanol-ano_202612076b1697f8cbdd9a279d9401c9.html"
+    },
+    "status": "excluded"
+  },
+  "05972c4e74e1543aa1072e3ad4348070": {
+    "article": {
+      "aliases": [
+        "05972c4e74e1543aa1072e3ad4348070"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL PAÍS",
+      "title": "Ian Gibson celebra el éxito internacional de ‘La bola negra’: “Si gracias a ella alguien se adentra en Lorca, le puede cambiar la vida”",
+      "url": "https://elpais.com/cultura/cine/2026-12-07/ian-gibson-celebra-el-exito-internacional-de-la-bola-negra-si-gracias-a-ella-alguien-se-adentra-en-lorca-le-puede-cambiar-la-vida.html"
+    },
+    "status": "pending"
+  },
+  "063b005ae355556e19202bc8b3775ea5": {
+    "article": {
+      "aliases": [
+        "063b005ae355556e19202bc8b3775ea5"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "20 minutos",
+      "title": "'La bola negra' en streaming: fecha de estreno para ver en casa la película de los Javis tras arrasar en cines",
+      "url": "https://www.20minutos.es/cinemania/noticias/bola-negra-streaming-fecha-estreno-javis-movistar-plus_7070511_0.html"
     },
     "status": "excluded"
   },
@@ -136,6 +187,62 @@
     },
     "status": "excluded"
   },
+  "1c07d9cac6fe633ea3e40563676265bb": {
+    "article": {
+      "aliases": [
+        "1c07d9cac6fe633ea3e40563676265bb"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Periódico",
+      "title": "'La bola negra' podrá verse en Movistar Plus el 1 de enero de 2027",
+      "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261207/bola-negra-podra-verse-movistar-137262774"
+    },
+    "status": "pending"
+  },
+  "285650129aa007f94f38778b20e5e2a9": {
+    "article": {
+      "aliases": [
+        "285650129aa007f94f38778b20e5e2a9"
+      ],
+      "category": "reparto",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Guitarricadelafuente"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Heraldo de Aragón on MSN",
+      "title": "Guitarricadelafuente, emocionado por su doble nominación a los Globos de Oro con La bola negra: \"Estoy feliz por lo que esto representa\"",
+      "url": "https://www.msn.com/es-es/entretenimiento/celebridades/guitarricadelafuente-emocionado-por-su-doble-nominaci%C3%B3n-a-los-globos-de-oro-con-la-bola-negra-estoy-feliz-por-lo-que-esto-representa/ar-AA2j3RNh"
+    },
+    "status": "pending"
+  },
+  "2a5384f79a537f94c3410cb8ffbbdda5": {
+    "article": {
+      "aliases": [
+        "2a5384f79a537f94c3410cb8ffbbdda5"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "THE OBJECTIVE",
+      "title": "'La bola negra' conquista Hollywood con siete nominaciones a los Globos de Oro de 2027",
+      "url": "https://theobjective.com/cultura/cine/2026-12-07/bola-negra-siete-nominaciones-globos-oro/"
+    },
+    "status": "excluded"
+  },
   "335a362d1b24cfac85ddf4276907cb66": {
     "article": {
       "aliases": [
@@ -153,6 +260,43 @@
       "source": "Crónica Global",
       "title": "El sello catalán de 'La bola negra': de la banda sonora de Raül Refree nominada a los Globos de Oro a la fotografía de Gris Jordana",
       "url": "https://cronicaglobal.elespanol.com/creacion/20261207/raul-refree-globos-oro-fotografia-gris-jordana/1003742818541_0.html"
+    },
+    "status": "excluded"
+  },
+  "3933802e2ab9d470e5cfb741fde9ea31": {
+    "article": {
+      "aliases": [
+        "3933802e2ab9d470e5cfb741fde9ea31"
+      ],
+      "category": "reparto",
+      "people": [
+        "Penélope Cruz"
+      ],
+      "published": "2026-12-04T17:24:49.582000+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Cadena SER",
+      "title": "'La bola negra' logra 11 nominaciones a los Critics Choice, empatada con 'Dune' y solo por detrás de 'La Odisea'",
+      "url": "https://cadenaser.com/nacional/2026/12/04/la-bola-negra-logra-11-nominaciones-a-los-critics-choice-empatada-con-dune-y-solo-por-detras-de-la-odisea-cadena-ser/"
+    },
+    "status": "excluded"
+  },
+  "3c823586720a3afeea1543f89918470a": {
+    "article": {
+      "aliases": [
+        "3c823586720a3afeea1543f89918470a"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Guitarricadelafuente"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Diez Minutos",
+      "title": "'La bola negra' conquista Los Globos de Oro con siete nominaciones: Javier Calvo, Javier Ambrossi y Guitarricadelafuente",
+      "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74629355/la-bola-negra-nominaciones-los-globos-de-oro-javier-calvo-javier-ambrossi-y-guitarricadelafuente/"
     },
     "status": "excluded"
   },
@@ -176,6 +320,58 @@
     "queued": "2026-12-07T15:45:15Z",
     "reviewer": "yoshiki412997",
     "status": "rejected"
+  },
+  "494574a8113459bf9422b9573a7bb725": {
+    "article": {
+      "aliases": [
+        "494574a8113459bf9422b9573a7bb725"
+      ],
+      "category": "reparto",
+      "people": [
+        "Carlos González",
+        "Guitarricadelafuente"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Los40.com",
+      "title": "Guitarricadelafuente y Carlos González paran una entrevista de 'La Bola Negra' para cantar: \"Parece un capítulo de Paquita Salas\"",
+      "url": "https://los40.com/2026/10/21/guitarricadelafuente-y-carlos-gonzalez-paran-una-entrevista-de-la-bola-negra-para-cantar-parece-un-capitulo-de-paquita-salas/"
+    },
+    "status": "pending"
+  },
+  "4ef914919ade76557d93bdb788c41b89": {
+    "article": {
+      "aliases": [
+        "4ef914919ade76557d93bdb788c41b89"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "ABC",
+      "title": "'La bola negra' hace historia para España en los Globos de Oro y huele a Oscar",
+      "url": "https://www.abc.es/play/cine/bola-negra-historia-espana-globos-oro-huele-20261207201926-nt.html"
+    },
+    "status": "pending"
+  },
+  "4f8b1b91692bd2aafc8e98f482462a4d": {
+    "article": {
+      "aliases": [
+        "4f8b1b91692bd2aafc8e98f482462a4d"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Demócrata",
+      "title": "La Bola Negra ya tiene fecha de estreno en streaming en España: cuándo y dónde ver la película de Los Javis",
+      "url": "https://www.democrata.es/cultura/donde-ver-bola-negra/"
+    },
+    "status": "excluded"
   },
   "595aca502eaacb9d5ae6b1f5efdb85d6": {
     "article": {
@@ -230,6 +426,24 @@
     },
     "status": "excluded"
   },
+  "72f2551a323556ade0cf55f0ad7cdea9": {
+    "article": {
+      "aliases": [
+        "72f2551a323556ade0cf55f0ad7cdea9"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "El Imparcial",
+      "title": "La bola negra consigue 11 nominaciones en los Critics Choice Awards",
+      "url": "https://www.elimparcial.es/noticia/305107/cultura/la-bola-negra-consigue-11-nominaciones-en-los-critics-choice-awards.html"
+    },
+    "status": "excluded"
+  },
   "79a362667bdc0f329bad7b9f8a77abf2": {
     "article": {
       "aliases": [
@@ -245,6 +459,23 @@
       "source": "Europa Press",
       "title": "'La bola negra' suma siete nominaciones a los Globos de Oro, entre ellas mejor película de drama, extranjera y dirección",
       "url": "https://www.europapress.es/cultura/cine-00128/noticia-bola-negra-suma-siete-nominaciones-globos-oro-ellas-mejor-pelicula-drama-extranjera-direccion-20261207144309.html"
+    },
+    "status": "excluded"
+  },
+  "7a9514f97d90fb60a523dcc82e475c37": {
+    "article": {
+      "aliases": [
+        "7a9514f97d90fb60a523dcc82e475c37"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "El Correo",
+      "title": "'La bola negra' hace historia en los Globos de Oro con siete nominaciones",
+      "url": "https://www.elcorreo.com/culturas/cine/bola-negra-historia-globos-oro-siete-nominaciones-20261207143205-nt.html"
     },
     "status": "excluded"
   },
@@ -268,6 +499,23 @@
     "queued": "2026-12-07T15:45:17Z",
     "reviewer": "yoshiki412997",
     "status": "rejected"
+  },
+  "8dd666a54ff6af3d9c42d8e0187fa8da": {
+    "article": {
+      "aliases": [
+        "8dd666a54ff6af3d9c42d8e0187fa8da"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "20 minutos on MSN",
+      "title": "Los Javis, contra las cuerdas por el cambio climático: 'La bola negra' casi se queda fuera de Cannes por esto",
+      "url": "https://www.msn.com/es-es/noticias/otras/los-javis-contra-las-cuerdas-por-el-cambio-clim%C3%A1tico-la-bola-negra-casi-se-queda-fuera-de-cannes-por-esto/ar-AA2iZXXS"
+    },
+    "status": "duplicate"
   },
   "92fb6d3aa3fa2a3f24e7d9a5694733e0": {
     "article": {
@@ -307,6 +555,25 @@
       "source": "ABC",
       "title": "'La bola negra', de los Javis, hace historia y logra siete nominaciones a los Globos de Oro",
       "url": "https://www.abc.es/cultura/bola-negra-javis-historia-logra-siete-nominaciones-20261207161852-nt.html"
+    },
+    "status": "excluded"
+  },
+  "974844f441d40d847ddca971e2779e6a": {
+    "article": {
+      "aliases": [
+        "974844f441d40d847ddca971e2779e6a"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "lavozdelsur.es",
+      "title": "'La bola negra', de los Javis, arrasa en las nominaciones a los Globos de Oro con siete candidaturas",
+      "url": "https://www.lavozdelsur.es/cultura/la-bola-negra-de-los-javis-arrasa-en-las-nominaciones-a-los-globos-de-oro-con-siete-candidaturas.html"
     },
     "status": "excluded"
   },
@@ -357,6 +624,25 @@
     },
     "status": "excluded"
   },
+  "b84c73398005ba55332ced12ccff51d0": {
+    "article": {
+      "aliases": [
+        "b84c73398005ba55332ced12ccff51d0"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Miguel Bernardeau"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "Miguel Bernardeau, 29 años, sobre una escena de 'La bola negra': «Javier Calvo quería más miedo y mandó a alguien que pegara varios tiros»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/miguel-bernardeau-escena-la-bola-negra-javi-calvo-tiros-20261126100000-nt.html"
+    },
+    "status": "pending"
+  },
   "c2bb38a7fc893319cdaafb658d1be2c6": {
     "article": {
       "aliases": [
@@ -379,6 +665,23 @@
     "queued": "2026-12-07T15:45:19Z",
     "reviewer": "yoshiki412997",
     "status": "published"
+  },
+  "cb3898c68e8189509cc74ef8c6113589": {
+    "article": {
+      "aliases": [
+        "cb3898c68e8189509cc74ef8c6113589"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Okdiario",
+      "title": "‘La bola negra’ arrasa en los Globos de Oro: sus 7 nominaciones catapultan a los Javis en su carrera hacia los Oscar",
+      "url": "https://okdiario.com/cool/television/javis-bola-negra-arrancan-carrera-hacia-oscar-nominaciones-globos-oro-21356340"
+    },
+    "status": "excluded"
   },
   "cc1455e58f1d20de5cf98516ac38d8ed": {
     "article": {
@@ -416,6 +719,21 @@
       "url": "https://www.lavanguardia.com/cultura/20261207/11702754/nominaciones-la-bola-negra-javis-globos-de-oro-2027.html"
     },
     "status": "excluded"
+  },
+  "dbdeddf02d1f11865041e57ff4d1b702": {
+    "article": {
+      "aliases": [
+        "dbdeddf02d1f11865041e57ff4d1b702"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El HuffPost",
+      "title": "Almodóvar se pronuncia sobre las opciones de 'La bola negra' en los Oscar y explica qué puede jugar a su favor: \"Es algo insólito e histórico\"",
+      "url": "https://www.huffingtonpost.es/life/cultura/almodovar-la-bola-negra-f202611.html"
+    },
+    "status": "pending"
   },
   "e20c881e10271c3ee41f17eff474039d": {
     "article": {
@@ -489,5 +807,22 @@
     "queued": "2026-12-07T15:45:19Z",
     "reviewer": "yoshiki412997",
     "status": "published"
+  },
+  "fb4abd687746e989bc9788ff3036f1c2": {
+    "article": {
+      "aliases": [
+        "fb4abd687746e989bc9788ff3036f1c2"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "ABC",
+      "title": "'La bola negra' triunfa en las nominaciones a los Globos de Oro y optará a siete premios, entre ellos mejor película",
+      "url": "https://www.abc.es/play/cine/bola-negra-triunfa-nominaciones-globos-oro-optara-20261207142151-nt.html"
+    },
+    "status": "excluded"
   }
 }
