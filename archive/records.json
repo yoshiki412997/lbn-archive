@@ -174,6 +174,41 @@
     },
     "status": "excluded"
   },
+  "147ab27892ccf4e533a837f387a10d77": {
+    "article": {
+      "aliases": [
+        "147ab27892ccf4e533a837f387a10d77"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Confidencial",
+      "title": "Javier Calvo, 35 años, codirector de 'La bola negra', sobre Javier Ambrossi: \"Tú crees en la magia, yo creo en los hechos\"",
+      "url": "https://www.elconfidencial.com/cultura/cine/2026-12-09/javier-calvo-ambrossi-magia-hechos-bola-negra-1qrt_4480722/"
+    },
+    "status": "pending"
+  },
+  "1917acb9fbba5abc89fba6ff5f0135e8": {
+    "article": {
+      "aliases": [
+        "1917acb9fbba5abc89fba6ff5f0135e8"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Alberto Conejero"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "20 minutos",
+      "title": "Confirmado por Movistar Plus: 'La bola negra' llega al streaming en España en plena carrera hacia los Goya y los Oscar",
+      "url": "https://www.20minutos.es/cinemania/noticias/bola-negra-streaming-fecha-estreno-plena-carrera-hacia-goya-oscar-movistar-plus_7070511_0.html"
+    },
+    "status": "pending"
+  },
   "1bdc45ec15a6aa4db662065353bab980": {
     "article": {
       "aliases": [
@@ -305,6 +340,24 @@
       "url": "https://theobjective.com/cultura/cine/2026-12-07/bola-negra-siete-nominaciones-globos-oro/"
     },
     "status": "excluded"
+  },
+  "2a784e98ae0a99c8a04e23d3b4a1ad25": {
+    "article": {
+      "aliases": [
+        "2a784e98ae0a99c8a04e23d3b4a1ad25"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Confidencial on MSN",
+      "title": "Javier Calvo, 35 años, codirector de 'La bola negra', sobre Javier Ambrossi: \"Tú crees en la magia, yo creo en los hechos\"",
+      "url": "https://www.msn.com/es-es/noticias/otras/javier-calvo-35-a%C3%B1os-codirector-de-la-bola-negra-sobre-javier-ambrossi-t%C3%BA-crees-en-la-magia-yo-creo-en-los-hechos/ar-AA2jcTID"
+    },
+    "status": "duplicate"
   },
   "335a362d1b24cfac85ddf4276907cb66": {
     "article": {
@@ -734,6 +787,23 @@
     },
     "status": "excluded"
   },
+  "9762c510e7b5e0df5c931fe704c0e860": {
+    "article": {
+      "aliases": [
+        "9762c510e7b5e0df5c931fe704c0e860"
+      ],
+      "category": "reparto",
+      "people": [
+        "Penélope Cruz"
+      ],
+      "published": "2026-12-04T17:24:02+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "elDiario.es",
+      "title": "‘La bola negra’ planta cara a ‘La Odisea’ y triunfa en unas nominaciones de los Critics Choice que también encumbran a Penélope Cruz",
+      "url": "https://www.eldiario.es/cultura/cine/bola-negra-planta-cara-odisea-triunfa-nominaciones-critics-choice-encumbran-penelope-cruz_1_13718149.html"
+    },
+    "status": "excluded"
+  },
   "9ca0914bd34b1bcf8b494c91a8d80e95": {
     "article": {
       "aliases": [
@@ -859,6 +929,25 @@
       "url": "https://www.huffingtonpost.es/life/cultura/nominaciones-globos-oro-2027-la-bola-negra-f202612.html"
     },
     "status": "excluded"
+  },
+  "cd600855bf0f01057eb5c8d84b5d4e76": {
+    "article": {
+      "aliases": [
+        "cd600855bf0f01057eb5c8d84b5d4e76"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Periodista Digital",
+      "title": "Críticas negativas a la tan promocionada “La bola negra” de los Javis",
+      "url": "https://www.periodistadigital.com/tresforamontanos/20261208/criticas-negativas-a-la-tan-promocionada-la-bola-negra-de-los-javis-689405253258/"
+    },
+    "status": "pending"
   },
   "da878cc20eec259e16278dda480fc339": {
     "article": {
