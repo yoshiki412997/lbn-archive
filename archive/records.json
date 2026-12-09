@@ -1,30 +1,4 @@
 {
-  "de90625799dba1dc76788327c9ae24c7": {
-    "article": {
-      "aliases": [
-        "de90625799dba1dc76788327c9ae24c7"
-      ],
-      "category": "direccion-y-guion",
-      "edition": {
-        "availability": "private",
-        "kind": "edited_translation",
-        "languages": [
-          "es",
-          "zh-Hans"
-        ]
-      },
-      "material_type": "primary_source",
-      "people": [
-        "Rafael Rodríguez Rapún"
-      ],
-      "published": null,
-      "reason": "Rapún 以参与者的身份记述 La Barraca 的筹办、乡村巡演、公共教育与实验戏剧实践。",
-      "source": "Rafael R. Rapun · Almanaque literario 1935 · Madrid, Editorial Plutarco · pp. 275–277",
-      "title": "二编与翻译 · Rafael Rapún《El teatro universitario. La Barraca》",
-      "url": "https://es.scribd.com/document/739559597/Almanaque-Literario-Madrid-1935-1-1-1935"
-    },
-    "status": "published"
-  },
   "02504839261f7ca53c212d56df2cad67": {
     "article": {
       "aliases": [
@@ -1052,6 +1026,32 @@
     "issue": 16,
     "queued": "2026-12-08T01:43:17Z",
     "status": "pending"
+  },
+  "de90625799dba1dc76788327c9ae24c7": {
+    "article": {
+      "aliases": [
+        "de90625799dba1dc76788327c9ae24c7"
+      ],
+      "category": "direccion-y-guion",
+      "edition": {
+        "availability": "private",
+        "kind": "edited_translation",
+        "languages": [
+          "es",
+          "zh-Hans"
+        ]
+      },
+      "material_type": "primary_source",
+      "people": [
+        "Rafael Rodríguez Rapún"
+      ],
+      "published": null,
+      "reason": "Rapún 以参与者的身份记述 La Barraca 的筹办、乡村巡演、公共教育与实验戏剧实践。",
+      "source": "Rafael R. Rapun · Almanaque literario 1935 · Madrid, Editorial Plutarco · pp. 275–277",
+      "title": "二编与翻译 · Rafael Rapún《El teatro universitario. La Barraca》",
+      "url": "https://es.scribd.com/document/739559597/Almanaque-Literario-Madrid-1935-1-1-1935"
+    },
+    "status": "published"
   },
   "e20c881e10271c3ee41f17eff474039d": {
     "article": {
