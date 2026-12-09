@@ -1,58 +1,4 @@
 {
-  "0938faad6a436a8f4424bd8818f0a13e": {
-    "article": {
-      "aliases": [
-        "0938faad6a436a8f4424bd8818f0a13e"
-      ],
-      "category": "direccion-y-guion",
-      "people": [
-        "Alberto Conejero",
-        "Rafael Rodríguez Rapún"
-      ],
-      "published": null,
-      "reason": "西班牙国家戏剧中心的演出手册收录 Conejero 访谈、Rapún 的家庭档案照片和制作资料。",
-      "source": "Centro Dramático Nacional · 2014/15 演季",
-      "title": "《La piedra oscura》官方剧场手册：Rafael Rapún 与剧作研究",
-      "url": "https://cdn.inaem.gob.es/wp-content/uploads/2012/08/N-74-La-piedra-oscura.pdf"
-    },
-    "status": "published"
-  },
-  "7ef9c68e003e61cebd04440b598507d3": {
-    "article": {
-      "aliases": [
-        "7ef9c68e003e61cebd04440b598507d3"
-      ],
-      "category": "direccion-y-guion",
-      "people": [
-        "Alberto Conejero",
-        "Rafael Rodríguez Rapún"
-      ],
-      "published": "2026-09-01T18:32:00+00:00",
-      "reason": "Conejero 在节目中回忆联系 Rapún 的弟弟 Tomás，以及家人保存的带有 Lorca 题赠和插画的书。",
-      "source": "Cadena SER · El Faro",
-      "title": "Rafael Rapún：Conejero 与弟弟 Tomás 的会面",
-      "url": "https://cadenaser.com/nacional/2026/09/01/la-llamada-que-dio-origen-a-la-obra-que-inspiro-la-nueva-pelicula-de-los-javis-creo-que-hay-algo-en-la-vida-de-su-hermano-que-me-ayudara-a-entender-la-mia-cadena-ser/"
-    },
-    "status": "published"
-  },
-  "e8e46ee6aece6993c07f417833a6ba39": {
-    "article": {
-      "aliases": [
-        "e8e46ee6aece6993c07f417833a6ba39"
-      ],
-      "category": "direccion-y-guion",
-      "people": [
-        "Alberto Conejero",
-        "Rafael Rodríguez Rapún"
-      ],
-      "published": "2026-06-25",
-      "reason": "Conejero 亲述从诗歌、La Barraca 和 Rapún 家族档案出发，为剧作及电影改编做研究的过程。",
-      "source": "Red Leonardo · Fundación BBVA",
-      "title": "Rafael Rapún：从家族档案到《La piedra oscura》",
-      "url": "https://www.redleonardo.es/noticias/entrevista-alberto-conejero-piedra-oscura-bola-negra-javis/"
-    },
-    "status": "published"
-  },
   "02504839261f7ca53c212d56df2cad67": {
     "article": {
       "aliases": [
@@ -186,6 +132,24 @@
       "url": "https://www.antena3.com/objetivotv/premios-festivales/bola-negra-opta-globo-oro-mejor-pelicula-habla-inglesa-logra-7-nominaciones_202612076b16be773ff32874f90e653e.html"
     },
     "status": "excluded"
+  },
+  "0938faad6a436a8f4424bd8818f0a13e": {
+    "article": {
+      "aliases": [
+        "0938faad6a436a8f4424bd8818f0a13e"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Alberto Conejero",
+        "Rafael Rodríguez Rapún"
+      ],
+      "published": null,
+      "reason": "西班牙国家戏剧中心的演出手册收录 Conejero 访谈、Rapún 的家庭档案照片和制作资料。",
+      "source": "Centro Dramático Nacional · 2014/15 演季",
+      "title": "《La piedra oscura》官方剧场手册：Rafael Rapún 与剧作研究",
+      "url": "https://cdn.inaem.gob.es/wp-content/uploads/2012/08/N-74-La-piedra-oscura.pdf"
+    },
+    "status": "published"
   },
   "0e0f7be9673211dbc95de1a9bf3f3450": {
     "article": {
@@ -768,6 +732,24 @@
     "queued": "2026-12-09T01:44:35Z",
     "status": "pending"
   },
+  "7ef9c68e003e61cebd04440b598507d3": {
+    "article": {
+      "aliases": [
+        "7ef9c68e003e61cebd04440b598507d3"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Alberto Conejero",
+        "Rafael Rodríguez Rapún"
+      ],
+      "published": "2026-09-01T18:32:00+00:00",
+      "reason": "Conejero 在节目中回忆联系 Rapún 的弟弟 Tomás，以及家人保存的带有 Lorca 题赠和插画的书。",
+      "source": "Cadena SER · El Faro",
+      "title": "Rafael Rapún：Conejero 与弟弟 Tomás 的会面",
+      "url": "https://cadenaser.com/nacional/2026/09/01/la-llamada-que-dio-origen-a-la-obra-que-inspiro-la-nueva-pelicula-de-los-javis-creo-que-hay-algo-en-la-vida-de-su-hermano-que-me-ayudara-a-entender-la-mia-cadena-ser/"
+    },
+    "status": "published"
+  },
   "8dd666a54ff6af3d9c42d8e0187fa8da": {
     "article": {
       "aliases": [
@@ -1059,6 +1041,24 @@
       "url": "https://nextbestpicture.com/the-2027-golden-globe-award-nominations/"
     },
     "status": "excluded"
+  },
+  "e8e46ee6aece6993c07f417833a6ba39": {
+    "article": {
+      "aliases": [
+        "e8e46ee6aece6993c07f417833a6ba39"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Alberto Conejero",
+        "Rafael Rodríguez Rapún"
+      ],
+      "published": "2026-06-25",
+      "reason": "Conejero 亲述从诗歌、La Barraca 和 Rapún 家族档案出发，为剧作及电影改编做研究的过程。",
+      "source": "Red Leonardo · Fundación BBVA",
+      "title": "Rafael Rapún：从家族档案到《La piedra oscura》",
+      "url": "https://www.redleonardo.es/noticias/entrevista-alberto-conejero-piedra-oscura-bola-negra-javis/"
+    },
+    "status": "published"
   },
   "ea2a0b1ff8bda5064d58f2bcf59ef85a": {
     "article": {
