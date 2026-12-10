@@ -269,6 +269,24 @@
     "queued": "2026-12-08T01:43:14Z",
     "status": "pending"
   },
+  "232e9ad2ef8bbb35c1ac7139f2b54149": {
+    "article": {
+      "aliases": [
+        "232e9ad2ef8bbb35c1ac7139f2b54149"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "unitel",
+      "title": "\"La bola negra\", el fenómeno imparable del cine español camino de los Óscar",
+      "url": "https://unitel.bo/noticias/agencias/la-bola-negra-el-fenomeno-imparable-del-cine-espanol-camino-de-los-oscar-LB25422595"
+    },
+    "status": "pending"
+  },
   "234a3b660725e43dee59d36efdcd0fec": {
     "article": {
       "aliases": [
@@ -400,6 +418,21 @@
       "url": "https://cronicaglobal.elespanol.com/creacion/20261207/raul-refree-globos-oro-fotografia-gris-jordana/1003742818541_0.html"
     },
     "status": "excluded"
+  },
+  "347ced42182014ad0ead2e452ba42773": {
+    "article": {
+      "aliases": [
+        "347ced42182014ad0ead2e452ba42773"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "Alana S. Portero, sobre 'La bola negra': «Es una obra que ya ha pasado a la historia»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/alana-portero-sobre-bola-negra-obra-pelicula-20261210110403-nt.html"
+    },
+    "status": "pending"
   },
   "35b0828b1175cf67749747115b10a163": {
     "article": {
@@ -750,6 +783,21 @@
     },
     "status": "published"
   },
+  "8a4580361b67e23510d597f1cba29bf3": {
+    "article": {
+      "aliases": [
+        "8a4580361b67e23510d597f1cba29bf3"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-10T04:30:01+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL PAÍS",
+      "title": "Voy a ver ‘La bola negra’ y conozco a mi tía abuela",
+      "url": "https://elpais.com/cultura/cine/2026-12-10/voy-a-ver-la-bola-negra-y-conozco-a-mi-tia-abuela.html"
+    },
+    "status": "pending"
+  },
   "8dd666a54ff6af3d9c42d8e0187fa8da": {
     "article": {
       "aliases": [
@@ -841,6 +889,24 @@
       "source": "elDiario.es",
       "title": "‘La bola negra’ planta cara a ‘La Odisea’ y triunfa en unas nominaciones de los Critics Choice que también encumbran a Penélope Cruz",
       "url": "https://www.eldiario.es/cultura/cine/bola-negra-planta-cara-odisea-triunfa-nominaciones-critics-choice-encumbran-penelope-cruz_1_13718149.html"
+    },
+    "status": "excluded"
+  },
+  "9c4bd3a58bbf3de4f4c302d1258d147b": {
+    "article": {
+      "aliases": [
+        "9c4bd3a58bbf3de4f4c302d1258d147b"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Agencia EFE",
+      "title": "‘La bola negra’ hace historia con 11 nominaciones en los Critics Choice Awards",
+      "url": "https://efe.com/cultura/2026-12-04/bola-negra-nominaciones-critics-choice-awards/"
     },
     "status": "excluded"
   },
@@ -1159,6 +1225,21 @@
       "url": "https://www.abc.es/play/cine/noticias/bola-negra-fecha-estreno-espana-podra-ver-20261207131438-nt.html"
     },
     "status": "excluded"
+  },
+  "f5084982ffa0a13a51a2f69ea99f461b": {
+    "article": {
+      "aliases": [
+        "f5084982ffa0a13a51a2f69ea99f461b"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Libertad Digital",
+      "title": "'La bola negra' es la mejor película 'camp' y 'kitsch' de la historia",
+      "url": "https://www.libertaddigital.com/cultura/cine/2026-12-08/santiago-navajas-la-bola-negra-es-la-mejor-pelicula-camp-y-kitsch-de-la-historia-7503042/"
+    },
+    "status": "pending"
   },
   "f8df96153b00f4459f0cbd9accbc29ad": {
     "article": {
