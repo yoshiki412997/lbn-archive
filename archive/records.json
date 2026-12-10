@@ -935,6 +935,24 @@
     "reviewer": "yoshiki412997",
     "status": "published"
   },
+  "c975edb642d5ab2fc1efb6ec967420f3": {
+    "article": {
+      "aliases": [
+        "c975edb642d5ab2fc1efb6ec967420f3"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "FormulaTV",
+      "title": "Movistar Plus anuncia la fecha de estreno 'La bola negra', una de las grandes favoritas a los Oscar",
+      "url": "https://www.formulatv.com/noticias/movistar-plus-anuncia-fecha-estreno-bola-negra-138932/"
+    },
+    "status": "excluded"
+  },
   "cb3898c68e8189509cc74ef8c6113589": {
     "article": {
       "aliases": [
@@ -989,6 +1007,24 @@
     },
     "issue": 24,
     "queued": "2026-12-09T14:09:04Z",
+    "status": "pending"
+  },
+  "ce94c33fe9433afe00230ac8ccf8e37f": {
+    "article": {
+      "aliases": [
+        "ce94c33fe9433afe00230ac8ccf8e37f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL MUNDO",
+      "title": "La bola negra, mejor película internacional en los premios del cine independiente británico",
+      "url": "https://www.elmundo.es/cultura/cine/2026/12/07/6b166a7be85ecea0728b456e.html"
+    },
     "status": "pending"
   },
   "da878cc20eec259e16278dda480fc339": {
