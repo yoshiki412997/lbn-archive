@@ -365,6 +365,23 @@
     },
     "status": "excluded"
   },
+  "2a3ba6366d49b4375292e71b3ea24129": {
+    "article": {
+      "aliases": [
+        "2a3ba6366d49b4375292e71b3ea24129"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "CulturaOcio",
+      "title": "Los Javis, lanzados a los Oscar con 'La bola negra': \"Es un orgullo que se valore nuestra cultura y nuestra historia\"",
+      "url": "https://www.culturaocio.com/cine/noticia-javis-lanzados-oscar-bola-negra-orgullo-valore-cultura-historia-20261210173402.html"
+    },
+    "status": "pending"
+  },
   "2a5384f79a537f94c3410cb8ffbbdda5": {
     "article": {
       "aliases": [
@@ -661,6 +678,24 @@
     "reviewer": "yoshiki412997",
     "status": "rejected"
   },
+  "68681bc25210a3ef30efb0d4df3816c2": {
+    "article": {
+      "aliases": [
+        "68681bc25210a3ef30efb0d4df3816c2"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL MUNDO",
+      "title": "Es oficial: La Bola Negra se podrá ver en una plataforma de streaming a partir de esta fecha",
+      "url": "https://www.elmundo.es/cultura/cine/2026/12/10/6b1acfb9e85ece39408b4582.html"
+    },
+    "status": "pending"
+  },
   "70c391fdec7d9897f0af4f624de2ac3a": {
     "article": {
       "aliases": [
@@ -821,6 +856,21 @@
     },
     "status": "duplicate"
   },
+  "9098e7f05d515bd1447089486c4522d6": {
+    "article": {
+      "aliases": [
+        "9098e7f05d515bd1447089486c4522d6"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-10T16:32:25+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Austin Film Critics Association (AFCA) Nominations",
+      "url": "https://nextbestpicture.com/the-2026-austin-film-critics-association-afca-nominations/"
+    },
+    "status": "excluded"
+  },
   "92fb6d3aa3fa2a3f24e7d9a5694733e0": {
     "article": {
       "aliases": [
@@ -948,6 +998,23 @@
     },
     "status": "excluded"
   },
+  "a6ae99974d4db22a7f18a51cd4d333cb": {
+    "article": {
+      "aliases": [
+        "a6ae99974d4db22a7f18a51cd4d333cb"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Revista SEMANA",
+      "title": "Ian Gibson, historiador, sobre ‘La bola negra’ de los Javis: “Cada vez que veo la película pienso que no sé si seré capaz de verla otra vez, de lo mucho que me impacta ...",
+      "url": "https://www.semana.es/corazon/ian-gibson-historiador-sobre-la-bola-negra-javis-cada-vez-que-veo-pelicula-pienso-que-no-se-si-sere-capaz-recuperarla-otra-vez-mucho-que-me-impacta-esta-llena-matices_2823659"
+    },
+    "status": "pending"
+  },
   "b22d99b64fda7b55d7b3487983a34442": {
     "article": {
       "aliases": [
@@ -983,6 +1050,24 @@
     "issue": 15,
     "queued": "2026-12-08T01:43:16Z",
     "status": "pending"
+  },
+  "c0fa88e669895c9bdfb5c9d2cf505737": {
+    "article": {
+      "aliases": [
+        "c0fa88e669895c9bdfb5c9d2cf505737"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Radio France Internationale",
+      "title": "\"La bola negra\", el fenómeno imparable del cine español camino de los Óscar",
+      "url": "https://www.rfi.fr/es/m%C3%A1s-noticias/20261210-la-bola-negra-el-fen%C3%B3meno-imparable-del-cine-espa%C3%B1ol-camino-de-los-%C3%B3scar"
+    },
+    "status": "duplicate"
   },
   "c2bb38a7fc893319cdaafb658d1be2c6": {
     "article": {
