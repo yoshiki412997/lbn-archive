@@ -174,6 +174,21 @@
     "reviewer": "yoshiki412997",
     "status": "rejected"
   },
+  "0e2332c1def0dba6e2bf92fb7147a700": {
+    "article": {
+      "aliases": [
+        "0e2332c1def0dba6e2bf92fb7147a700"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-11T12:33:47+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Esquire",
+      "title": "El gran rival de ‘La bola negra’ en los premios Oscar no es otra película: el reto es sobrevivir al calendario",
+      "url": "https://www.esquire.com/es/actualidad/cine/a74504930/la-bola-negra-oscar-favorito-posibilidades/"
+    },
+    "status": "pending"
+  },
   "0fd7ef48cfb236490d22e29489e69c09": {
     "article": {
       "aliases": [
