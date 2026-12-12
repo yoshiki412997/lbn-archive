@@ -151,6 +151,24 @@
     },
     "status": "published"
   },
+  "0e0c49e16c178f3e69078cdd678e179a": {
+    "article": {
+      "aliases": [
+        "0e0c49e16c178f3e69078cdd678e179a"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "La Razón",
+      "title": "'La bola negra' ya tiene fecha de estreno en Movistar Plus+",
+      "url": "https://www.larazon.es/cultura/la-bola-negra-ya-tiene-fecha-de-estreno-en-movistar-plus_202612126b1d1f209b69b52b4e3ecb0c.html"
+    },
+    "status": "excluded"
+  },
   "0e0f7be9673211dbc95de1a9bf3f3450": {
     "article": {
       "aliases": [
@@ -824,6 +842,21 @@
     },
     "status": "excluded"
   },
+  "79dde4fa46e05158032ca0efcd56d1e5": {
+    "article": {
+      "aliases": [
+        "79dde4fa46e05158032ca0efcd56d1e5"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El HuffPost",
+      "title": "Pepa Blanes vaticina las posibilidades que tiene 'La bola negra' en los Oscar",
+      "url": "https://www.huffingtonpost.es/virales/pepa-blanes-vaticina-posibilidades-la-bola-negra-oscar-f202612.html"
+    },
+    "status": "pending"
+  },
   "7a9514f97d90fb60a523dcc82e475c37": {
     "article": {
       "aliases": [
@@ -1093,6 +1126,21 @@
     },
     "status": "excluded"
   },
+  "a08c0b39192d9a573942b6161bffc2de": {
+    "article": {
+      "aliases": [
+        "a08c0b39192d9a573942b6161bffc2de"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "La Razón",
+      "title": "'La bola negra' ya tiene fecha de estreno en Movistar Plus+: la película española que aspira al Oscar llegará el 1 de enero de 2027",
+      "url": "https://www.larazon.es/videojuegos/cine/bola-negra-ya-tiene-fecha-estreno-movistar-plus-pelicula-espanola-aspira-oscar-llegara-1-enero-2027_202612116b1954127de908406e5518f0.html"
+    },
+    "status": "excluded"
+  },
   "a6ae99974d4db22a7f18a51cd4d333cb": {
     "article": {
       "aliases": [
@@ -1110,6 +1158,21 @@
     },
     "issue": 32,
     "queued": "2026-12-11T02:04:58Z",
+    "status": "pending"
+  },
+  "a9bb9ce4794f826984e0a9221c44fb42": {
+    "article": {
+      "aliases": [
+        "a9bb9ce4794f826984e0a9221c44fb42"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "De 'La bola negra' a 'Cumbres borrascosas': las historias detrás de las 10 películas más buscadas en en 2026",
+      "url": "https://www.mujerhoy.com/placeres/cultura/peliculas-mas-buscadas-google-2026-curiosidades-20261212080000-nt.html"
+    },
     "status": "pending"
   },
   "b22d99b64fda7b55d7b3487983a34442": {
