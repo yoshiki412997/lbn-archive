@@ -209,6 +209,23 @@
     },
     "status": "excluded"
   },
+  "130a4e6bfae09a775b5447093e0f6c30": {
+    "article": {
+      "aliases": [
+        "130a4e6bfae09a775b5447093e0f6c30"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "laSexta",
+      "title": "Alberto Rey se moja y apuesta cuántos (y cuáles) Globos de Oro ganarán 'La bola Negra', de Los Javis: \"Doy dos por seguro\"",
+      "url": "https://www.lasexta.com/programas/zapeando/alberto-rey-moja-apuesta-cuantos-cuales-globos-oro-ganaran-bola-negra-javis-doy-dos-seguro_202612116b1c21649b69b52b4e3e5482.html"
+    },
+    "status": "pending"
+  },
   "147ab27892ccf4e533a837f387a10d77": {
     "article": {
       "aliases": [
@@ -659,6 +676,24 @@
     },
     "status": "excluded"
   },
+  "5770ccfd9edb0446dec8a4da8aa34e01": {
+    "article": {
+      "aliases": [
+        "5770ccfd9edb0446dec8a4da8aa34e01"
+      ],
+      "category": "produccion",
+      "people": [
+        "Los Javis",
+        "Alberto Gutiérrez"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Revista SEMANA",
+      "title": "Alberto Gutiérrez, montador de 'La bola negra': \"La edición es el lenguaje de la película, su montaje preliminar eran 5 horas. Trabajar junto con los Javis ha sido un regalo\"",
+      "url": "https://www.semana.es/corazon/alberto-gutierrez-montador-bola-negra-edicion-es-lenguaje-pelicula-su-montaje-preliminar-eran-horas-trabajar-junto-javis-ha-sido-regalo_2823718"
+    },
+    "status": "pending"
+  },
   "595aca502eaacb9d5ae6b1f5efdb85d6": {
     "article": {
       "aliases": [
@@ -696,6 +731,23 @@
     "queued": "2026-12-07T15:45:16Z",
     "reviewer": "yoshiki412997",
     "status": "rejected"
+  },
+  "5f35e86b55194ac6e1715c22f73c6dbe": {
+    "article": {
+      "aliases": [
+        "5f35e86b55194ac6e1715c22f73c6dbe"
+      ],
+      "category": "reparto",
+      "people": [
+        "Guitarricadelafuente"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "ElPlural.com",
+      "title": "Guitarricadelafuente revela el significado de 'La nieve', su canción de 'La bola negra' nominada a los Globos de Oro",
+      "url": "https://www.elplural.com/xmag/actualidad/celebridades/guitarricadelafuente-revela-significado-nieve-cancion-bola-negra-nominada-globos-oro_806864102"
+    },
+    "status": "excluded"
   },
   "68681bc25210a3ef30efb0d4df3816c2": {
     "article": {
@@ -842,6 +894,24 @@
       "url": "https://cadenaser.com/nacional/2026/09/01/la-llamada-que-dio-origen-a-la-obra-que-inspiro-la-nueva-pelicula-de-los-javis-creo-que-hay-algo-en-la-vida-de-su-hermano-que-me-ayudara-a-entender-la-mia-cadena-ser/"
     },
     "status": "published"
+  },
+  "8754b8ee88e45ca0bd706f128d671bcb": {
+    "article": {
+      "aliases": [
+        "8754b8ee88e45ca0bd706f128d671bcb"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "AFP on MSN",
+      "title": "La bola negra, el fenómeno imparable del cine español camino de los Óscar",
+      "url": "https://www.msn.com/es-ar/noticias/otras/la-bola-negra-el-fen%C3%B3meno-imparable-del-cine-espa%C3%B1ol-camino-de-los-%C3%B3scar/ar-AA2jg0lA"
+    },
+    "status": "duplicate"
   },
   "8a4580361b67e23510d597f1cba29bf3": {
     "article": {
@@ -1355,6 +1425,25 @@
     },
     "issue": 29,
     "queued": "2026-12-10T14:15:33Z",
+    "status": "pending"
+  },
+  "f6c05d36b20f7de60b99fc7c4e8816e8": {
+    "article": {
+      "aliases": [
+        "f6c05d36b20f7de60b99fc7c4e8816e8"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-09T18:19:00.112000+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Infobae",
+      "title": "La exposición de ‘La bola negra’ llega a Barcelona: así es la experiencia inmersiva que desvela los secretos de la película de Los Javis",
+      "url": "https://www.infobae.com/espana/cultura/2026/12/09/la-exposicion-de-la-bola-negra-llega-a-barcelona-asi-es-la-experiencia-inmersiva-que-desvela-los-secretos-de-la-pelicula-de-los-javis/"
+    },
     "status": "pending"
   },
   "f8df96153b00f4459f0cbd9accbc29ad": {
