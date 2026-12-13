@@ -1386,6 +1386,24 @@
     "queued": "2026-12-08T01:43:17Z",
     "status": "pending"
   },
+  "dc5560602cb1d5584c9c3bf6fd9b2d82": {
+    "article": {
+      "aliases": [
+        "dc5560602cb1d5584c9c3bf6fd9b2d82"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "El historiador Ian Gibson, 87 años, sobre 'La bola negra': «He visto la película cuatro veces. Y en todas me ha fascinado«",
+      "url": "https://www.mujerhoy.com/placeres/cultura/historiador-ian-gibson-elogio-bola-negra-20261212121641-nt.html"
+    },
+    "status": "pending"
+  },
   "de90625799dba1dc76788327c9ae24c7": {
     "article": {
       "aliases": [
