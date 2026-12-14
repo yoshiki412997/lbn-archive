@@ -1179,6 +1179,21 @@
     "queued": "2026-12-12T13:44:51Z",
     "status": "pending"
   },
+  "b0d408b22a31808f8409cc387ab0dfe5": {
+    "article": {
+      "aliases": [
+        "b0d408b22a31808f8409cc387ab0dfe5"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Crónica Global",
+      "title": "Los premios Gaudí se adelantan a los Goya y ponen a competir a 'La bola negra' y 'El ser querido', pero nominadas como mejor película europea",
+      "url": "https://cronicaglobal.elespanol.com/creacion/20261210/premios-gaudi-adelantan-goya-competir-bola-negra-nominadas-pelicula/1003742819306_0.html"
+    },
+    "status": "excluded"
+  },
   "b22d99b64fda7b55d7b3487983a34442": {
     "article": {
       "aliases": [
