@@ -826,6 +826,38 @@
     },
     "status": "excluded"
   },
+  "5f62a67c9cd4f7c33f1cc81a645ed3c8": {
+    "article": {
+      "aliases": [
+        "5f62a67c9cd4f7c33f1cc81a645ed3c8"
+      ],
+      "category": "reparto",
+      "people": [
+        "Penélope Cruz"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Independent en Español on MSN",
+      "title": "La bola negra: Penélope Cruz relata susto que tuvo durante rodaje",
+      "url": "https://www.msn.com/es-us/entretenimiento/celebridades/la-bola-negra-pen%C3%A9lope-cruz-relata-susto-que-tuvo-durante-rodaje/ar-AA2jyDy4"
+    },
+    "status": "pending"
+  },
+  "67bf02e6051e8885cddefcb914e856cb": {
+    "article": {
+      "aliases": [
+        "67bf02e6051e8885cddefcb914e856cb"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-14T15:52:30+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 New York Film Critics Online (NYFCO) Winners",
+      "url": "https://nextbestpicture.com/the-2026-new-york-film-critics-online-nyfco-winners/"
+    },
+    "status": "excluded"
+  },
   "68681bc25210a3ef30efb0d4df3816c2": {
     "article": {
       "aliases": [
@@ -1235,6 +1267,21 @@
     },
     "status": "excluded"
   },
+  "a189fc44b6783756cf840a2fa9bddb37": {
+    "article": {
+      "aliases": [
+        "a189fc44b6783756cf840a2fa9bddb37"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Okdiario",
+      "title": "La BBC corona a ‘La bola negra’ en su lista de las mejores películas de 2026",
+      "url": "https://okdiario.com/cool/television/bbc-corona-bola-negra-lista-mejores-peliculas-2026-21396293"
+    },
+    "status": "duplicate"
+  },
   "a6ae99974d4db22a7f18a51cd4d333cb": {
     "article": {
       "aliases": [
@@ -1573,6 +1620,21 @@
     },
     "status": "published"
   },
+  "df5148d11223816a0acfb066f399db84": {
+    "article": {
+      "aliases": [
+        "df5148d11223816a0acfb066f399db84"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Lecturas on MSN",
+      "title": "Juan Antonio Bayona, sobre ‘La bola negra’: “Yo me alegraría muchísimo si supera a ‘Lo imposible’”",
+      "url": "https://www.msn.com/es-es/entretenimiento/tv/juan-antonio-bayona-sobre-la-bola-negra-yo-me-alegrar%C3%ADa-much%C3%ADsimo-si-supera-a-lo-imposible/ar-AA2jxYNW"
+    },
+    "status": "pending"
+  },
   "e20c881e10271c3ee41f17eff474039d": {
     "article": {
       "aliases": [
@@ -1658,6 +1720,24 @@
       "url": "https://www.abc.es/play/cine/noticias/bola-negra-fecha-estreno-espana-podra-ver-20261207131438-nt.html"
     },
     "status": "excluded"
+  },
+  "f4026c0d9f6c56335c341ed8033a792a": {
+    "article": {
+      "aliases": [
+        "f4026c0d9f6c56335c341ed8033a792a"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Milenio",
+      "title": "¿De qué trata 'La bola negra’, la película española que podría conquistar los Premios Oscar 2027?",
+      "url": "https://www.milenio.com/cine/premios-oscar/la-bola-negra-de-que-trata-pelicula-espanola-oscar-2027"
+    },
+    "status": "pending"
   },
   "f5084982ffa0a13a51a2f69ea99f461b": {
     "article": {
