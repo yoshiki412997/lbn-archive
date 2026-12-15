@@ -266,6 +266,23 @@
     "queued": "2026-12-09T14:09:03Z",
     "status": "pending"
   },
+  "18d3811ce4e9c71cccd9232b418ec1bc": {
+    "article": {
+      "aliases": [
+        "18d3811ce4e9c71cccd9232b418ec1bc"
+      ],
+      "category": "fotografia-y-arte",
+      "people": [
+        "Ana López Cobos"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "20 minutos",
+      "title": "Ana López Cobos, la diseñadora de vestuario de 'La bola negra' nominada al Goya 2027 que se impuso a los diseñadores internacionales",
+      "url": "https://www.20minutos.es/mujer/mas-mujer/ana-lopez-cobos-disenadora-vestuario-bola-negra-nominada-goya-2027-que-se-impuso-los-disenadores-internacionales_7073749_0.html"
+    },
+    "status": "excluded"
+  },
   "1917acb9fbba5abc89fba6ff5f0135e8": {
     "article": {
       "aliases": [
@@ -495,6 +512,58 @@
     },
     "status": "duplicate"
   },
+  "2bccd6233e3b4634b28045c0e01a7b47": {
+    "article": {
+      "aliases": [
+        "2bccd6233e3b4634b28045c0e01a7b47"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "El Periódico",
+      "title": "Premios Goya 2027: La favoritísima 'La bola negra' logra 20 nominaciones e iguala el récord de 'El buen patrón'",
+      "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261215/premios-goya-2027-bola-negra-nominaciones-record-137499948"
+    },
+    "status": "excluded"
+  },
+  "2f71d57e9254d5e963d941e9a134b63b": {
+    "article": {
+      "aliases": [
+        "2f71d57e9254d5e963d941e9a134b63b"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "ABC",
+      "title": "'La bola negra' hace historia en los premios Goya con 20 nominaciones e iguala el récord de 'El buen patrón'",
+      "url": "https://www.abc.es/play/cine/noticias/bola-negra-historia-premios-goya-nominaciones-iguala-20261215115011-nt.html"
+    },
+    "status": "excluded"
+  },
+  "2f8a9d50643bdc47d5e1561415708cd4": {
+    "article": {
+      "aliases": [
+        "2f8a9d50643bdc47d5e1561415708cd4"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Euronews",
+      "title": "'La bola negra' lidera los Goya 2027 con 20 nominaciones y alcanza un récord histórico",
+      "url": "https://es.euronews.com/2026/12/15/la-bola-negra-lidera-los-goya-2027-con-20-nominaciones"
+    },
+    "status": "excluded"
+  },
   "335a362d1b24cfac85ddf4276907cb66": {
     "article": {
       "aliases": [
@@ -512,6 +581,21 @@
       "source": "Crónica Global",
       "title": "El sello catalán de 'La bola negra': de la banda sonora de Raül Refree nominada a los Globos de Oro a la fotografía de Gris Jordana",
       "url": "https://cronicaglobal.elespanol.com/creacion/20261207/raul-refree-globos-oro-fotografia-gris-jordana/1003742818541_0.html"
+    },
+    "status": "excluded"
+  },
+  "347740fd57242764dbd8862ae692cabc": {
+    "article": {
+      "aliases": [
+        "347740fd57242764dbd8862ae692cabc"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Crónica Global",
+      "title": "El talento catalán se lleva 26 nominaciones en los premios Goya 2027: de 'La bola negra' a '5 minutos más'",
+      "url": "https://cronicaglobal.elespanol.com/creacion/20261215/talento-catalan-nominaciones-premios-goya-2027-bola-negra-5-minutos/1003742820699_0.html"
     },
     "status": "excluded"
   },
@@ -550,6 +634,21 @@
     "issue": 19,
     "queued": "2026-12-08T13:41:52Z",
     "status": "pending"
+  },
+  "36bd21de4b6363a65fc54d2fc95b8cf9": {
+    "article": {
+      "aliases": [
+        "36bd21de4b6363a65fc54d2fc95b8cf9"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Libertad Digital",
+      "title": "La bola negra arrasa con 20 nominaciones de los Goya pero con ausencias llamativas",
+      "url": "https://www.libertaddigital.com/cultura/cine/2026-12-15/la-bola-negra-arrasa-en-las-nominaciones-de-los-goya-7505591/"
+    },
+    "status": "excluded"
   },
   "3933802e2ab9d470e5cfb741fde9ea31": {
     "article": {
@@ -640,6 +739,24 @@
       "source": "El Confidencial",
       "title": "Los Javis triunfan en los Globos de Oro: siete nominaciones para La Bola Negra en pleno pulso con La Odisea",
       "url": "https://www.elconfidencial.com/cultura/cine/2026-12-07/la-bola-negra-globos-oro_4479928/"
+    },
+    "status": "excluded"
+  },
+  "4383a1e9f2daf5c8cdf0e0e4f251c2ae": {
+    "article": {
+      "aliases": [
+        "4383a1e9f2daf5c8cdf0e0e4f251c2ae"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Yenesi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "El Confidencial",
+      "title": "Quién es Yenesi, nominada a Mejor Actriz Revelación en los Goya 2027 por su papel en 'La bola negra' de Los Javis",
+      "url": "https://www.elconfidencial.com/cultura/cine/2026-12-15/1qrt-quien-es-yenesi-nominada-actriz-revelacion-bola-negra_4484650/"
     },
     "status": "excluded"
   },
@@ -788,6 +905,24 @@
     },
     "status": "excluded"
   },
+  "5b5b6c73f1cfd36eda6e0db6e5b4a5e3": {
+    "article": {
+      "aliases": [
+        "5b5b6c73f1cfd36eda6e0db6e5b4a5e3"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Europa Press",
+      "title": "'La bola negra' alcanza las 20 nominaciones y comparte el récord histórico de los Goya con 'El buen patrón'",
+      "url": "https://www.europapress.es/cultura/cine-00128/noticia-bola-negra-alcanza-20-nominaciones-comparte-record-historico-goya-buen-patron-20261215112942.html"
+    },
+    "status": "excluded"
+  },
   "5c477fb29390cbdf7ba7ba879f30d042": {
     "article": {
       "aliases": [
@@ -879,6 +1014,24 @@
     "issue": 31,
     "queued": "2026-12-11T02:04:57Z",
     "status": "pending"
+  },
+  "6a9fb2dc99404b9f3c1d7104fd928f45": {
+    "article": {
+      "aliases": [
+        "6a9fb2dc99404b9f3c1d7104fd928f45"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "ABC",
+      "title": "'La bola negra' alcanza las 20 nominaciones y comparte el récord histórico con 'El buen patrón'",
+      "url": "https://www.abc.es/cultura/bola-negra-alcanza-nominaciones-comparte-record-historico-20261215143641-nt.html"
+    },
+    "status": "excluded"
   },
   "70c391fdec7d9897f0af4f624de2ac3a": {
     "article": {
@@ -1112,6 +1265,23 @@
     },
     "status": "duplicate"
   },
+  "8ec2da1fddb31ae5009627dbba803c8c": {
+    "article": {
+      "aliases": [
+        "8ec2da1fddb31ae5009627dbba803c8c"
+      ],
+      "category": "musica-y-cuerpo",
+      "people": [
+        "Raül Refree"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Atlas - Agencia de noticias",
+      "title": "Raül Refree, compositor de ‘La bola negra’, desentraña los detalles de la música de la película",
+      "url": "https://www.atlas-news.com/cultura/rauel-refree-compositor-bola-negra_3_02253618.html"
+    },
+    "status": "pending"
+  },
   "9098e7f05d515bd1447089486c4522d6": {
     "article": {
       "aliases": [
@@ -1201,6 +1371,21 @@
       "source": "elDiario.es",
       "title": "‘La bola negra’ planta cara a ‘La Odisea’ y triunfa en unas nominaciones de los Critics Choice que también encumbran a Penélope Cruz",
       "url": "https://www.eldiario.es/cultura/cine/bola-negra-planta-cara-odisea-triunfa-nominaciones-critics-choice-encumbran-penelope-cruz_1_13718149.html"
+    },
+    "status": "excluded"
+  },
+  "9965e01a2da9e69c4c791eef631aa4d7": {
+    "article": {
+      "aliases": [
+        "9965e01a2da9e69c4c791eef631aa4d7"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Telemadrid",
+      "title": "'La bola negra' arrasa con 20 nominaciones a los Goya 2027",
+      "url": "https://www.telemadrid.es/noticias/cultura/bola-negra-arrasa-20-nominaciones_1_2875418.html"
     },
     "status": "excluded"
   },
@@ -1320,6 +1505,21 @@
     "queued": "2026-12-12T13:44:51Z",
     "status": "pending"
   },
+  "ab98ff974c5a42104141f5a6aaaf57a6": {
+    "article": {
+      "aliases": [
+        "ab98ff974c5a42104141f5a6aaaf57a6"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "El Independiente on MSN",
+      "title": "Premios Goya 2027, 'La bola negra' iguala a 'El buen patrón' como la película más nominada de la historia",
+      "url": "https://www.msn.com/es-es/entretenimiento/cine/premios-goya-2027-la-bola-negra-iguala-a-el-buen-patr%C3%B3n-como-la-pel%C3%ADcula-m%C3%A1s-nominada-de-la-historia/ar-AA2jAFxi"
+    },
+    "status": "excluded"
+  },
   "b0d408b22a31808f8409cc387ab0dfe5": {
     "article": {
       "aliases": [
@@ -1347,6 +1547,23 @@
       "source": "El Televisero",
       "title": "'La Bola Negra' ya tiene fecha de estreno en televisión: Día y plataforma para ver la 3ª película más taquillera de todos los tiempos",
       "url": "https://eltelevisero.huffingtonpost.es/2026/12/la-bola-negra-tiene-fecha-de-estreno-en-television-dia-y-plataforma-para-ver-la-3a-pelicula-mas-taquillera-de-todos-los-tiempos/"
+    },
+    "status": "excluded"
+  },
+  "b54203f4da982083d195cb68a9bf4c9d": {
+    "article": {
+      "aliases": [
+        "b54203f4da982083d195cb68a9bf4c9d"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Diario AS",
+      "title": "Todas las nominaciones de ‘La bola negra’ a los Premios Goya 2027",
+      "url": "https://as.com/meristation/cine/todas-las-nominaciones-de-la-bola-negra-a-los-premios-goya-2027-f202612-n/"
     },
     "status": "excluded"
   },
@@ -1387,6 +1604,25 @@
     "issue": 42,
     "queued": "2026-12-14T14:19:09Z",
     "status": "pending"
+  },
+  "bdae61cba09645efcaaa23b6dd65dbed": {
+    "article": {
+      "aliases": [
+        "bdae61cba09645efcaaa23b6dd65dbed"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "El Cierre Digital",
+      "title": "'La bola negra' de los Javis, la gran favorita de los Premios Goya 2027: 20 nominaciones que igualan el récord histórico",
+      "url": "https://elcierredigital.com/cultura/la-bola-negra-de-los-javis-gran-favorita-de-premios-goya-2027-20-nominaciones-que-igualan-record-historico"
+    },
+    "status": "excluded"
   },
   "c0fa88e669895c9bdfb5c9d2cf505737": {
     "article": {
@@ -1443,6 +1679,21 @@
       "source": "El Comercio",
       "title": "'La bola negra' lleva un restaurante asturiano a Hollywood con sus siete nominaciones en los Globos de Oro",
       "url": "https://www.elcomercio.es/asturias/bola-negra-lleva-restaurante-asturiano-hollywood-siete-20261207210048-nt.html"
+    },
+    "status": "excluded"
+  },
+  "c60e90a88ab55064bacae99cc909fc7a": {
+    "article": {
+      "aliases": [
+        "c60e90a88ab55064bacae99cc909fc7a"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Vanity Fair España",
+      "title": "La bola negra iguala el récord histórico de nominaciones a los Goya con 20 candidaturas",
+      "url": "https://www.revistavanityfair.es/articulos/la-bola-negra-nominaciones-premios-goya-2027"
     },
     "status": "excluded"
   },
@@ -1540,6 +1791,42 @@
     "queued": "2026-12-10T02:10:17Z",
     "status": "pending"
   },
+  "cee033cc737a60cb2e8ff2ad2b4fff6e": {
+    "article": {
+      "aliases": [
+        "cee033cc737a60cb2e8ff2ad2b4fff6e"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "AltaFidelidad.org",
+      "title": "Nominaciones a los Goya 2027",
+      "url": "https://www.altafidelidad.org/nominaciones-a-los-goya-2027/"
+    },
+    "status": "excluded"
+  },
+  "d5d3b1ff3e5ef7723c07f8096aa74c08": {
+    "article": {
+      "aliases": [
+        "d5d3b1ff3e5ef7723c07f8096aa74c08"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-15T10:28:42.168000+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Cadena SER",
+      "title": "Nominaciones a los Goya 2027: 'La bola negra' arrasa con 20 candidaturas e iguala el récord histórico de 'El buen patrón'",
+      "url": "https://cadenaser.com/nacional/2026/12/15/nominaciones-a-los-goya-2027-la-bola-negra-arrasa-con-20-candidaturas-e-iguala-el-record-historico-de-el-buen-patron-cadena-ser/"
+    },
+    "status": "excluded"
+  },
   "da878cc20eec259e16278dda480fc339": {
     "article": {
       "aliases": [
@@ -1595,6 +1882,23 @@
     "issue": 39,
     "queued": "2026-12-13T02:07:22Z",
     "status": "pending"
+  },
+  "dd7dbd47a3a740f44fb42318ebd1501d": {
+    "article": {
+      "aliases": [
+        "dd7dbd47a3a740f44fb42318ebd1501d"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "lavozdelsur.es",
+      "title": "Lista completa de nominados a los Goya 2027: 'La bola negra' arrasa con 20, Sorogoyen logra 14 y Almodóvar no entra en mejor película",
+      "url": "https://www.lavozdelsur.es/vida/pantallazos/lista-completa-de-nominados-a-los-goya-2027-la-bola-negra-arrasa-con-20-sorogoyen-logra-14-y-almodovar-no-entra-en-mejor-pelicula.html"
+    },
+    "status": "excluded"
   },
   "de90625799dba1dc76788327c9ae24c7": {
     "article": {
