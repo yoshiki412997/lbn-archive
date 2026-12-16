@@ -743,6 +743,25 @@
     },
     "status": "excluded"
   },
+  "418cfd203db75335be99c2cae7b9d94e": {
+    "article": {
+      "aliases": [
+        "418cfd203db75335be99c2cae7b9d94e"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Diario Que! on MSN",
+      "title": "¡Viva el colectivo LGTBIQ+!: Los Javis arrasan en los Goya, ponen rumbo a los Oscar y reaccionan a su éxito histórico con ‘La bola negra’",
+      "url": "https://www.msn.com/es-es/noticias/otras/viva-el-colectivo-lgtbiq-los-javis-arrasan-en-los-goya-ponen-rumbo-a-los-oscar-y-reaccionan-a-su-%C3%A9xito-hist%C3%B3rico-con-la-bola-negra/ar-AA2jFr3E"
+    },
+    "status": "pending"
+  },
   "43736919080fe93776b4b6c131f0bec9": {
     "article": {
       "aliases": [
@@ -1037,6 +1056,25 @@
     "queued": "2026-12-15T02:03:25Z",
     "status": "pending"
   },
+  "66cec94dc8d8a2c8d3eb6be1914efc93": {
+    "article": {
+      "aliases": [
+        "66cec94dc8d8a2c8d3eb6be1914efc93"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Revista SEMANA",
+      "title": "'La bola negra' de Los Javis cada vez más cerca del Oscar al entrar en cinco 'shortlist', incluida Mejor Película Internacional, el mismo día que arrasa con 20 nominaciones ...",
+      "url": "https://www.semana.es/corazon/bola-negra-javis-cada-vez-mas-cerca-oscar-entrar-cinco-shortlist-incluida-mejor-pelicula-internacional-mismo-dia-que-arrasa-20-nominaciones-goya_2823829"
+    },
+    "status": "excluded"
+  },
   "67bf02e6051e8885cddefcb914e856cb": {
     "article": {
       "aliases": [
@@ -1250,6 +1288,25 @@
     },
     "status": "published"
   },
+  "7efebeb0216a5feecc28102217b86ddb": {
+    "article": {
+      "aliases": [
+        "7efebeb0216a5feecc28102217b86ddb"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Agencia EFE",
+      "title": "‘La bola negra’, de Los Javis, es precandidata a los premios Óscar 2027 en cinco categorías",
+      "url": "https://efe.com/cultura/2026-12-15/premios-oscar-la-bola-negra-listra-precandidatas-cine/"
+    },
+    "status": "pending"
+  },
   "8200c485f08da0c29170895d26673403": {
     "article": {
       "aliases": [
@@ -1292,6 +1349,24 @@
     "queued": "2026-12-16T01:31:33Z",
     "status": "pending"
   },
+  "85a917647fdb51c768edd5ab25b5d68f": {
+    "article": {
+      "aliases": [
+        "85a917647fdb51c768edd5ab25b5d68f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-15T19:07:41+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "elDiario.es",
+      "title": "'La bola negra’ continúa con paso firme hacia los Oscar y pasa el primer corte en cinco categorías",
+      "url": "https://www.eldiario.es/cultura/cine/bola-negra-continua-paso-firme-oscar-pasa-primer-corte-cinco-categorias_1_13739291.html"
+    },
+    "status": "pending"
+  },
   "8754b8ee88e45ca0bd706f128d671bcb": {
     "article": {
       "aliases": [
@@ -1309,6 +1384,23 @@
       "url": "https://www.msn.com/es-ar/noticias/otras/la-bola-negra-el-fen%C3%B3meno-imparable-del-cine-espa%C3%B1ol-camino-de-los-%C3%B3scar/ar-AA2jg0lA"
     },
     "status": "duplicate"
+  },
+  "8930141fb69298129ddcb8c7781d1621": {
+    "article": {
+      "aliases": [
+        "8930141fb69298129ddcb8c7781d1621"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL MUNDO",
+      "title": "Los Javis, al asalto de los Oscar: La bola negra es preseleccionada en cinco categorías e iguala el récord de Sirat",
+      "url": "https://www.elmundo.es/cultura/cine/2026/12/15/6b216c1d21efa0ee138b4574.html"
+    },
+    "status": "pending"
   },
   "8a4580361b67e23510d597f1cba29bf3": {
     "article": {
@@ -1381,6 +1473,41 @@
     },
     "issue": 47,
     "queued": "2026-12-15T14:06:46Z",
+    "status": "pending"
+  },
+  "904af8c2bd473954e6862de2a6b62496": {
+    "article": {
+      "aliases": [
+        "904af8c2bd473954e6862de2a6b62496"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "lavozdelsur.es",
+      "title": "‘La bola negra’ en los Oscar: Los Javis superan el primer corte en cinco categorías",
+      "url": "https://www.lavozdelsur.es/cultura/la-bola-negra-en-los-oscar-los-javis-superan-el-primer-corte-en-cinco-categorias.html"
+    },
+    "status": "pending"
+  },
+  "9052096109c71240eb55bef93a27026f": {
+    "article": {
+      "aliases": [
+        "9052096109c71240eb55bef93a27026f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-15T20:12:09+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Público",
+      "title": "'La bola negra', precandidata al Óscar en cinco categorías",
+      "url": "https://www.publico.es/culturas/cine-tv/bola-negra-precandidata-oscar-cinco-categorias.html"
+    },
     "status": "pending"
   },
   "9098e7f05d515bd1447089486c4522d6": {
@@ -1606,6 +1733,24 @@
     },
     "status": "duplicate"
   },
+  "a30a2df23d78f3f5ac9a02cb19a3636b": {
+    "article": {
+      "aliases": [
+        "a30a2df23d78f3f5ac9a02cb19a3636b"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "EL MUNDO",
+      "title": "La bola negra continúa su idilio con la hipérbole e iguala el récord de 20 nominaciones a los Goya",
+      "url": "https://www.elmundo.es/cultura/cine/2026/12/15/6b21054de4d4d8152b8b458c.html"
+    },
+    "status": "excluded"
+  },
   "a6ae99974d4db22a7f18a51cd4d333cb": {
     "article": {
       "aliases": [
@@ -1704,6 +1849,23 @@
     },
     "status": "excluded"
   },
+  "b66ce15f41d6002ca9deedec5955446b": {
+    "article": {
+      "aliases": [
+        "b66ce15f41d6002ca9deedec5955446b"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Antena 3",
+      "title": "La bola negra, de Los Javis, precandidata al Oscar en 5 categorías",
+      "url": "https://www.antena3.com/objetivotv/premios-festivales/bola-negra-javis-precandidata-oscar-5-categorias_202612166b22422713cce313d6128007.html"
+    },
+    "status": "pending"
+  },
   "b84c73398005ba55332ced12ccff51d0": {
     "article": {
       "aliases": [
@@ -1801,6 +1963,25 @@
     "queued": "2026-12-07T15:45:19Z",
     "reviewer": "yoshiki412997",
     "status": "published"
+  },
+  "c5058d756e47c7bd21541fcb70630ffa": {
+    "article": {
+      "aliases": [
+        "c5058d756e47c7bd21541fcb70630ffa"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "LOS40",
+      "title": "'La bola negra', de Los Javis, da un paso de gigante hacia los Oscar: supera el primer corte en cinco categorías",
+      "url": "https://los40.com/2026/12/15/la-bola-negra-de-los-javis-da-un-paso-de-gigante-hacia-los-oscar-supera-el-primer-corte-en-cinco-categorias/"
+    },
+    "status": "pending"
   },
   "c5fe9e943d61ea3938eded0902eef8ce": {
     "article": {
@@ -2055,6 +2236,24 @@
     },
     "status": "excluded"
   },
+  "ddaaf5c299da5595b1c93e9ee961cd4e": {
+    "article": {
+      "aliases": [
+        "ddaaf5c299da5595b1c93e9ee961cd4e"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Andalucía Información",
+      "title": "'La Bola Negra' alcanza las 20 nominaciones a los Goya y comparte el récord histórico con 'El buen patrón'",
+      "url": "https://www.andaluciainformacion.es/cinemascope/bola-negra-alcanza-20-nominaciones-goya-comparte-record-historico-buen-patron/202612152307473567060.html"
+    },
+    "status": "excluded"
+  },
   "de90625799dba1dc76788327c9ae24c7": {
     "article": {
       "aliases": [
@@ -2203,6 +2402,23 @@
       "source": "Telemadrid",
       "title": "'La bola negra' hace historia en los Globos de Oro: siete nominaciones y un hito para el cine español",
       "url": "https://www.telemadrid.es/noticias/cultura/la-bola-negra-siete-nominaciones-globos-de-oro-2027_1_2862415.html"
+    },
+    "status": "excluded"
+  },
+  "eafc58ed729bef52c96c0d29b64ff53c": {
+    "article": {
+      "aliases": [
+        "eafc58ed729bef52c96c0d29b64ff53c"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Vanitatis",
+      "title": "La emoción de los Javis y el equipo de 'La bola negra' por sus 20 nominaciones a los premios Goya: \"¡Historia de España!\"",
+      "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-15/emocion-javis-equipo-bola-negra-20-nominaciones-premios-goya-historia_4484866/"
     },
     "status": "excluded"
   },
