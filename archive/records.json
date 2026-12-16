@@ -209,6 +209,24 @@
     "queued": "2026-12-11T14:03:03Z",
     "status": "pending"
   },
+  "0e726c158a1b9a83715ac3a98b53f783": {
+    "article": {
+      "aliases": [
+        "0e726c158a1b9a83715ac3a98b53f783"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Periódico",
+      "title": "‘La bola negra’, precandidata a los Oscar en 5 categorías, entre ellas la de Mejor Película Internacional",
+      "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261215/bola-negra-javis-precandidata-oscar-137529242"
+    },
+    "status": "pending"
+  },
   "0fd7ef48cfb236490d22e29489e69c09": {
     "article": {
       "aliases": [
@@ -780,6 +798,24 @@
     "queued": "2026-12-08T01:43:15Z",
     "status": "pending"
   },
+  "4a61041a86a108cfe5a05dbe01c76d6f": {
+    "article": {
+      "aliases": [
+        "4a61041a86a108cfe5a05dbe01c76d6f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Alberto Conejero"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "THE OBJECTIVE",
+      "title": "Alberto Conejero, la tercera 'pata' de Los Javis en 'La bola negra' que también esta nominado a los Goya: «Son un orgullo nacional, como Rafa Nadal»",
+      "url": "https://theobjective.com/gente/2026-12-15/alberto-conejero-tercera-pata-javis-bola-negra-nominado-goya/"
+    },
+    "status": "excluded"
+  },
   "4b48ff11e969d501c26c1dfc7f18f09d": {
     "article": {
       "aliases": [
@@ -867,6 +903,23 @@
       "url": "https://www.semana.es/corazon/bola-negra-javis-consigue-once-nominaciones-critics-choice-awards-se-convierte-pelicula-habla-no-inglesa-mas-nominada-historia-guitarricadelafuente-lista_2823473"
     },
     "status": "excluded"
+  },
+  "5763e786c876f6e0c836707c26d3b81f": {
+    "article": {
+      "aliases": [
+        "5763e786c876f6e0c836707c26d3b81f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": "2026-12-15T19:21:41+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "RTVE",
+      "title": "'La bola negra', de Los Javis, precandidata al Oscar en cinco categorías",
+      "url": "https://www.rtve.es/noticias/20261215/bola-negra-javis-precandidata-oscar-cinco-categorias/17359332.shtml"
+    },
+    "status": "pending"
   },
   "5770ccfd9edb0446dec8a4da8aa34e01": {
     "article": {
@@ -1193,6 +1246,44 @@
     },
     "status": "published"
   },
+  "8200c485f08da0c29170895d26673403": {
+    "article": {
+      "aliases": [
+        "8200c485f08da0c29170895d26673403"
+      ],
+      "category": "reparto",
+      "people": [
+        "Milo Quifes",
+        "Carlos González",
+        "Guitarricadelafuente",
+        "Penélope Cruz",
+        "Miguel Bernardeau"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "ATRESPLAYER",
+      "title": "La bola negra: descubre las noticias, vídeos y entrevistas exclusivas disponibles en atresplayer",
+      "url": "https://www.atresplayer.com/actualidad/bola-negra-descubre-noticias-videos-entrevistas-exclusivas-disponibles-atresplayer_202609296abbd37a82932a3cf91d14e3.html"
+    },
+    "status": "pending"
+  },
+  "84469f3b6af4fb7b92180ea7f14dc8fa": {
+    "article": {
+      "aliases": [
+        "84469f3b6af4fb7b92180ea7f14dc8fa"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Euronews on MSN",
+      "title": "La bola negra de Los Javis entra en la carrera por los Oscar en cinco categorías",
+      "url": "https://www.msn.com/es-cl/entretenimiento/cine/la-bola-negra-de-los-javis-entra-en-la-carrera-por-los-oscar-en-cinco-categor%C3%ADas/ar-AA2jCV3p"
+    },
+    "status": "pending"
+  },
   "8754b8ee88e45ca0bd706f128d671bcb": {
     "article": {
       "aliases": [
@@ -1376,6 +1467,23 @@
     },
     "status": "excluded"
   },
+  "97af0ddef0ad68ba7d46dc7a8d205a7f": {
+    "article": {
+      "aliases": [
+        "97af0ddef0ad68ba7d46dc7a8d205a7f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL MUNDO",
+      "title": "La bola negra se cuela en los Oscar y es preseleccionada en cinco categorías",
+      "url": "https://www.elmundo.es/cultura/cine/2026/12/15/6b219ad2fc6c836e768b45a6-video.html"
+    },
+    "status": "pending"
+  },
   "9965e01a2da9e69c4c791eef631aa4d7": {
     "article": {
       "aliases": [
@@ -1455,6 +1563,21 @@
       "url": "https://www.larazon.es/videojuegos/cine/bola-negra-ya-tiene-fecha-estreno-movistar-plus-pelicula-espanola-aspira-oscar-llegara-1-enero-2027_202612116b1954127de908406e5518f0.html"
     },
     "status": "excluded"
+  },
+  "a17eaec9d74d72ed24af490135569a41": {
+    "article": {
+      "aliases": [
+        "a17eaec9d74d72ed24af490135569a41"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-15T19:36:49+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Academia de Cine",
+      "title": "La bola negra entra cinco en ‘shortlist’ de los Oscar",
+      "url": "https://www.academiadecine.com/2026/12/15/la-bola-negra-entra-cinco-shortlist-de-los-oscar/"
+    },
+    "status": "pending"
   },
   "a189fc44b6783756cf840a2fa9bddb37": {
     "article": {
@@ -1811,6 +1934,24 @@
     },
     "status": "excluded"
   },
+  "d27810d347ff6b141b470c5e91b4f4bf": {
+    "article": {
+      "aliases": [
+        "d27810d347ff6b141b470c5e91b4f4bf"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "COPE",
+      "title": "'La bola negra' arrasa e iguala el récord con 20 nominaciones a los Goya 2027",
+      "url": "https://www.cope.es/actualidad/cultura/noticias/bola-negra-arrasa-e-iguala-record-20-nominaciones-goya-2027-20261215_3493997.html"
+    },
+    "status": "excluded"
+  },
   "d5d3b1ff3e5ef7723c07f8096aa74c08": {
     "article": {
       "aliases": [
@@ -1960,6 +2101,23 @@
     },
     "status": "excluded"
   },
+  "e2c3510ac4ba91a88d183047b72a0483": {
+    "article": {
+      "aliases": [
+        "e2c3510ac4ba91a88d183047b72a0483"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Las Provincias",
+      "title": "'La bola negra' continúa su camino hacia los Oscar",
+      "url": "https://www.lasprovincias.es/pantallas/premios-oscar/bola-negra-continua-camino-oscars-20261215201028-ntrc.html"
+    },
+    "status": "pending"
+  },
   "e8e46ee6aece6993c07f417833a6ba39": {
     "article": {
       "aliases": [
@@ -1995,6 +2153,24 @@
     "queued": "2026-12-14T14:19:10Z",
     "status": "pending"
   },
+  "ea0ad7baa697e28f67bd7b518b86d307": {
+    "article": {
+      "aliases": [
+        "ea0ad7baa697e28f67bd7b518b86d307"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Telecinco",
+      "title": "'La bola negra' pasa el primer corte de los Oscar en cinco categorías, incluyendo mejor película internacional",
+      "url": "https://www.telecinco.es/noticias/cultura/20261215/la-bola-negra-primer-corte-oscar-cinco-categorias-incluyendo-mejor-pelicula-internacional_18_020977012.html"
+    },
+    "status": "pending"
+  },
   "ea2a0b1ff8bda5064d58f2bcf59ef85a": {
     "article": {
       "aliases": [
@@ -2011,6 +2187,24 @@
       "source": "Telemadrid",
       "title": "'La bola negra' hace historia en los Globos de Oro: siete nominaciones y un hito para el cine español",
       "url": "https://www.telemadrid.es/noticias/cultura/la-bola-negra-siete-nominaciones-globos-de-oro-2027_1_2862415.html"
+    },
+    "status": "excluded"
+  },
+  "f04cb39d802fb63df87247290d051e3f": {
+    "article": {
+      "aliases": [
+        "f04cb39d802fb63df87247290d051e3f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Mundiario",
+      "title": "La bola negra logra 5 preselecciones para los Oscar y suma 20 nominaciones a los Goya",
+      "url": "https://www.mundiario.com/cineseries/bola-negra-logra-5-preselecciones-oscar-suma-20-nominaciones-goya/20261216001430458624.html"
     },
     "status": "excluded"
   },
