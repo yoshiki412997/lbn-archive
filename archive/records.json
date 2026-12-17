@@ -171,6 +171,21 @@
     },
     "status": "published"
   },
+  "0c8fddefbca6fa734a084ee387ff9abc": {
+    "article": {
+      "aliases": [
+        "0c8fddefbca6fa734a084ee387ff9abc"
+      ],
+      "category": "fotografia-y-arte",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Vanguardia",
+      "title": "El San Sebastián de 3,5 metros de ‘La bola negra’ se instala en la plaza Catalunya",
+      "url": "https://www.lavanguardia.com/cultura/20261216/11710428/bola-negra-exposicion-barcelona-movistar.html"
+    },
+    "status": "pending"
+  },
   "0e0c49e16c178f3e69078cdd678e179a": {
     "article": {
       "aliases": [
@@ -249,6 +264,23 @@
     "queued": "2026-12-16T01:31:31Z",
     "status": "pending"
   },
+  "0f2e2583d9dc9655ecb03975c807274d": {
+    "article": {
+      "aliases": [
+        "0f2e2583d9dc9655ecb03975c807274d"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Revista SEMANA",
+      "title": "Los Javis, en una charla con Oliva Wilde por 'La bola negra': \"Fuimos pareja durante 13 años. 'La invitación' nos conmovió porque tomamos la misma decisión en nuestras ...",
+      "url": "https://www.semana.es/corazon/javis-charla-oliva-wilde-por-bola-negra-fuimos-pareja-durante-13-anos-invitacion-nos-conmovio-porque-tomamos-misma-decision-nuestras-vidas-seguir-siendo-amigos_2823904"
+    },
+    "status": "pending"
+  },
   "0fd7ef48cfb236490d22e29489e69c09": {
     "article": {
       "aliases": [
@@ -305,6 +337,24 @@
     "issue": 22,
     "queued": "2026-12-09T14:09:03Z",
     "status": "pending"
+  },
+  "178f099628942e8f821bd2012a64078c": {
+    "article": {
+      "aliases": [
+        "178f099628942e8f821bd2012a64078c"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Divinity",
+      "title": "La lista completa de nominaciones a los Premios Goya 2027: 'La bola negra', de Los Javis, arrasa con veinte candidaturas",
+      "url": "https://www.divinity.es/actualidad/20261215/premios-goya-2027-nominaciones-listado-completo-bola-negra-arrasa-veinte_18_020965710.html"
+    },
+    "status": "excluded"
   },
   "18d3811ce4e9c71cccd9232b418ec1bc": {
     "article": {
@@ -479,6 +529,24 @@
     "queued": "2026-12-08T13:41:51Z",
     "status": "pending"
   },
+  "27acf3cf5e86e6364db034aab5c1b82b": {
+    "article": {
+      "aliases": [
+        "27acf3cf5e86e6364db034aab5c1b82b"
+      ],
+      "category": "produccion",
+      "people": [
+        "Eva Leira",
+        "Yolanda Serrano"
+      ],
+      "published": "2026-12-17T03:25:56+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Hollywood Creative Alliance’s (HCA) Astra Creative Arts Award Winners",
+      "url": "https://nextbestpicture.com/the-2026-hollywood-creative-alliances-hca-astra-creative-arts-award-winners/"
+    },
+    "status": "excluded"
+  },
   "285650129aa007f94f38778b20e5e2a9": {
     "article": {
       "aliases": [
@@ -514,6 +582,25 @@
       "url": "https://elpais.com/expres/2026-12-08/la-bola-negra-triunfa-en-hollywood-con-siete-nominaciones-a-los-globos-de-oro-2027.html"
     },
     "status": "excluded"
+  },
+  "2a15006ffa1fef3a74240553365112b7": {
+    "article": {
+      "aliases": [
+        "2a15006ffa1fef3a74240553365112b7"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Telecinco",
+      "title": "Los Javis revelan nuevos detalles de su ruptura mientras rodaban 'La bola negra': \"Fue un proceso largo\"",
+      "url": "https://www.telecinco.es/famosos/20261217/los-javis-detalles-ruptura-rodaje-pelicula-la-bola-negra_18_020990121.html"
+    },
+    "status": "pending"
   },
   "2a3ba6366d49b4375292e71b3ea24129": {
     "article": {
@@ -1426,6 +1513,25 @@
     },
     "status": "excluded"
   },
+  "86c379b90b773ecfb80d3f3ba213fcf3": {
+    "article": {
+      "aliases": [
+        "86c379b90b773ecfb80d3f3ba213fcf3"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Guitarricadelafuente",
+        "Penélope Cruz"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Diario AS",
+      "title": "Todos los Oscar a los que aspira ‘La bola negra’: las opciones de la película de los Javis",
+      "url": "https://as.com/meristation/cine/todos-los-oscar-a-los-que-aspira-la-bola-negra-las-opciones-de-la-pelicula-de-los-javis-f202612-n/"
+    },
+    "status": "pending"
+  },
   "8754b8ee88e45ca0bd706f128d671bcb": {
     "article": {
       "aliases": [
@@ -1993,6 +2099,23 @@
     "queued": "2026-12-17T01:24:33Z",
     "status": "pending"
   },
+  "bb213487bd19fd99e00d14101f41a6b8": {
+    "article": {
+      "aliases": [
+        "bb213487bd19fd99e00d14101f41a6b8"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "'Le Figaro', sobre 'La bola negra' el día de su estreno en Francia: «Algunos planos parecen sacados de un anuncio de Jean Paul Gaultier»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/figaro-sobre-bola-negra-dia-estreno-francia-20261217100000-nt.html"
+    },
+    "status": "pending"
+  },
   "bdae61cba09645efcaaa23b6dd65dbed": {
     "article": {
       "aliases": [
@@ -2052,6 +2175,23 @@
     "queued": "2026-12-07T15:45:19Z",
     "reviewer": "yoshiki412997",
     "status": "published"
+  },
+  "c3262ab3ba39a6ca086ccd3efb1d8dcb": {
+    "article": {
+      "aliases": [
+        "c3262ab3ba39a6ca086ccd3efb1d8dcb"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Periódico",
+      "title": "Judit Ferrer, decoradora de 'La bola negra': \"Los Javis te dicen: creed en nosotros, confiad en la visión. Y muchas veces tienes que hacer eso con ellos\"",
+      "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261217/judit-ferrer-decoradora-bola-negra-javis-entrevista-137583001"
+    },
+    "status": "pending"
   },
   "c5058d756e47c7bd21541fcb70630ffa": {
     "article": {
@@ -2547,6 +2687,24 @@
     },
     "issue": 67,
     "queued": "2026-12-17T01:24:34Z",
+    "status": "pending"
+  },
+  "eff63ecce714ddae1d58dcd6d1adc894": {
+    "article": {
+      "aliases": [
+        "eff63ecce714ddae1d58dcd6d1adc894"
+      ],
+      "category": "reparto",
+      "people": [
+        "Penélope Cruz",
+        "Ana López Cobos"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "La diseñadora de vestuario de 'La bola negra' desvela cómo fue vestir a Penélope Cruz: «El día antes de la primera prueba no dormí»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/ana-lopez-cobos-disenadora-vestuario-bola-negra-penelope-cruz-20261217064200-nt.html"
+    },
     "status": "pending"
   },
   "f04cb39d802fb63df87247290d051e3f": {
