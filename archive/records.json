@@ -18,6 +18,24 @@
     "queued": "2026-12-08T01:43:13Z",
     "status": "pending"
   },
+  "02dae75fc7a78b3121d0a705de1fb5b8": {
+    "article": {
+      "aliases": [
+        "02dae75fc7a78b3121d0a705de1fb5b8"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Penélope Cruz"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Periódico",
+      "title": "De la ropa de Penélope Cruz a la escultura original de San Sebastián de 'La bola negra': el universo de Los Javis desembarca en Barcelona en una exposición",
+      "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261216/exposicion-la-bola-negra-los-javis-barcelona-entradas-gratis-horarios-espai-movistar-137552296"
+    },
+    "status": "pending"
+  },
   "032a6c8bdbe507784fdb98a47cd2ac79": {
     "article": {
       "aliases": [
@@ -321,6 +339,24 @@
     "issue": 23,
     "queued": "2026-12-09T14:09:04Z",
     "status": "pending"
+  },
+  "19eca67c671321289f52e326fe24c8a7": {
+    "article": {
+      "aliases": [
+        "19eca67c671321289f52e326fe24c8a7"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-16T05:55:00+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "EL PAÍS",
+      "title": "‘La Bola Negra’ arrasa en las nominaciones de los Goya... y su camino a por el Oscar está cada vez más despejado",
+      "url": "https://elpais.com/expres/2026-12-16/la-bola-negra-arrasa-en-las-nominaciones-de-los-goya-y-su-camino-a-por-el-oscar-esta-cada-vez-mas-despejado.html"
+    },
+    "status": "excluded"
   },
   "1bdc45ec15a6aa4db662065353bab980": {
     "article": {
@@ -1373,6 +1409,21 @@
     "queued": "2026-12-16T13:21:54Z",
     "status": "pending"
   },
+  "862a9ee509392662c9bec0158e6a1ef2": {
+    "article": {
+      "aliases": [
+        "862a9ee509392662c9bec0158e6a1ef2"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-16T14:00:51+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Dallas Fort-Worth Film Critics Association (DFWFCA) Winners",
+      "url": "https://nextbestpicture.com/the-2026-dallas-fort-worth-film-critics-association-dfwfca-winners/"
+    },
+    "status": "excluded"
+  },
   "8754b8ee88e45ca0bd706f128d671bcb": {
     "article": {
       "aliases": [
@@ -1918,6 +1969,26 @@
     "queued": "2026-12-14T14:19:09Z",
     "status": "pending"
   },
+  "b90616b5fc28372525446da5e642fdfe": {
+    "article": {
+      "aliases": [
+        "b90616b5fc28372525446da5e642fdfe"
+      ],
+      "category": "reparto",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Yenesi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "InStyle (Español) on MSN",
+      "title": "Yenesi, sobre ‘La bola negra’: “Me puedo morir tranquila formando parte de ella”",
+      "url": "https://www.msn.com/es-es/noticias/otras/yenesi-sobre-la-bola-negra-me-puedo-morir-tranquila-formando-parte-de-ella/ar-AA2jFktB"
+    },
+    "status": "pending"
+  },
   "bdae61cba09645efcaaa23b6dd65dbed": {
     "article": {
       "aliases": [
@@ -2160,6 +2231,21 @@
       "url": "https://www.cope.es/actualidad/cultura/noticias/bola-negra-arrasa-e-iguala-record-20-nominaciones-goya-2027-20261215_3493997.html"
     },
     "status": "excluded"
+  },
+  "d3ad42a6c8a26137e85e3c6aa624ad8b": {
+    "article": {
+      "aliases": [
+        "d3ad42a6c8a26137e85e3c6aa624ad8b"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "CatalunyaPress",
+      "title": "El universo de “La bola negra” llega a Barcelona con una exposición gratuita en el Espai Movistar",
+      "url": "https://www.catalunyapress.es/articulo/barcelona/2026-12-15/6132802-universo-bola-negra-llega-barcelona-exposicion-gratuita-espai-movistar"
+    },
+    "status": "pending"
   },
   "d5d3b1ff3e5ef7723c07f8096aa74c08": {
     "article": {
@@ -2437,6 +2523,23 @@
       "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-15/emocion-javis-equipo-bola-negra-20-nominaciones-premios-goya-historia_4484866/"
     },
     "status": "excluded"
+  },
+  "ecfc538f01b98d02505fff26466c5864": {
+    "article": {
+      "aliases": [
+        "ecfc538f01b98d02505fff26466c5864"
+      ],
+      "category": "reparto",
+      "people": [
+        "Yenesi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El HuffPost",
+      "title": "De dónde sale la frase de Goyita (Yenesi) en 'La bola negra': \"El corazón de un maricón es un océano lleno de secretos\"",
+      "url": "https://www.huffingtonpost.es/life/cultura/de-donde-viene-frase-goyita-la-bola-negra-el-corazon-maricon-oceano-lleno-secretos-f202612.html"
+    },
+    "status": "pending"
   },
   "f04cb39d802fb63df87247290d051e3f": {
     "article": {
