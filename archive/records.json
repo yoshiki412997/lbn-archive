@@ -1189,6 +1189,24 @@
     "queued": "2026-12-15T02:03:25Z",
     "status": "pending"
   },
+  "6524bf6b9e7fab4961532cc8b85431fa": {
+    "article": {
+      "aliases": [
+        "6524bf6b9e7fab4961532cc8b85431fa"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-17T16:29:38+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Austin Film Critics Association (AFCA) Winners",
+      "url": "https://nextbestpicture.com/the-2026-austin-film-critics-association-afca-winners/"
+    },
+    "status": "excluded"
+  },
   "66cec94dc8d8a2c8d3eb6be1914efc93": {
     "article": {
       "aliases": [
@@ -2011,6 +2029,23 @@
     },
     "status": "excluded"
   },
+  "b36aa215cc9711643a35914acf8b0869": {
+    "article": {
+      "aliases": [
+        "b36aa215cc9711643a35914acf8b0869"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Confidencial on MSN",
+      "title": "Del vestuario al atrezo original de 'La bola negra': lugar, fechas y cómo reservar entrada gratis a la exposición temporal en Barcelona",
+      "url": "https://www.msn.com/es-es/noticias/otras/del-vestuario-al-atrezo-original-de-la-bola-negra-lugar-fechas-y-c%C3%B3mo-reservar-entrada-gratis-a-la-exposici%C3%B3n-temporal-en-barcelona/ar-AA2jNeFR"
+    },
+    "status": "pending"
+  },
   "b54203f4da982083d195cb68a9bf4c9d": {
     "article": {
       "aliases": [
@@ -2681,6 +2716,23 @@
       "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-15/emocion-javis-equipo-bola-negra-20-nominaciones-premios-goya-historia_4484866/"
     },
     "status": "excluded"
+  },
+  "eb979b4aac8b8c8c81e91940adc579b7": {
+    "article": {
+      "aliases": [
+        "eb979b4aac8b8c8c81e91940adc579b7"
+      ],
+      "category": "musica-y-cuerpo",
+      "people": [
+        "María Terremoto"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "lavozdelsur.es",
+      "title": "El gran año de María Terremoto: de 'La bola negra' al especial de TVE con Raphael",
+      "url": "https://www.lavozdelsur.es/ediciones/jerez/el-gran-ano-de-maria-terremoto-de-la-bola-negra-al-especial-de-tve-con-raphael.html"
+    },
+    "status": "pending"
   },
   "ecfc538f01b98d02505fff26466c5864": {
     "article": {
