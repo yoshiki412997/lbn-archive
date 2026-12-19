@@ -414,6 +414,24 @@
     },
     "status": "excluded"
   },
+  "1a6c3782eb6270efa0ade6b9e717cdd2": {
+    "article": {
+      "aliases": [
+        "1a6c3782eb6270efa0ade6b9e717cdd2"
+      ],
+      "category": "reparto",
+      "people": [
+        "Los Javis",
+        "Penélope Cruz"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "ELLE on MSN",
+      "title": "Penélope Cruz a Pedro Pascal sobre 'La bola negra': \"Trabajé durante meses con un coreógrafo pero nunca ensayé con los extras\"",
+      "url": "https://www.msn.com/es-es/estilo/shopping/pen%C3%A9lope-cruz-a-pedro-pascal-sobre-la-bola-negra-trabaj%C3%A9-durante-meses-con-un-core%C3%B3grafo-pero-nunca-ensay%C3%A9-con-los-extras/ar-AA2jJsdp"
+    },
+    "status": "pending"
+  },
   "1bdc45ec15a6aa4db662065353bab980": {
     "article": {
       "aliases": [
@@ -1150,6 +1168,21 @@
     },
     "status": "excluded"
   },
+  "5a5232e34f3df6304e81b0fc616e72d2": {
+    "article": {
+      "aliases": [
+        "5a5232e34f3df6304e81b0fc616e72d2"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Lecturas",
+      "title": "Juan Antonio Bayona, sobre ‘La bola negra’: “Me va a pillar seguro. Está arrasando. Yo me alegraría muchísimo si supera a ‘Lo imposible’. Cuando una película ...",
+      "url": "https://www.lecturas.com/television/juan-antonio-bayona-la-revuelta-sobre-bola-negra-imposible-pelicula_202868"
+    },
+    "status": "pending"
+  },
   "5b5b6c73f1cfd36eda6e0db6e5b4a5e3": {
     "article": {
       "aliases": [
@@ -1379,6 +1412,21 @@
       "url": "https://www.elimparcial.es/noticia/305107/cultura/la-bola-negra-consigue-11-nominaciones-en-los-critics-choice-awards.html"
     },
     "status": "excluded"
+  },
+  "76defc16beda680f45c505ec9e271a8e": {
+    "article": {
+      "aliases": [
+        "76defc16beda680f45c505ec9e271a8e"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "La historiadora María Zozaya Montes explica qué era realmente 'La bola negra': «Un mecanismo de voto binario, las bolas no permiten ninguna duda al manifestar la decisión»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/historiadora-maria-zozaya-montes-explica-bola-negra-sistema-votacion-20261219110000-nt.html"
+    },
+    "status": "pending"
   },
   "78177b8e744ea033e96496f3afbd4d14": {
     "article": {
@@ -1642,6 +1690,23 @@
     },
     "status": "duplicate"
   },
+  "88c946c9b8c9546d45eeac99b434d65b": {
+    "article": {
+      "aliases": [
+        "88c946c9b8c9546d45eeac99b434d65b"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "ABC",
+      "title": "Los Javis, sobre su ruptura durante el rodaje de 'La bola negra': «La película abrió una puerta que necesitábamos enfrentar, ya no estábamos enamorados»",
+      "url": "https://www.abc.es/gente/javis-sobre-ruptura-rodaje-bola-negra-pelicula-bola-negra-20261215073000-nt.html"
+    },
+    "status": "duplicate"
+  },
   "8930141fb69298129ddcb8c7781d1621": {
     "article": {
       "aliases": [
@@ -1750,6 +1815,41 @@
     },
     "issue": 47,
     "queued": "2026-12-15T14:06:46Z",
+    "status": "pending"
+  },
+  "8ede1d61d5ae4edd4bbbccd8f0a88071": {
+    "article": {
+      "aliases": [
+        "8ede1d61d5ae4edd4bbbccd8f0a88071"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "20 minutos",
+      "title": "'La bola negra' se queda fuera de uno de los grandes premios de Hollywood: esta es la razón detrás de su exclusión",
+      "url": "https://www.20minutos.es/cinemania/noticias/bola-negra-fuera-premios-hollywood-razon-exclusion_7073693_0.html"
+    },
+    "status": "pending"
+  },
+  "8fa1842b822432d764d3c998db5651f1": {
+    "article": {
+      "aliases": [
+        "8fa1842b822432d764d3c998db5651f1"
+      ],
+      "category": "reparto",
+      "people": [
+        "Los Javis",
+        "Milo Quifes"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Woman Madame Figaro",
+      "title": "Los estudios de Milo Quifes (25 años), actor de 'La bola negra': \"Estudié cuatro años Biología en Granada, dejé la carrera y me puse a trabajar de camarero y recepcionista\"",
+      "url": "https://woman.elperiodico.com/celebrities/estudios-milo-quifes-bola-negra-cuatro-anos-biologia-granada-camarero-recepcionista-137526813"
+    },
     "status": "pending"
   },
   "904af8c2bd473954e6862de2a6b62496": {
@@ -1949,6 +2049,21 @@
       "source": "Cadena SER",
       "title": "'La bola negra' ya tiene fecha de estreno en plataformas digitales en España: consulta dónde y cuándo podrás ver uno de los mayores éxitos de este año",
       "url": "https://cadenaser.com/nacional/2026/12/07/la-bola-negra-ya-tiene-fecha-de-estreno-en-plataformas-digitales-en-espana-consulta-donde-y-cuando-podras-ver-uno-de-los-mayores-exitos-de-este-ano-cadena-ser/"
+    },
+    "status": "excluded"
+  },
+  "9cf45473fefee64ee36c9e778f8beeee": {
+    "article": {
+      "aliases": [
+        "9cf45473fefee64ee36c9e778f8beeee"
+      ],
+      "category": "direccion-y-guion",
+      "people": [],
+      "published": "2026-12-19T04:32:58+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Utah Film Critics Association (UFCA) Nominations",
+      "url": "https://nextbestpicture.com/the-2026-utah-film-critics-association-ufca-nominations/"
     },
     "status": "excluded"
   },
@@ -2347,6 +2462,21 @@
     "queued": "2026-12-16T13:21:58Z",
     "status": "pending"
   },
+  "c5821cf68f2bdbbf54e1a1ac6b972af5": {
+    "article": {
+      "aliases": [
+        "c5821cf68f2bdbbf54e1a1ac6b972af5"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Heraldo de Aragón on MSN",
+      "title": "La bola negra parte como favorita en la XXXII edición de los Premios Forqué",
+      "url": "https://www.msn.com/es-es/deportes/general/la-bola-negra-parte-como-favorita-en-la-xxxii-edici%C3%B3n-de-los-premios-forqu%C3%A9/ar-AA2jTYXu"
+    },
+    "status": "pending"
+  },
   "c5fe9e943d61ea3938eded0902eef8ce": {
     "article": {
       "aliases": [
@@ -2490,6 +2620,24 @@
       "url": "https://www.altafidelidad.org/nominaciones-a-los-goya-2027/"
     },
     "status": "excluded"
+  },
+  "d1b3c58c530edeb765a47a523cf1b78a": {
+    "article": {
+      "aliases": [
+        "d1b3c58c530edeb765a47a523cf1b78a"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Milo Quifes"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Huelva24",
+      "title": "Milo Quifes, actor onubense de 'La Bola Negra' y candidato al Goya: «Gracias a Los Javis estoy viviendo una vida que nunca pensaba que iba a vivir»",
+      "url": "https://www.huelva24.com/cultura/milo-quifes-actor-onubense-bola-negra-candidato-20261216152427-nth.html"
+    },
+    "status": "pending"
   },
   "d27810d347ff6b141b470c5e91b4f4bf": {
     "article": {
@@ -2802,6 +2950,23 @@
       "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-15/emocion-javis-equipo-bola-negra-20-nominaciones-premios-goya-historia_4484866/"
     },
     "status": "excluded"
+  },
+  "eb45eb9bbbac89ed054dbc1e14ebc546": {
+    "article": {
+      "aliases": [
+        "eb45eb9bbbac89ed054dbc1e14ebc546"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El HuffPost",
+      "title": "'La bola negra' suma una nueva conquista mundial tras su triunfal entrada en los cines de Francia",
+      "url": "https://www.huffingtonpost.es/life/la-bola-negra-suma-nueva-conquista-mundial-triunfal-entrada-cines-francia-f202612.html"
+    },
+    "status": "pending"
   },
   "eb979b4aac8b8c8c81e91940adc579b7": {
     "article": {
