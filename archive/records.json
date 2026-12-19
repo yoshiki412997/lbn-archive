@@ -587,6 +587,23 @@
     },
     "status": "excluded"
   },
+  "29a6c2ddfa60ae824ba14a634d762dc7": {
+    "article": {
+      "aliases": [
+        "29a6c2ddfa60ae824ba14a634d762dc7"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "ABC",
+      "title": "Los Javis, sobre su ruptura durante el rodaje de 'La bola negra': «La película abrió una puerta que necesitábamos enfrentar, ya no estábamos enamorados»",
+      "url": "https://www.abc.es/gente/javis-sobre-ruptura-rodaje-bola-negra-pelicula-20261215073000-nt.html"
+    },
+    "status": "pending"
+  },
   "2a15006ffa1fef3a74240553365112b7": {
     "article": {
       "aliases": [
@@ -931,6 +948,23 @@
       "url": "https://www.elconfidencial.com/cultura/cine/2026-12-15/1qrt-quien-es-yenesi-nominada-actriz-revelacion-bola-negra_4484650/"
     },
     "status": "excluded"
+  },
+  "48954ac2811cf6300ce1f2a2721bfb3f": {
+    "article": {
+      "aliases": [
+        "48954ac2811cf6300ce1f2a2721bfb3f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Confidencial",
+      "title": "Del vestuario al atrezo original de 'La bola negra': lugar, fechas y cómo reservar entrada gratis a la exposición temporal en Barcelona",
+      "url": "https://www.elconfidencial.com/cultura/cine/2026-12-17/bola-negra-exposicion-barcelona-entradas-1qrt_4486771/"
+    },
+    "status": "duplicate"
   },
   "494574a8113459bf9422b9573a7bb725": {
     "article": {
@@ -1311,6 +1345,21 @@
     },
     "status": "excluded"
   },
+  "72c5fcc7b7d747746ae65d38923cea50": {
+    "article": {
+      "aliases": [
+        "72c5fcc7b7d747746ae65d38923cea50"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-18T15:25:30+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Dublin Film Critics Circle (DFCC) Winners",
+      "url": "https://nextbestpicture.com/the-2026-dublin-film-critics-circle-dfcc-winners/"
+    },
+    "status": "excluded"
+  },
   "72f2551a323556ade0cf55f0ad7cdea9": {
     "article": {
       "aliases": [
@@ -1609,6 +1658,24 @@
     "issue": 59,
     "queued": "2026-12-16T13:21:55Z",
     "status": "pending"
+  },
+  "898953cb9462a9671db0a48e72fca9e5": {
+    "article": {
+      "aliases": [
+        "898953cb9462a9671db0a48e72fca9e5"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-18T17:33:05+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Online Association Of Female Film Critics (OAFFC) Nominations",
+      "url": "https://nextbestpicture.com/the-2026-online-association-of-female-film-critics-oaffc-nominations/"
+    },
+    "status": "excluded"
   },
   "8a4580361b67e23510d597f1cba29bf3": {
     "article": {
