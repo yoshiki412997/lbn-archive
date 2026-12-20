@@ -1842,6 +1842,39 @@
     "queued": "2026-12-19T13:07:12Z",
     "status": "pending"
   },
+  "8f86e361ff7971590baa107ce198acc6": {
+    "article": {
+      "aliases": [
+        "8f86e361ff7971590baa107ce198acc6"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL MUNDO",
+      "title": "La bola negra, La bola negra, La bola negra... Los Forqué también se rinden a La bola negra",
+      "url": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html"
+    },
+    "status": "pending"
+  },
+  "8f88e5718624f4a55bff9e4877c75dda": {
+    "article": {
+      "aliases": [
+        "8f88e5718624f4a55bff9e4877c75dda"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-09-28T13:27:18+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Fotogramas",
+      "title": "Final explicado de 'La bola negra': qué significa la escena de la nieve y cuál es su conexión con la obra de Federico García Lorca",
+      "url": "https://www.fotogramas.es/noticias-cine/a73921450/la-bola-negra-pelicula-final-explicado-escena-nieve-significado-javis-conexion-obra-federico-garcia-lorca/"
+    },
+    "status": "pending"
+  },
   "8fa1842b822432d764d3c998db5651f1": {
     "article": {
       "aliases": [
@@ -2138,6 +2171,24 @@
       "url": "https://okdiario.com/cool/television/bbc-corona-bola-negra-lista-mejores-peliculas-2026-21396293"
     },
     "status": "duplicate"
+  },
+  "a205ee611280f97f4978ca289371ad00": {
+    "article": {
+      "aliases": [
+        "a205ee611280f97f4978ca289371ad00"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-19T17:55:20+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Minnesota Film Critics Association (MNFCA) Nominations",
+      "url": "https://nextbestpicture.com/the-2026-minnesota-film-critics-association-mnfca-nominations/"
+    },
+    "status": "excluded"
   },
   "a30a2df23d78f3f5ac9a02cb19a3636b": {
     "article": {
@@ -2688,6 +2739,23 @@
     "queued": "2026-12-17T01:24:34Z",
     "status": "pending"
   },
+  "d54e9bb7eca52c3c90e14161919965b8": {
+    "article": {
+      "aliases": [
+        "d54e9bb7eca52c3c90e14161919965b8"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": "2026-09-25T14:39:32+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Fotogramas",
+      "title": "La historia real de 'La bola negra': Qué ocurrió de verdad y qué es ficción en la película de los Javis y candidata de España a los Premios Oscar",
+      "url": "https://www.fotogramas.es/noticias-cine/a73880311/la-bola-negra-pelicula-javis-historia-real-verdad-mentira-ficcion-lorca-rapun-bombardeo/"
+    },
+    "status": "pending"
+  },
   "d5d3b1ff3e5ef7723c07f8096aa74c08": {
     "article": {
       "aliases": [
@@ -2740,6 +2808,23 @@
     },
     "issue": 16,
     "queued": "2026-12-08T01:43:17Z",
+    "status": "pending"
+  },
+  "dbeaa5d539b81fad5496521971e43bc4": {
+    "article": {
+      "aliases": [
+        "dbeaa5d539b81fad5496521971e43bc4"
+      ],
+      "category": "musica-y-cuerpo",
+      "people": [
+        "Raül Refree"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "Raül Refree: «Quería conseguir que con la música de 'La bola negra' se entendiera la historia con los ojos cerrados»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/raul-refree-musica-la-bola-negra-entrevista-javis-guitarricadelafuente-rosalia-20261217182918-nt.html"
+    },
     "status": "pending"
   },
   "dc5560602cb1d5584c9c3bf6fd9b2d82": {
@@ -2873,6 +2958,21 @@
     "issue": 54,
     "queued": "2026-12-16T01:31:35Z",
     "status": "pending"
+  },
+  "e49e9d3d4478304ba3942be16c0b9ac4": {
+    "article": {
+      "aliases": [
+        "e49e9d3d4478304ba3942be16c0b9ac4"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Agencia EFE",
+      "title": "‘La bola negra’ gana el premio Forqué a la mejor película y ‘El castillo’ a la mejor serie",
+      "url": "https://efe.com/cultura/2026-12-20/bola-negra-premio-forque-mejor-pelicula/"
+    },
+    "status": "excluded"
   },
   "e8e46ee6aece6993c07f417833a6ba39": {
     "article": {
