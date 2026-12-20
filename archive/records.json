@@ -472,6 +472,26 @@
     "queued": "2026-12-08T01:43:14Z",
     "status": "pending"
   },
+  "1c6d7b88f01810145aec54189986d81a": {
+    "article": {
+      "aliases": [
+        "1c6d7b88f01810145aec54189986d81a"
+      ],
+      "category": "fotografia-y-arte",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Ana López Cobos"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mundo Deportivo",
+      "title": "Ana López Cobos, diseñadora de vestuario de 'La bola negra': \"Esa energía con la que Los Javis te hablan de los proyectos, con la que ellos te involucran en lo que hacen ...",
+      "url": "https://www.mundodeportivo.com/elotromundo/television/20261220/1004265214/ana-lopez-cobos-disenadora-vestuario-bola-negra-energia-javis-te-hablan-proyectos-te-involucran-mi-sigue-siendo-exactamente-dct.html"
+    },
+    "status": "pending"
+  },
   "232e9ad2ef8bbb35c1ac7139f2b54149": {
     "article": {
       "aliases": [
@@ -1058,6 +1078,25 @@
       "url": "https://www.abc.es/gente/elenco-bola-negra-reacciona-siete-nominaciones-globos-20261208185743-nt.html"
     },
     "status": "excluded"
+  },
+  "4d8992c57dfcc670cef2859ebb89cfb1": {
+    "article": {
+      "aliases": [
+        "4d8992c57dfcc670cef2859ebb89cfb1"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Alberto Conejero"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Antena 3",
+      "title": "La bola negra",
+      "url": "https://www.antena3.com/temas/la_bola_negra-1"
+    },
+    "status": "pending"
   },
   "4ef914919ade76557d93bdb788c41b89": {
     "article": {
@@ -2425,6 +2464,23 @@
     },
     "issue": 72,
     "queued": "2026-12-17T13:20:41Z",
+    "status": "pending"
+  },
+  "bc773440e2ddc263aa44466c9f4ca5d7": {
+    "article": {
+      "aliases": [
+        "bc773440e2ddc263aa44466c9f4ca5d7"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Okdiario on MSN",
+      "title": "‘La bola negra’ conquista los Premios Forqué 2026 y ‘El castillo’ triunfa entre las series",
+      "url": "https://www.msn.com/es-es/noticias/otras/la-bola-negra-conquista-los-premios-forqu%C3%A9-2026-y-el-castillo-triunfa-entre-las-series/ar-AA2jWsJp"
+    },
     "status": "pending"
   },
   "bdae61cba09645efcaaa23b6dd65dbed": {
