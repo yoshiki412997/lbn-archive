@@ -587,6 +587,23 @@
     "queued": "2026-12-14T14:19:08Z",
     "status": "pending"
   },
+  "25924dd644aa2d6202e50e7158c0e01f": {
+    "article": {
+      "aliases": [
+        "25924dd644aa2d6202e50e7158c0e01f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "ABC",
+      "title": "Llega 'La bola negra' a Movistar Plus: cuándo se podrá ver la película de Los Javis candidata al Oscar en las plataformas",
+      "url": "https://www.abc.es/play/cine/noticias/llega-bola-negra-movistar-plus-podra-ver-20261221070000-nt.html"
+    },
+    "status": "excluded"
+  },
   "2684dead6c75be0ea25b97f599ceed2e": {
     "article": {
       "aliases": [
@@ -930,6 +947,23 @@
       "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74629355/la-bola-negra-nominaciones-los-globos-de-oro-javier-calvo-javier-ambrossi-y-guitarricadelafuente/"
     },
     "status": "excluded"
+  },
+  "3cd1a1e626eae8cd459e66e1fb5ac7aa": {
+    "article": {
+      "aliases": [
+        "3cd1a1e626eae8cd459e66e1fb5ac7aa"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Diario AS",
+      "title": "Glenn Close mira al futuro tras ‘La bola negra’ y deja clara su admiración por el cine español: “Espero haber hecho dos películas más con los Javis”",
+      "url": "https://as.com/meristation/cine/glenn-close-mira-al-futuro-tras-la-bola-negra-y-deja-clara-su-admiracion-por-el-cine-espanol-espero-haber-hecho-dos-peliculas-mas-con-los-javis-f202612-n/"
+    },
+    "status": "pending"
   },
   "3dff5385b54e7ea4fb969e3076b299aa": {
     "article": {
@@ -3386,6 +3420,21 @@
     },
     "issue": 36,
     "queued": "2026-12-12T02:02:31Z",
+    "status": "pending"
+  },
+  "f71a0e041f8a65f660f72a32dc7c35ab": {
+    "article": {
+      "aliases": [
+        "f71a0e041f8a65f660f72a32dc7c35ab"
+      ],
+      "category": "musica-y-cuerpo",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Vanguardia",
+      "title": "'La bola negra' pasa el primer corte de los Oscar en cinco categorías",
+      "url": "https://www.lavanguardia.com/cultura/20261215/11709424/bola-negra-pasa-primer-corte-oscar-cinco-categorias.html"
+    },
     "status": "pending"
   },
   "f8df96153b00f4459f0cbd9accbc29ad": {
