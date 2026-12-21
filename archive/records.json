@@ -303,6 +303,21 @@
     },
     "status": "excluded"
   },
+  "12ddf3112b35c23e342751435badb3ce": {
+    "article": {
+      "aliases": [
+        "12ddf3112b35c23e342751435badb3ce"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-20T16:25:09+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 St. Louis Film Critics Association (StLFCA) Winners",
+      "url": "https://nextbestpicture.com/the-2026-st-louis-film-critics-association-stlfca-winners/"
+    },
+    "status": "excluded"
+  },
   "130a4e6bfae09a775b5447093e0f6c30": {
     "article": {
       "aliases": [
@@ -413,6 +428,23 @@
       "url": "https://elpais.com/expres/2026-12-16/la-bola-negra-arrasa-en-las-nominaciones-de-los-goya-y-su-camino-a-por-el-oscar-esta-cada-vez-mas-despejado.html"
     },
     "status": "excluded"
+  },
+  "1a65c9b67f7f71fb62292753699304b0": {
+    "article": {
+      "aliases": [
+        "1a65c9b67f7f71fb62292753699304b0"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Razón",
+      "title": "\"La bola negra\", precandidata al Oscar en cinco categorías",
+      "url": "https://www.larazon.es/cultura/cine/la-bola-negra-precandidata-al-oscar-en-cinco-categorias_202612166b224663144bf17854db47ec.html"
+    },
+    "status": "duplicate"
   },
   "1a6c3782eb6270efa0ade6b9e717cdd2": {
     "article": {
@@ -1427,6 +1459,21 @@
     },
     "status": "excluded"
   },
+  "722c0d36764c48194a7c34939cc9ee6e": {
+    "article": {
+      "aliases": [
+        "722c0d36764c48194a7c34939cc9ee6e"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Vanitatis",
+      "title": "Lola Dueñas, nominada al Goya por 'La bola negra', revela su faceta en la cocina: huevos a la mexicana",
+      "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-16/lola-duenas-nominada-goya-bola-negra-faceta-cocina_4485693/"
+    },
+    "status": "excluded"
+  },
   "72c5fcc7b7d747746ae65d38923cea50": {
     "article": {
       "aliases": [
@@ -1683,6 +1730,21 @@
     },
     "issue": 58,
     "queued": "2026-12-16T13:21:54Z",
+    "status": "pending"
+  },
+  "86090b81130cce7231ace2a678cf0c04": {
+    "article": {
+      "aliases": [
+        "86090b81130cce7231ace2a678cf0c04"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "Calvo y Ambrossi habían asegurado que 'Incendies', del director canadiense, ha sido uno de sus referentes al crear 'La bola negra'.",
+      "url": "https://www.mujerhoy.com/placeres/cultura/denis-villeneuve-director-dune-sobre-los-javis-inspiracion-bola-negra-20261220080000-nt.html"
+    },
     "status": "pending"
   },
   "862a9ee509392662c9bec0158e6a1ef2": {
@@ -2017,6 +2079,23 @@
     "queued": "2026-12-07T15:45:18Z",
     "reviewer": "yoshiki412997",
     "status": "rejected"
+  },
+  "938ecb1841a3417b6cebaaa6688d1ff3": {
+    "article": {
+      "aliases": [
+        "938ecb1841a3417b6cebaaa6688d1ff3"
+      ],
+      "category": "reparto",
+      "people": [
+        "Guitarricadelafuente"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Periódico",
+      "title": "Guitarricadelafuente ('La bola negra'), sobre el carácter de la gente de Barcelona: \"No son estirados, los de Madrid son peores\"",
+      "url": "https://www.elperiodico.com/es/gente/20261220/guitarricadelafuente-actor-bola-negra-barcelona-madrid-dv-loc-137585994"
+    },
+    "status": "pending"
   },
   "972e06651db29776f00f28c472c06d23": {
     "article": {
