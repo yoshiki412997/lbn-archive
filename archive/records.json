@@ -585,6 +585,25 @@
     "queued": "2026-12-08T13:41:51Z",
     "status": "pending"
   },
+  "24847662019fd7ad04a7dbdb1b90f12d": {
+    "article": {
+      "aliases": [
+        "24847662019fd7ad04a7dbdb1b90f12d"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "Javier Bardem, 57 años, sobre los Javis y 'La bola negra': «Son gente sin ningún tipo de pudor, muy valientes»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/javier-bardem-sobre-javis-bola-negra-20261222110000-nt.html"
+    },
+    "status": "pending"
+  },
   "24bb7aa43bc8ec04345f917a6f137940": {
     "article": {
       "aliases": [
