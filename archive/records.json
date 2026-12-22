@@ -337,6 +337,23 @@
     "queued": "2026-12-12T02:02:30Z",
     "status": "pending"
   },
+  "142b78a0d5ccc8cebf01a50a57cc555a": {
+    "article": {
+      "aliases": [
+        "142b78a0d5ccc8cebf01a50a57cc555a"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Confidencial",
+      "title": "'La bola negra' ya tiene día de estreno en Movistar Plus+: cuándo y por cuánto puedes ver la película de Los Javis que arrasa en premios",
+      "url": "https://www.elconfidencial.com/cultura/2026-12-21/la-bola-negra-estreno-movistar-plus-cuando-cuanto-ver-javis-1qrt_4489738/"
+    },
+    "status": "pending"
+  },
   "147ab27892ccf4e533a837f387a10d77": {
     "article": {
       "aliases": [
@@ -1061,6 +1078,25 @@
     },
     "status": "excluded"
   },
+  "466b9884773e6315f1270f49cb0e4d83": {
+    "article": {
+      "aliases": [
+        "466b9884773e6315f1270f49cb0e4d83"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Última Hora",
+      "title": "'La bola negra', de Los Javis, es precandidata al Óscar en 5 categorías",
+      "url": "https://www.ultimahora.es/noticias/cultura/2026/12/15/2770815/bola-negra-javis-precandidata-oscar-categorias.html"
+    },
+    "status": "pending"
+  },
   "48954ac2811cf6300ce1f2a2721bfb3f": {
     "article": {
       "aliases": [
@@ -1262,6 +1298,24 @@
     },
     "issue": 35,
     "queued": "2026-12-12T02:02:31Z",
+    "status": "pending"
+  },
+  "5877e39cbff83862887c62c1500db74f": {
+    "article": {
+      "aliases": [
+        "5877e39cbff83862887c62c1500db74f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "diarioenpositivo",
+      "title": "'La bola negra' avanza en cinco categorías de los Oscar, incluida mejor película internacional",
+      "url": "https://www.diarioenpositivo.com/cultura/bola-negra-pasa-primer-corte-oscar-cinco-categorias-incluyendo-mejor-pelicula-internacional/20261215204610100747.html"
+    },
     "status": "pending"
   },
   "595aca502eaacb9d5ae6b1f5efdb85d6": {
@@ -1666,6 +1720,24 @@
     "issue": 21,
     "queued": "2026-12-09T01:44:35Z",
     "status": "pending"
+  },
+  "7dbd5958daaaf66501af4db1ecb7efdf": {
+    "article": {
+      "aliases": [
+        "7dbd5958daaaf66501af4db1ecb7efdf"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Guitarricadelafuente"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "El HuffPost",
+      "title": "'La bola negra' sigue su camino hacia los Oscar y pasa el corte en cinco categorías tras arrasar en las nominaciones a los Goya",
+      "url": "https://www.huffingtonpost.es/life/cultura/la-bola-negra-sigue-camino-oscar-pasa-corte-cinco-categorias-arrasar-nominaciones-goya-f202612.html"
+    },
+    "status": "excluded"
   },
   "7ef9c68e003e61cebd04440b598507d3": {
     "article": {
@@ -2096,6 +2168,25 @@
     },
     "status": "excluded"
   },
+  "911a035c43b7e5b321741c8bcb92ea70": {
+    "article": {
+      "aliases": [
+        "911a035c43b7e5b321741c8bcb92ea70"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-21T20:59:30+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Online Association Of Female Film Critics (OAFFC) Winners",
+      "url": "https://nextbestpicture.com/the-2026-online-association-of-female-film-critics-oaffc-winners/"
+    },
+    "status": "excluded"
+  },
   "92fb6d3aa3fa2a3f24e7d9a5694733e0": {
     "article": {
       "aliases": [
@@ -2135,6 +2226,23 @@
     },
     "issue": 94,
     "queued": "2026-12-21T01:48:48Z",
+    "status": "pending"
+  },
+  "94aec27d81fa15e364b7fa922eb425b6": {
+    "article": {
+      "aliases": [
+        "94aec27d81fa15e364b7fa922eb425b6"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Alberto Conejero"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Jaén Hoy",
+      "title": "Jaén se cita con Alberto Conejero tras el éxito de 'La bola negra'",
+      "url": "https://www.jaenhoy.es/ocio/alberto-conejero-bola-negra-jueves-jaen-por-las-letras-coloquio_0_2008681439.html"
+    },
     "status": "pending"
   },
   "972e06651db29776f00f28c472c06d23": {
@@ -3052,6 +3160,23 @@
       "url": "https://www.lavozdelsur.es/vida/pantallazos/lista-completa-de-nominados-a-los-goya-2027-la-bola-negra-arrasa-con-20-sorogoyen-logra-14-y-almodovar-no-entra-en-mejor-pelicula.html"
     },
     "status": "excluded"
+  },
+  "dd80f568d4cf43f8443b03cca7882165": {
+    "article": {
+      "aliases": [
+        "dd80f568d4cf43f8443b03cca7882165"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "ABC",
+      "title": "Antonio Dechent: «A los Javis no los tenía en alta estima cuando me enviaron el guion de 'La bola negra'»",
+      "url": "https://www.abc.es/sevilla/ciudad/antonio-dechent-javis-alta-estima-enviaron-guion-20261220070132-nts.html"
+    },
+    "status": "pending"
   },
   "ddaaf5c299da5595b1c93e9ee961cd4e": {
     "article": {
