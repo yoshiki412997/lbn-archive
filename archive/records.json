@@ -356,6 +356,21 @@
     "queued": "2026-12-22T01:28:34Z",
     "status": "pending"
   },
+  "146af64497d9b75cb38fb4dd429157ae": {
+    "article": {
+      "aliases": [
+        "146af64497d9b75cb38fb4dd429157ae"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "spoiler",
+      "title": "Review de La Bola Negra, el dolor de no poder vivir libremente",
+      "url": "https://spoiler.mx/review-de-la-bola-negra/"
+    },
+    "status": "excluded"
+  },
   "147ab27892ccf4e533a837f387a10d77": {
     "article": {
       "aliases": [
@@ -1543,6 +1558,23 @@
       "url": "https://www.abc.es/cultura/bola-negra-alcanza-nominaciones-comparte-record-historico-20261215143641-nt.html"
     },
     "status": "excluded"
+  },
+  "70c01aa66eac2c66e9f2ded08bd7eac8": {
+    "article": {
+      "aliases": [
+        "70c01aa66eac2c66e9f2ded08bd7eac8"
+      ],
+      "category": "reparto",
+      "people": [
+        "Penélope Cruz"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Telva",
+      "title": "Penélope Cruz (52 años), actriz de 'La bola negra' y 'La invitación': \"En Navidad nos reunimos todos juntos alrededor de una mesa a charlar y jugar al Rummikub\"",
+      "url": "https://www.telva.com/celebrities/2026/12/22/6b2a407c02136eb0668b45a2.html"
+    },
+    "status": "pending"
   },
   "70c391fdec7d9897f0af4f624de2ac3a": {
     "article": {
@@ -2929,6 +2961,23 @@
     },
     "status": "excluded"
   },
+  "cb72b74bbd211e355dd95e530f69cba4": {
+    "article": {
+      "aliases": [
+        "cb72b74bbd211e355dd95e530f69cba4"
+      ],
+      "category": "reparto",
+      "people": [
+        "Carmen Machi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL PAÍS",
+      "title": "‘La bola negra’, la serie ‘El castillo’ y Javier Bardem y Victoria Luengo triunfan en los premios Forqué 2026",
+      "url": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html"
+    },
+    "status": "pending"
+  },
   "cc1455e58f1d20de5cf98516ac38d8ed": {
     "article": {
       "aliases": [
@@ -3097,6 +3146,40 @@
       "url": "https://cadenaser.com/nacional/2026/12/15/nominaciones-a-los-goya-2027-la-bola-negra-arrasa-con-20-candidaturas-e-iguala-el-record-historico-de-el-buen-patron-cadena-ser/"
     },
     "status": "excluded"
+  },
+  "d840034c1d9e968a0407915f76843b84": {
+    "article": {
+      "aliases": [
+        "d840034c1d9e968a0407915f76843b84"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Periódico",
+      "title": "Adam Jezierski (36 años) celebra el éxito de 'La bola negra' de una forma peculiar: \"Me he criado con Javi, se lo han trabajado muchísimo\"",
+      "url": "https://www.elperiodico.com/cuore/famosos/2026/12/22/adam-jezierski-36-anos-celebra-137737337"
+    },
+    "status": "pending"
+  },
+  "d91d37a5af766a5c7da0236492b10dfc": {
+    "article": {
+      "aliases": [
+        "d91d37a5af766a5c7da0236492b10dfc"
+      ],
+      "category": "reparto",
+      "people": [
+        "Milo Quifes",
+        "Carlos González",
+        "Yenesi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Merca2 on MSN",
+      "title": "Marc Giró recibe en ‘Cara al Show’ a los protagonistas de ‘La bola negra’ y a María Patiño y Alana S Portero",
+      "url": "https://www.msn.com/es-es/entretenimiento/celebridades/marc-gir%C3%B3-recibe-en-cara-al-show-a-los-protagonistas-de-la-bola-negra-y-a-mar%C3%ADa-pati%C3%B1o-y-alana-s-portero/ar-AA2k7urV"
+    },
+    "status": "pending"
   },
   "da878cc20eec259e16278dda480fc339": {
     "article": {
@@ -3504,6 +3587,23 @@
       "url": "https://www.mundiario.com/cineseries/bola-negra-logra-5-preselecciones-oscar-suma-20-nominaciones-goya/20261216001430458624.html"
     },
     "status": "excluded"
+  },
+  "f1c928d7b662dffeab6dc8773eb9d91a": {
+    "article": {
+      "aliases": [
+        "f1c928d7b662dffeab6dc8773eb9d91a"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "CatalunyaPress",
+      "title": "‘La bola negra’ sale de la pantalla: Barcelona estrena una exposición gratuita con las piezas originales del rodaje",
+      "url": "https://www.catalunyapress.es/articulo/cultura/2026-12-17/6135762-bola-negra-sale-pantalla-barcelona-estrena-exposicion-gratuita-piezas-originales-rodaje"
+    },
+    "status": "pending"
   },
   "f239bf0d514ab5dd2ce199055f2bc8a0": {
     "article": {
