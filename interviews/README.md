@@ -1,4 +1,4 @@
-# 《黑球》访谈与报道
+# 《黑球》访谈、报道与历史文献
 
 [返回 LBN Archive](../README.md)
 
@@ -24,6 +24,10 @@
 ## 相关报道
 
 - **El País** · [Campofrío 圣诞广告向《黑球》致敬](el-pais-campofrio.md) · 中西对照。Isaki Lacuesta 执导《Generaciones》的拍摄故事。
+
+## 历史文献
+
+- **Rafael Rodríguez Rapún** · [大学剧团——「棚屋」（La Barraca）](rafael-rapun-la-barraca.md) · 《Almanaque literario 1935》，第 275–277 页。中西对照，新译。Rapún 记述剧团的创办、巡演与艺术实验。
 
 ---
 
