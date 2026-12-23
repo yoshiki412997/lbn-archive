@@ -62,6 +62,23 @@
     "reviewer": "yoshiki412997",
     "status": "rejected"
   },
+  "043fa4121e3048432921929377dcf1e2": {
+    "article": {
+      "aliases": [
+        "043fa4121e3048432921929377dcf1e2"
+      ],
+      "category": "reparto",
+      "people": [
+        "Miguel Bernardeau"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "20 minutos",
+      "title": "Miguel Bernardeau ('La bola negra') defiende sus inicios: \"Con todo el respeto, ya le gustaría a mucha gente haber hecho 'Élite\"",
+      "url": "https://www.20minutos.es/cinemania/noticias/miguel-bernardeau-entrevista-bola-negra-defiende-inicios-respeto-elite-1899_7074752_0.html"
+    },
+    "status": "pending"
+  },
   "054d3cb07989a551694b446ec96cf58a": {
     "article": {
       "aliases": [
@@ -171,6 +188,23 @@
     },
     "status": "published"
   },
+  "0c6871b02ad82ecb837de248cb2d0565": {
+    "article": {
+      "aliases": [
+        "0c6871b02ad82ecb837de248cb2d0565"
+      ],
+      "category": "reparto",
+      "people": [
+        "Miguel Bernardeau"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "20 minutos on MSN",
+      "title": "Miguel Bernardeau ('La bola negra') defiende sus inicios: \"Con todo el respeto, ya le gustaría a mucha gente haber hecho 'Élite'\"",
+      "url": "https://www.msn.com/es-es/entretenimiento/general/miguel-bernardeau-la-bola-negra-defiende-sus-inicios-con-todo-el-respeto-ya-le-gustar%C3%ADa-a-mucha-gente-haber-hecho-%C3%A9lite/ar-AA2kaPA0"
+    },
+    "status": "duplicate"
+  },
   "0c8fddefbca6fa734a084ee387ff9abc": {
     "article": {
       "aliases": [
@@ -264,6 +298,25 @@
     },
     "issue": 48,
     "queued": "2026-12-16T01:31:31Z",
+    "status": "pending"
+  },
+  "0ee8d48708ae4dd4df3e8b1f48602565": {
+    "article": {
+      "aliases": [
+        "0ee8d48708ae4dd4df3e8b1f48602565"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "Uno de los principales periódicos de India, sobre 'La bola negra' de 'Los Javis': «Es imposible clasificar de manera convencional una película tan ambiciosa»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/periodico-india-critica-la-bola-negra-pelicula-los-javis-20261223122931-nt.html"
+    },
     "status": "pending"
   },
   "0f2e2583d9dc9655ecb03975c807274d": {
@@ -1137,6 +1190,21 @@
     "queued": "2026-12-22T01:28:35Z",
     "status": "pending"
   },
+  "484be11878d25730c18bfe1da96711a5": {
+    "article": {
+      "aliases": [
+        "484be11878d25730c18bfe1da96711a5"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Televisero",
+      "title": "'La Bola Negra' cierra el año de 'Cara al Show': Los actores de su reparto que acuden hoy al programa de La Sexta",
+      "url": "https://eltelevisero.huffingtonpost.es/2026/12/la-bola-negra-cierra-el-ano-de-cara-al-show-los-actores-de-su-reparto-que-acuden-hoy-al-programa-de-la-sexta/"
+    },
+    "status": "pending"
+  },
   "48954ac2811cf6300ce1f2a2721bfb3f": {
     "article": {
       "aliases": [
@@ -1411,6 +1479,21 @@
       "url": "https://www.europapress.es/cultura/cine-00128/noticia-bola-negra-alcanza-20-nominaciones-comparte-record-historico-goya-buen-patron-20261215112942.html"
     },
     "status": "excluded"
+  },
+  "5b5f211278571e848ffd609f2b9184d3": {
+    "article": {
+      "aliases": [
+        "5b5f211278571e848ffd609f2b9184d3"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Telva on MSN",
+      "title": "Lola Dueñas (55 años), actriz de 'La bola negra': \"Esta Navidad voy a descansar, tengo que estudiar también pero sobre todo voy a descansar\"",
+      "url": "https://www.msn.com/es-es/noticias/otras/lola-due%C3%B1as-55-a%C3%B1os-actriz-de-la-bola-negra-esta-navidad-voy-a-descansar-tengo-que-estudiar-tambi%C3%A9n-pero-sobre-todo-voy-a-descansar/ar-AA2kcfIN"
+    },
+    "status": "pending"
   },
   "5c477fb29390cbdf7ba7ba879f30d042": {
     "article": {
