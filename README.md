@@ -1,6 +1,10 @@
 # lbn-archive
 La bola negra — Creative Research Archive
 
+## [《黑球》访谈与报道 · Interviews](interviews/README.md)
+
+精校访谈、相关报道及《紫外线》首发访谈的 HTML 图文版。
+
 ## RSS V2
 
 The five published categories keep their original feed URLs, channel metadata, and historical items. [LBN · Pending Review](https://yoshiki412997.github.io/lbn-archive/pending-review.xml) is also listed in the site's OPML and can be added individually to Reeder Classic.
@@ -23,7 +27,7 @@ Open the candidate from Reeder or [GitHub Issues](https://github.com/yoshiki4129
 | `duplicate` | Records the duplicate and prevents future requeueing. You can add a public link to the earlier article in an Issue comment for reference. |
 | No decision label | Keeps the article in the pending feed. |
 
-Only label events attributable to the owner or an authorized reviewer can make a decision. If an unauthorized user applied a decision label, remove it and apply it again from an authorized account. Remove conflicting labels before approving. Decisions are recorded once and the workflow closes completed Issues. Comments and edits are not commands. Use Issues for public source metadata only. Keep private notes and full translations outside GitHub.
+Only label events attributable to the owner or an authorized reviewer can make a decision. If an unauthorized user applied a decision label, remove it and apply it again from an authorized account. Remove conflicting labels before approving. Decisions are recorded once and the workflow closes completed Issues. Comments and edits are not commands. Use Issues for public source metadata only. Keep private notes and unpublished drafts outside GitHub.
 
 ### Discovery and maintenance
 
