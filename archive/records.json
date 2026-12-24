@@ -18,6 +18,23 @@
     "queued": "2026-12-08T01:43:13Z",
     "status": "pending"
   },
+  "02b512287809af5e59f787a5900b3fbb": {
+    "article": {
+      "aliases": [
+        "02b512287809af5e59f787a5900b3fbb"
+      ],
+      "category": "reparto",
+      "people": [
+        "Miguel Bernardeau"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "20 minutos",
+      "title": "Miguel Bernardeau ('La bola negra') defiende sus inicios: \"Con todo el respeto, ya le gustaría a mucha gente haber hecho 'Élite\"",
+      "url": "https://www.20minutos.es/cinemania/noticias/miguel-bernardeau-entrevista-bola-negra-defiende-inicios-respeto-haber-hecho-elite-1899_7074752_0.html"
+    },
+    "status": "duplicate"
+  },
   "02dae75fc7a78b3121d0a705de1fb5b8": {
     "article": {
       "aliases": [
@@ -1667,6 +1684,23 @@
     },
     "status": "excluded"
   },
+  "6c879b29e2d0cb194f06926dc19f2675": {
+    "article": {
+      "aliases": [
+        "6c879b29e2d0cb194f06926dc19f2675"
+      ],
+      "category": "reparto",
+      "people": [
+        "Carlos González"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "Carlos González (29 años) desvela el consejo que le dio Javier Cámara y que aplicó en 'La bola negra': «Carlos, cariño, respira»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/carlos-gonzalez-anos-desvela-consejo-dio-javier-20261224070000-nt.html"
+    },
+    "status": "pending"
+  },
   "70c01aa66eac2c66e9f2ded08bd7eac8": {
     "article": {
       "aliases": [
@@ -2080,6 +2114,25 @@
     },
     "status": "duplicate"
   },
+  "888e5d0160d18f542f1c89a645870edf": {
+    "article": {
+      "aliases": [
+        "888e5d0160d18f542f1c89a645870edf"
+      ],
+      "category": "reparto",
+      "people": [
+        "Milo Quifes",
+        "Carlos González",
+        "Yenesi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "ATRESplayer",
+      "title": "Yenesi ante su nominación al Goya por La bola negra: \"¡Ya era hora! Con la cantidad de mujeres trans que hay en el cine”.",
+      "url": "https://www.atresplayer.com/lasexta/actualidad/yenesi-nominacion-goya-bola-negra-era-hora-cantidad-mujeres-trans-que-hay-cine_202612226b2cf449187d0d4959bebecc.html"
+    },
+    "status": "pending"
+  },
   "88c946c9b8c9546d45eeac99b434d65b": {
     "article": {
       "aliases": [
@@ -2150,6 +2203,21 @@
     "issue": 28,
     "queued": "2026-12-10T14:15:32Z",
     "status": "pending"
+  },
+  "8bdd87f57ad734fc32f7e5b41f0877f8": {
+    "article": {
+      "aliases": [
+        "8bdd87f57ad734fc32f7e5b41f0877f8"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Castellón Plaza",
+      "title": "'La bola negra' iguala el récord de nominaciones en unos Goya con gran presencia del audiovisual valenciano",
+      "url": "https://castellonplaza.com/castellonplaza/cultura748/la-bola-negra-iguala-el-record-de-nominaciones-en-unos-premios-goya-con-gran-presencia-del-audiovisual-valenciano"
+    },
+    "status": "excluded"
   },
   "8d12d00547905baef8a0594ee6eeb138": {
     "article": {
@@ -2966,6 +3034,24 @@
     "queued": "2026-12-17T13:20:42Z",
     "status": "pending"
   },
+  "c4e0fda3ecc16b4c2ab1313e080cd21e": {
+    "article": {
+      "aliases": [
+        "c4e0fda3ecc16b4c2ab1313e080cd21e"
+      ],
+      "category": "reparto",
+      "people": [
+        "Javier Calvo",
+        "Carlos González"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "InStyle (Español)",
+      "title": "Carlos González ('La bola negra'): “Después de Cannes, me rompí el pie y estuve con mi abuela 2 meses\"",
+      "url": "https://www.instyle.es/celebrities/carlos-gonzalez-la-bola-negra_74510"
+    },
+    "status": "pending"
+  },
   "c5058d756e47c7bd21541fcb70630ffa": {
     "article": {
       "aliases": [
@@ -3469,6 +3555,24 @@
     "queued": "2026-12-15T02:03:25Z",
     "status": "pending"
   },
+  "dfab863e4f14be81459c3cde49effc08": {
+    "article": {
+      "aliases": [
+        "dfab863e4f14be81459c3cde49effc08"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Kinótico",
+      "title": "Las 50 mejores películas de 2026 según los votos del Top Kinótico: 'La bola negra' arrasa con todo",
+      "url": "https://kinotico.es/actualidad/2026-12-22/las-50-mejores-peliculas-de-2026-segun-los-votos-del-top-kinotico-la-bola-negra-arrasa-con-todo"
+    },
+    "status": "pending"
+  },
   "e20c881e10271c3ee41f17eff474039d": {
     "article": {
       "aliases": [
@@ -3517,6 +3621,23 @@
       "url": "https://efe.com/cultura/2026-12-20/bola-negra-premio-forque-mejor-pelicula/"
     },
     "status": "excluded"
+  },
+  "e6e58b7c5c386d49bef4f973ce99f0a3": {
+    "article": {
+      "aliases": [
+        "e6e58b7c5c386d49bef4f973ce99f0a3"
+      ],
+      "category": "reparto",
+      "people": [
+        "Milo Quifes"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Lecturas",
+      "title": "Milo Quifes ('La bola negra'): “Yo salí del casting y me compré un piano en Wallapop para aprender, para practicar todos los días. Seis meses practicando la canción que ...",
+      "url": "https://www.lecturas.com/television/milo-quifes-la-bola-negra-yo-sali-del-casting-y-me-compre-un-piano-en-wallapop-para-aprender-para-practicar-todos-los-dias_203355"
+    },
+    "status": "pending"
   },
   "e8e46ee6aece6993c07f417833a6ba39": {
     "article": {
@@ -3739,6 +3860,24 @@
       "url": "https://www.abc.es/play/cine/noticias/bola-negra-fecha-estreno-espana-podra-ver-20261207131438-nt.html"
     },
     "status": "excluded"
+  },
+  "f3da5284c17845ffea51b8e56898c3ce": {
+    "article": {
+      "aliases": [
+        "f3da5284c17845ffea51b8e56898c3ce"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-09-20T06:08:04+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Fotogramas",
+      "title": "Javier Calvo y Javier Ambrossi, directores de 'La bola negra': \"Todo el mundo nos decía que elimináramos la escena de Lorca y ha terminado siendo el diálogo más bonito que hemos escrito en nuestra vid",
+      "url": "https://www.fotogramas.es/noticias-cine/a73798014/javier-calvo-javier-ambrossi-javis-directores-la-bola-negra-pelicula-entrevista-relacion/"
+    },
+    "status": "pending"
   },
   "f4026c0d9f6c56335c341ed8033a792a": {
     "article": {
