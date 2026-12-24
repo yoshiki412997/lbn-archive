@@ -937,6 +937,23 @@
     },
     "status": "excluded"
   },
+  "3115c725d3c4ea6969c03789aac6f821": {
+    "article": {
+      "aliases": [
+        "3115c725d3c4ea6969c03789aac6f821"
+      ],
+      "category": "reparto",
+      "people": [
+        "Miguel Bernardeau"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "20 minutos on MSN",
+      "title": "Miguel Bernardeau ('La bola negra') defiende sus inicios: \"Con todo el respeto, ya le gustaría a mucha gente haber hecho 'Élite'\"",
+      "url": "https://www.msn.com/es-es/entretenimiento/celebridades/miguel-bernardeau-la-bola-negra-defiende-sus-inicios-con-todo-el-respeto-ya-le-gustar%C3%ADa-a-mucha-gente-haber-hecho-%C3%A9lite/ar-AA2kaPA0"
+    },
+    "status": "duplicate"
+  },
   "335a362d1b24cfac85ddf4276907cb66": {
     "article": {
       "aliases": [
@@ -3853,6 +3870,21 @@
       "source": "ABC",
       "title": "'La bola negra' triunfa en las nominaciones a los Globos de Oro y optará a siete premios, entre ellos mejor película",
       "url": "https://www.abc.es/play/cine/bola-negra-triunfa-nominaciones-globos-oro-optara-20261207142151-nt.html"
+    },
+    "status": "excluded"
+  },
+  "fc2d8ac9a20ecf4cf4aa26c31dd0d1e8": {
+    "article": {
+      "aliases": [
+        "fc2d8ac9a20ecf4cf4aa26c31dd0d1e8"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-23T17:13:24+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 New Jersey Film Critics Circle (NJFCC) Nominations",
+      "url": "https://nextbestpicture.com/the-2026-new-jersey-film-critics-circle-njfcc-nominations/"
     },
     "status": "excluded"
   }
