@@ -807,6 +807,25 @@
     },
     "status": "excluded"
   },
+  "29294bf5f11ac390e2565220c8563755": {
+    "article": {
+      "aliases": [
+        "29294bf5f11ac390e2565220c8563755"
+      ],
+      "category": "reparto",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Guitarricadelafuente"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Lecturas",
+      "title": "Guitarricadelafuente ('La bola negra'): “Yo le decía a Javier Calvo: 'Soy de los tuyos'. Si me tengo que meter en el río, me meto en el río”",
+      "url": "https://www.lecturas.com/actualidad/guitarricadelafuente-bola-negra-ambrossi-tiene-vision-mas-concreta-y-calvo-es-mas-expansivo-yo-le-decia-a-calvo-soy-tuyos-si-me-tengo-que-meter-rio-me-meto-rio_203309"
+    },
+    "status": "pending"
+  },
   "29a6c2ddfa60ae824ba14a634d762dc7": {
     "article": {
       "aliases": [
@@ -1885,6 +1904,24 @@
       "url": "https://www.elcorreo.com/culturas/cine/bola-negra-historia-globos-oro-siete-nominaciones-20261207143205-nt.html"
     },
     "status": "excluded"
+  },
+  "7b9acee3e4559ae555f9640aafebfe00": {
+    "article": {
+      "aliases": [
+        "7b9acee3e4559ae555f9640aafebfe00"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Alberto Conejero"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Revista SEMANA",
+      "title": "Alberto Conejero, guionista de 'La bola negra': \"Los Javis me dijeron 'tú escribe como si no fuera a existir el rodaje'. Es bonito intentar romper los cauces de lo que tú ...",
+      "url": "https://www.semana.es/corazon/alberto-conejero-guionista-bola-negra-es-mi-primer-guion-que-se-convierte-pelicula-este-es-pocos-oficios-que-se-permite-que-trabajo-avance-sin-remuneracion_2824165"
+    },
+    "status": "pending"
   },
   "7d3a4eb6feb5918318af609da48bc276": {
     "article": {
@@ -3259,6 +3296,25 @@
     },
     "status": "excluded"
   },
+  "d0171092bfbe57d81fb3161994ef8b3a": {
+    "article": {
+      "aliases": [
+        "d0171092bfbe57d81fb3161994ef8b3a"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "okdiario",
+      "title": "El consejo de Almodóvar que cambió ‘La bola negra’ de Los Javis: «Lo tenéis que hacer»",
+      "url": "https://okdiario.com/cool/famosos/consejo-almodovar-que-cambio-bola-negra-javis-lo-teneis-que-hacer-20465398"
+    },
+    "status": "pending"
+  },
   "d1b3c58c530edeb765a47a523cf1b78a": {
     "article": {
       "aliases": [
@@ -4038,5 +4094,24 @@
       "url": "https://nextbestpicture.com/the-2026-new-jersey-film-critics-circle-njfcc-nominations/"
     },
     "status": "excluded"
+  },
+  "fc548f10c734efcaea552bf7f6da40a7": {
+    "article": {
+      "aliases": [
+        "fc548f10c734efcaea552bf7f6da40a7"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Confidencial",
+      "title": "\"¿Alguien por aquí de Madrid?\": las frases más memorables de 'La bola negra' con las que el guion de los Javis pasará a la historia",
+      "url": "https://www.elconfidencial.com/cultura/cine/2026-10-03/la-bola-negra-frases-citas-memorables-guion-1qrt_4437021/"
+    },
+    "status": "pending"
   }
 }
