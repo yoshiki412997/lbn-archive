@@ -1579,6 +1579,21 @@
     "reviewer": "yoshiki412997",
     "status": "rejected"
   },
+  "5e00a7654846abcf7c3404b561fdc7f2": {
+    "article": {
+      "aliases": [
+        "5e00a7654846abcf7c3404b561fdc7f2"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "Inde Navarrette, actriz estadounidense de 25 años, sobre 'La bola negra': «No me lo esperaba. Yo pensaba: ¿a dónde va esto?»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/inde-navarrette-actriz-estadounidense-anos-sobre-bola-20261223140000-nt.html"
+    },
+    "status": "pending"
+  },
   "5f35e86b55194ac6e1715c22f73c6dbe": {
     "article": {
       "aliases": [
@@ -2468,6 +2483,23 @@
       "url": "https://nextbestpicture.com/the-2026-online-association-of-female-film-critics-oaffc-winners/"
     },
     "status": "excluded"
+  },
+  "9277483ad84db8d8b654751687d42e64": {
+    "article": {
+      "aliases": [
+        "9277483ad84db8d8b654751687d42e64"
+      ],
+      "category": "musica-y-cuerpo",
+      "people": [
+        "María Terremoto"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "lavozdelsur.es",
+      "title": "La emocionante actuación de María Terremoto con Raphael en Nochebuena: el broche al año de éxitos, boda y 'La bola negra'",
+      "url": "https://www.lavozdelsur.es/vida/pantallazos/la-emocionante-actuacion-de-maria-terremoto-con-raphael-en-nochebuena-el-broche-al-ano-de-exitos-boda-y-la-bola-negra.html"
+    },
+    "status": "pending"
   },
   "92fb6d3aa3fa2a3f24e7d9a5694733e0": {
     "article": {
@@ -3412,6 +3444,26 @@
       "url": "https://cadenaser.com/nacional/2026/12/15/nominaciones-a-los-goya-2027-la-bola-negra-arrasa-con-20-candidaturas-e-iguala-el-record-historico-de-el-buen-patron-cadena-ser/"
     },
     "status": "excluded"
+  },
+  "d7d7014a708f75dbcda71e576c3635e0": {
+    "article": {
+      "aliases": [
+        "d7d7014a708f75dbcda71e576c3635e0"
+      ],
+      "category": "reparto",
+      "people": [
+        "Los Javis",
+        "Milo Quifes",
+        "Carlos González",
+        "Yenesi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Revista SEMANA",
+      "title": "Carlos González: “Mi padre es muy espiritual, abraza hasta árboles. En mi primer casting, años antes de 'La bola negra', metió en una botella hojas que conserva. Me apoya ...",
+      "url": "https://www.semana.es/corazon/carlos-gonzalez-mi-primer-casting-anos-antes-la-bola-negra-mi-padre-estaba-fuera-me-apoya-siempre-conservo-botella-que-metio-hojas-dentro-es-muy-espiritual-abraza-arboles_2824268"
+    },
+    "status": "pending"
   },
   "d840034c1d9e968a0407915f76843b84": {
     "article": {
