@@ -2998,6 +2998,25 @@
     "queued": "2026-12-17T01:24:33Z",
     "status": "pending"
   },
+  "b96145c89aab0201f7ddabe6ff4d9d98": {
+    "article": {
+      "aliases": [
+        "b96145c89aab0201f7ddabe6ff4d9d98"
+      ],
+      "category": "reparto",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Yenesi"
+      ],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "El Confidencial on MSN",
+      "title": "Yenesi, primera actriz trans nominada al Goya, sobre 'La bola negra': \"Ya me puedo morir tranquila formando parte de ella\"",
+      "url": "https://www.msn.com/es-es/entretenimiento/celebridades/yenesi-primera-actriz-trans-nominada-al-goya-sobre-la-bola-negra-ya-me-puedo-morir-tranquila-formando-parte-de-ella/ar-AA2kmq3U"
+    },
+    "status": "excluded"
+  },
   "bb213487bd19fd99e00d14101f41a6b8": {
     "article": {
       "aliases": [
@@ -4103,6 +4122,24 @@
     },
     "issue": 20,
     "queued": "2026-12-08T13:41:53Z",
+    "status": "pending"
+  },
+  "f9295575a35fccf0aa7d2095cdaf113c": {
+    "article": {
+      "aliases": [
+        "f9295575a35fccf0aa7d2095cdaf113c"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "mundoplus.tv",
+      "title": "«La bola negra», la película Original Movistar Plus de Javier Calvo y Javier Ambrossi, preseleccionada en cinco categorías de los premios Oscar",
+      "url": "https://www.mundoplus.tv/cine/la-bola-negra-la-pelicula-original-movistar-plus-de-javier-calvo-y-javier-ambrossi-preseleccionada-en-cinco-categorias-de-los-premios-oscar/"
+    },
     "status": "pending"
   },
   "f94fef94fb7f669ba50af63babcfa32c": {
