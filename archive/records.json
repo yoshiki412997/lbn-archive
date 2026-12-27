@@ -3754,6 +3754,24 @@
     "queued": "2026-12-16T01:31:35Z",
     "status": "pending"
   },
+  "e37806a587be70468d0708a1c5606705": {
+    "article": {
+      "aliases": [
+        "e37806a587be70468d0708a1c5606705"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": "2026-12-26T17:55:00+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 Minnesota Film Critics Association (MNFCA) Winners",
+      "url": "https://nextbestpicture.com/the-2026-minnesota-film-critics-association-mnfca-winners/"
+    },
+    "status": "excluded"
+  },
   "e49e9d3d4478304ba3942be16c0b9ac4": {
     "article": {
       "aliases": [
