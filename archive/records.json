@@ -411,6 +411,25 @@
     "queued": "2026-12-12T02:02:30Z",
     "status": "pending"
   },
+  "13cebf7182138d8b92111a57a29ea08b": {
+    "article": {
+      "aliases": [
+        "13cebf7182138d8b92111a57a29ea08b"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Español",
+      "title": "'La bola negra', un fenómeno sin precedentes: el gran hito de los Javis corona el agitado y controvertido año lorquiano",
+      "url": "https://www.elespanol.com/el-cultural/cine/20261228/bola-negra-fenomeno-sin-precedentes-gran-hito-javis-corona-agitado-controvertido-ano-lorquiano/1003744494982_0.html"
+    },
+    "status": "pending"
+  },
   "142b78a0d5ccc8cebf01a50a57cc555a": {
     "article": {
       "aliases": [
@@ -632,6 +651,23 @@
     },
     "issue": 90,
     "queued": "2026-12-20T13:12:29Z",
+    "status": "pending"
+  },
+  "1e445b7a115b12b2a2356f82ca713766": {
+    "article": {
+      "aliases": [
+        "1e445b7a115b12b2a2356f82ca713766"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "INFORMACION",
+      "title": "Ian Gibson, de 'La bola negra' a la España actual: \"Lorca estaría destrozado pensando que España podría retroceder\"",
+      "url": "https://www.informacion.es/cultura/2026/12/27/ian-gibson-bola-negra-lorca-los-javis-goya-oscar-137849099.html"
+    },
     "status": "pending"
   },
   "232e9ad2ef8bbb35c1ac7139f2b54149": {
@@ -974,6 +1010,21 @@
       "url": "https://es.euronews.com/2026/12/15/la-bola-negra-lidera-los-goya-2027-con-20-nominaciones"
     },
     "status": "excluded"
+  },
+  "30be536504a9a0bcb8eef21631f92f07": {
+    "article": {
+      "aliases": [
+        "30be536504a9a0bcb8eef21631f92f07"
+      ],
+      "category": "direccion-y-guion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Opinión de Murcia",
+      "title": "Ian Gibson analiza en esta entrevista el fenómeno de ‘La bola negra’ y la figura de Lorca en la España actual",
+      "url": "https://www.laopiniondemurcia.es/cultura/2026/12/27/entrevista-ian-gibson-hispanista-video-137849079.html"
+    },
+    "status": "duplicate"
   },
   "3115c725d3c4ea6969c03789aac6f821": {
     "article": {
@@ -1558,6 +1609,21 @@
     "queued": "2026-12-23T13:24:44Z",
     "status": "pending"
   },
+  "5b8fd60b6ed6c860a3eb1ccc0ded0ac7": {
+    "article": {
+      "aliases": [
+        "5b8fd60b6ed6c860a3eb1ccc0ded0ac7"
+      ],
+      "category": "direccion-y-guion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Nueva España",
+      "title": "Ian Gibson analiza en esta entrevista el fenómeno de ‘La bola negra’ y la figura de Lorca en la España actual",
+      "url": "https://www.lne.es/cultura/2026/12/27/entrevista-ian-gibson-hispanista-video-137849070.html"
+    },
+    "status": "pending"
+  },
   "5c477fb29390cbdf7ba7ba879f30d042": {
     "article": {
       "aliases": [
@@ -1702,6 +1768,25 @@
     },
     "issue": 31,
     "queued": "2026-12-11T02:04:57Z",
+    "status": "pending"
+  },
+  "693c87c6c495c208232a7186ab948255": {
+    "article": {
+      "aliases": [
+        "693c87c6c495c208232a7186ab948255"
+      ],
+      "category": "reparto",
+      "people": [
+        "Los Javis",
+        "Guitarricadelafuente",
+        "Miguel Bernardeau"
+      ],
+      "published": "2026-11-24T14:27:47+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Esquire",
+      "title": "Miguel Bernardeau: \"Me siento muy agobiado cuando se me define, cuando solo soy una cosa\"",
+      "url": "https://www.esquire.com/es/actualidad/cine/a74504493/miguel-bernardeau-entrevista-la-bola-negra-los-javis-guitarricadelafuente/"
+    },
     "status": "pending"
   },
   "6a9fb2dc99404b9f3c1d7104fd928f45": {
@@ -2784,6 +2869,24 @@
     },
     "status": "excluded"
   },
+  "a264c7caa02adf76ad04e8c78ff82a7b": {
+    "article": {
+      "aliases": [
+        "a264c7caa02adf76ad04e8c78ff82a7b"
+      ],
+      "category": "reparto",
+      "people": [
+        "Los Javis",
+        "Milo Quifes"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Diario Que! on MSN",
+      "title": "La bola negra lleva a Milo Quifes de un gimnasio a los Goya tras seis meses aprendiendo piano",
+      "url": "https://www.msn.com/es-es/noticias/otras/la-bola-negra-lleva-a-milo-quifes-de-un-gimnasio-a-los-goya-tras-seis-meses-aprendiendo-piano/ar-AA2kr10P"
+    },
+    "status": "pending"
+  },
   "a30a2df23d78f3f5ac9a02cb19a3636b": {
     "article": {
       "aliases": [
@@ -2819,6 +2922,24 @@
     },
     "issue": 32,
     "queued": "2026-12-11T02:04:58Z",
+    "status": "pending"
+  },
+  "a78625084b7cdd2030456c6f3ba1cb76": {
+    "article": {
+      "aliases": [
+        "a78625084b7cdd2030456c6f3ba1cb76"
+      ],
+      "category": "reparto",
+      "people": [
+        "Los Javis",
+        "Penélope Cruz"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "okdiario",
+      "title": "Un profesor de Historia explica la escena de Penélope Cruz en ‘La bola negra’: «Es una representación real»",
+      "url": "https://okdiario.com/cool/television/profesor-historia-explica-escena-penelope-cruz-bola-negra-representacion-real-21311788"
+    },
     "status": "pending"
   },
   "a9bb9ce4794f826984e0a9221c44fb42": {
@@ -3393,6 +3514,23 @@
     },
     "issue": 120,
     "queued": "2026-12-25T01:28:47Z",
+    "status": "pending"
+  },
+  "d090169d7097ca2a7269650c093820e3": {
+    "article": {
+      "aliases": [
+        "d090169d7097ca2a7269650c093820e3"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Woman Madame Figaro",
+      "title": "La prensa francesa lanza un dardo a Almodóvar por 'La bola negra': \"La película que nunca consiguió hacer\"",
+      "url": "https://woman.elperiodico.com/celebrities/prensa-francesa-lanza-dardo-almodovar-bola-negra-137825435"
+    },
     "status": "pending"
   },
   "d1b3c58c530edeb765a47a523cf1b78a": {
@@ -4160,6 +4298,24 @@
     "issue": 20,
     "queued": "2026-12-08T13:41:53Z",
     "status": "pending"
+  },
+  "f900f09e949e31adad6a7242531342f7": {
+    "article": {
+      "aliases": [
+        "f900f09e949e31adad6a7242531342f7"
+      ],
+      "category": "reparto",
+      "people": [
+        "Los Javis",
+        "Milo Quifes"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Diario Que! on MSN",
+      "title": "La bola negra lleva a Milo Quifes de un gimnasio a los Goya tras seis meses aprendiendo piano",
+      "url": "https://www.msn.com/es-es/entretenimiento/celebridades/la-bola-negra-lleva-a-milo-quifes-de-un-gimnasio-a-los-goya-tras-seis-meses-aprendiendo-piano/ar-AA2kr10P"
+    },
+    "status": "duplicate"
   },
   "f9295575a35fccf0aa7d2095cdaf113c": {
     "article": {
