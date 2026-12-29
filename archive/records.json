@@ -1242,6 +1242,23 @@
     },
     "status": "excluded"
   },
+  "40270ad8aff1e062d60224b4b6d9784d": {
+    "article": {
+      "aliases": [
+        "40270ad8aff1e062d60224b4b6d9784d"
+      ],
+      "category": "musica-y-cuerpo",
+      "people": [
+        "Raül Refree"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "eldiariodemadrid",
+      "title": "El Prado desvela las pinturas que inspiran el universo de 'La bola negra' en un vídeo con música de Raül Refree",
+      "url": "https://www.eldiariodemadrid.es/cultura/prado-desvela-pinturas-que-inspiran-universo-bola-negra-video-musica-raul-refree/20261229131805150340.html"
+    },
+    "status": "pending"
+  },
   "418cfd203db75335be99c2cae7b9d94e": {
     "article": {
       "aliases": [
@@ -1315,6 +1332,23 @@
     },
     "issue": 135,
     "queued": "2026-12-28T13:30:25Z",
+    "status": "pending"
+  },
+  "448c540ff75310396577dcf286617e1a": {
+    "article": {
+      "aliases": [
+        "448c540ff75310396577dcf286617e1a"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Vanitatis",
+      "title": "'La bola negra' despliega su universo en Madrid con una exposición gratuita en plena carrera hacia los Oscar",
+      "url": "https://www.vanitatis.elconfidencial.com/estilo/ocio/2026-12-29/la-bola-negra-exposicion-gratuita-madrid_4495416/"
+    },
     "status": "pending"
   },
   "466b9884773e6315f1270f49cb0e4d83": {
@@ -2483,6 +2517,23 @@
     "queued": "2026-12-19T13:07:12Z",
     "status": "pending"
   },
+  "8f075de50292f287543ba8e221c4b2b3": {
+    "article": {
+      "aliases": [
+        "8f075de50292f287543ba8e221c4b2b3"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "ABC",
+      "title": "Llega 'La bola negra' a las plataformas de España: cuándo y dónde se podrá ver la película de Los Javis precandidata a los Oscar en cinco categorías",
+      "url": "https://www.abc.es/play/cine/noticias/llega-bola-negra-plataformas-espana-cuando-donde-podra-ver-pelicula-javis-20261229070000-nt.html"
+    },
+    "status": "pending"
+  },
   "8f86e361ff7971590baa107ce198acc6": {
     "article": {
       "aliases": [
@@ -2653,6 +2704,23 @@
     "queued": "2026-12-07T15:45:18Z",
     "reviewer": "yoshiki412997",
     "status": "rejected"
+  },
+  "930991db74b3c13c2667e775b7ecd02c": {
+    "article": {
+      "aliases": [
+        "930991db74b3c13c2667e775b7ecd02c"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Razón on MSN",
+      "title": "La bola negra protagonizará las campanadas de Atresmedia en un guiño a su estreno en Movistar Plus",
+      "url": "https://www.msn.com/es-es/entretenimiento/tv/la-bola-negra-protagonizar%C3%A1-las-campanadas-de-atresmedia-en-un-gui%C3%B1o-a-su-estreno-en-movistar-plus/ar-AA2kwHPV"
+    },
+    "status": "pending"
   },
   "938ecb1841a3417b6cebaaa6688d1ff3": {
     "article": {
