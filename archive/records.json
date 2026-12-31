@@ -1545,6 +1545,21 @@
     },
     "status": "duplicate"
   },
+  "48e1e81442fd11603d98e2fa6295f892": {
+    "article": {
+      "aliases": [
+        "48e1e81442fd11603d98e2fa6295f892"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-31T04:30:01+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "EL PAÍS",
+      "title": "‘La bola negra’ llega este 1 de enero a Movistar Plus tras batir récord de taquilla en España",
+      "url": "https://elpais.com/television/2026-12-31/la-bola-negra-llega-este-1-de-enero-a-movistar-plus-tras-batir-record-de-taquilla-en-espana.html"
+    },
+    "status": "excluded"
+  },
   "494574a8113459bf9422b9573a7bb725": {
     "article": {
       "aliases": [
@@ -2609,6 +2624,25 @@
     },
     "status": "duplicate"
   },
+  "890f78c21aa44a918a2596cfde2111e4": {
+    "article": {
+      "aliases": [
+        "890f78c21aa44a918a2596cfde2111e4"
+      ],
+      "category": "fotografia-y-arte",
+      "people": [
+        "Los Javis",
+        "Penélope Cruz",
+        "Ana López Cobos"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Revista SEMANA",
+      "title": "Ana López Cobos, diseñadora de vestuario de 'La bola negra': \"Para las escenas de Penélope Cruz en la película de Los Javis me inspiré en las mujeres de negocios de las ...",
+      "url": "https://www.semana.es/corazon/ana-lopez-cobos-disenadora-vestuario-bola-negra-para-escenas-penelope-cruz-pelicula-javis-me-inspire-mujeres-negocios-primeras-decadas-siglo-xx_2824486"
+    },
+    "status": "pending"
+  },
   "8930141fb69298129ddcb8c7781d1621": {
     "article": {
       "aliases": [
@@ -3327,6 +3361,24 @@
       "url": "https://www.elmundo.es/cultura/cine/2026/12/15/6b21054de4d4d8152b8b458c.html"
     },
     "status": "excluded"
+  },
+  "a45ec0b4ef7abf452a7208402824939b": {
+    "article": {
+      "aliases": [
+        "a45ec0b4ef7abf452a7208402824939b"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Penélope Cruz"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Vanguardia on MSN",
+      "title": "Los Javis subastan objetos clave de 'La bola negra' por una causa solidaria: del soneto de Lorca a las postales de Penélope Cruz",
+      "url": "https://www.msn.com/es-es/entretenimiento/cine/los-javis-subastan-objetos-clave-de-la-bola-negra-por-una-causa-solidaria-del-soneto-de-lorca-a-las-postales-de-pen%C3%A9lope-cruz/ar-AA2kGCGE"
+    },
+    "status": "pending"
   },
   "a6ae99974d4db22a7f18a51cd4d333cb": {
     "article": {
@@ -4543,6 +4595,21 @@
     "queued": "2026-12-14T14:19:10Z",
     "status": "pending"
   },
+  "e9e5bb0351bf2ec3b25a4d4e44cf861e": {
+    "article": {
+      "aliases": [
+        "e9e5bb0351bf2ec3b25a4d4e44cf861e"
+      ],
+      "category": "direccion-y-guion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Provincia - Diario de Las Palmas",
+      "title": "Ian Gibson analiza en esta entrevista el fenómeno de ‘La bola negra’ y la figura de Lorca en la España actual",
+      "url": "https://www.laprovincia.es/cultura/2026/12/27/entrevista-ian-gibson-hispanista-video-137849075.html"
+    },
+    "status": "duplicate"
+  },
   "ea0ad7baa697e28f67bd7b518b86d307": {
     "article": {
       "aliases": [
@@ -4693,6 +4760,24 @@
       "url": "https://www.mundiario.com/cineseries/bola-negra-logra-5-preselecciones-oscar-suma-20-nominaciones-goya/20261216001430458624.html"
     },
     "status": "excluded"
+  },
+  "f112ee8edde87ae88b22f249d48e723c": {
+    "article": {
+      "aliases": [
+        "f112ee8edde87ae88b22f249d48e723c"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Universo",
+      "title": "‘La bola negra’ supera a ‘Lo imposible’ y se convierte en la segunda película española más taquillera de la historia",
+      "url": "https://www.eluniverso.com/entretenimiento/cine-y-television/la-bola-negra-supera-a-lo-imposible-y-se-convierte-en-la-segunda-pelicula-espanola-mas-taquillera-de-la-historia-nota/"
+    },
+    "status": "pending"
   },
   "f19f7797bda818391c3cb4788c1b6d03": {
     "article": {
