@@ -1251,6 +1251,23 @@
     },
     "status": "excluded"
   },
+  "3731908002b69d1de81afbaf41ed810d": {
+    "article": {
+      "aliases": [
+        "3731908002b69d1de81afbaf41ed810d"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": "2026-12-30T16:38:24+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 UK Film Critics Association (UKFCA) Winners",
+      "url": "https://nextbestpicture.com/the-2026-uk-film-critics-association-ukfca-winners/"
+    },
+    "status": "excluded"
+  },
   "3933802e2ab9d470e5cfb741fde9ea31": {
     "article": {
       "aliases": [
@@ -1675,6 +1692,24 @@
     },
     "status": "excluded"
   },
+  "522015bca5be67e1996d407736564021": {
+    "article": {
+      "aliases": [
+        "522015bca5be67e1996d407736564021"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Independiente",
+      "title": "'La bola negra' acaba 2026 superando a 'Lo imposible' y ya es la segunda película española más taquillera de la historia",
+      "url": "https://www.elindependiente.com/tendencias/cine/2026/12/30/la-bola-negra-acaba-2026-superando-a-lo-imposible-y-ya-es-la-segunda-pelicula-espanola-mas-taquillera-de-la-historia/"
+    },
+    "status": "pending"
+  },
   "53695b2f9dc49a118d08c97c139cd433": {
     "article": {
       "aliases": [
@@ -1971,6 +2006,21 @@
       "url": "https://www.semana.es/corazon/bola-negra-javis-cada-vez-mas-cerca-oscar-entrar-cinco-shortlist-incluida-mejor-pelicula-internacional-mismo-dia-que-arrasa-20-nominaciones-goya_2823829"
     },
     "status": "excluded"
+  },
+  "6793a6a61cd3215757efe28fd2eea923": {
+    "article": {
+      "aliases": [
+        "6793a6a61cd3215757efe28fd2eea923"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-30T18:37:20+00:00",
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "RTVE",
+      "title": "'La bola negra' se convierte en la segunda película española más taquillera de la historia al superar a 'Lo imposible'",
+      "url": "https://www.rtve.es/noticias/20261230/bola-negra-se-convierte-segunda-pelicula-espanola-mas-taquillera-historia-superar-a-imposible/17379637.shtml"
+    },
+    "status": "pending"
   },
   "67bf02e6051e8885cddefcb914e856cb": {
     "article": {
@@ -2908,6 +2958,21 @@
     "queued": "2026-12-29T13:24:33Z",
     "status": "pending"
   },
+  "932da5065d3f8b2069740c38bcd9adc8": {
+    "article": {
+      "aliases": [
+        "932da5065d3f8b2069740c38bcd9adc8"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Agencia EFE",
+      "title": "‘La bola negra’ se convierte en la segunda película española más taquillera de la historia",
+      "url": "https://efe.com/cultura/2026-12-30/bola-negra-segunda-pelicula-espanola-taquillera-historia/"
+    },
+    "status": "pending"
+  },
   "938ecb1841a3417b6cebaaa6688d1ff3": {
     "article": {
       "aliases": [
@@ -3102,6 +3167,21 @@
       "source": "Next Best Picture",
       "title": "The 2026 Utah Film Critics Association (UFCA) Nominations",
       "url": "https://nextbestpicture.com/the-2026-utah-film-critics-association-ufca-nominations/"
+    },
+    "status": "excluded"
+  },
+  "9e0e1e28429e208ef8907122fbc449c9": {
+    "article": {
+      "aliases": [
+        "9e0e1e28429e208ef8907122fbc449c9"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "eldistrito",
+      "title": "La bola negra supera a Lo imposible y alcanza los 42,4 millones de euros en taquilla",
+      "url": "https://eldistrito.es/la-bola-negra-segunda-pelicula-espanola-taquilla/"
     },
     "status": "excluded"
   },
@@ -3415,6 +3495,25 @@
     },
     "issue": 62,
     "queued": "2026-12-16T13:21:57Z",
+    "status": "pending"
+  },
+  "b69801b1ce4fbf93213a0be296c577d6": {
+    "article": {
+      "aliases": [
+        "b69801b1ce4fbf93213a0be296c577d6"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL MUNDO",
+      "title": "'La bola negra' supera a 'Lo imposible' y ya es la segunda película española más taquillera de la historia",
+      "url": "https://www.elmundo.es/cultura/cine/2026/12/30/6b353d2821efa023508b4582.html"
+    },
     "status": "pending"
   },
   "b72fdf17519f2c0a0541595897a34f15": {
