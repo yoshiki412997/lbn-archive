@@ -1858,6 +1858,21 @@
     "queued": "2026-12-19T13:07:11Z",
     "status": "pending"
   },
+  "5af3c10a0f78873dc98b87a9148f5f27": {
+    "article": {
+      "aliases": [
+        "5af3c10a0f78873dc98b87a9148f5f27"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "EL PAÍS",
+      "title": "Ya tienes plan de Año Nuevo: ‘La bola negra’ se estrena en exclusiva en Movistar Plus+",
+      "url": "https://elpais.com/escaparate/estilo-de-vida/la-bola-negra-estreno-movistar-plus.html"
+    },
+    "status": "pending"
+  },
   "5b5b6c73f1cfd36eda6e0db6e5b4a5e3": {
     "article": {
       "aliases": [
@@ -2483,6 +2498,23 @@
     },
     "issue": 57,
     "queued": "2026-12-16T13:21:53Z",
+    "status": "pending"
+  },
+  "800e0b635445769518828cccb69846bc": {
+    "article": {
+      "aliases": [
+        "800e0b635445769518828cccb69846bc"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Okdiario on MSN",
+      "title": "A qué hora se estrena ‘La bola negra’ en Movistar: reparto y todo lo que debes saber de la película de Los Javis",
+      "url": "https://www.msn.com/es-es/entretenimiento/cine/a-qu%C3%A9-hora-se-estrena-la-bola-negra-en-movistar-reparto-y-todo-lo-que-debes-saber-de-la-pel%C3%ADcula-de-los-javis/ar-AA2kIwo9"
+    },
     "status": "pending"
   },
   "8200c485f08da0c29170895d26673403": {
@@ -3174,6 +3206,25 @@
     },
     "status": "excluded"
   },
+  "9bab14b1502a6c8c2a09234e7165eef8": {
+    "article": {
+      "aliases": [
+        "9bab14b1502a6c8c2a09234e7165eef8"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Guitarricadelafuente",
+        "Penélope Cruz"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Los Lunes Seriéfilos",
+      "title": "[Noticias] Movistar Plus abre 2027 con el estreno de ‘La Bola Negra’",
+      "url": "https://www.loslunesseriefilos.com/2027/01/la-bola-negra-estreno-movistar-plus.html"
+    },
+    "status": "pending"
+  },
   "9c4bd3a58bbf3de4f4c302d1258d147b": {
     "article": {
       "aliases": [
@@ -3534,6 +3585,23 @@
     },
     "issue": 75,
     "queued": "2026-12-18T01:23:25Z",
+    "status": "pending"
+  },
+  "b3d9ba4af163c71560189e0d9e46e9e7": {
+    "article": {
+      "aliases": [
+        "b3d9ba4af163c71560189e0d9e46e9e7"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "ABC",
+      "title": "Llega hoy 'La bola negra' a las plataformas de España: dónde se puede ver la película de Los Javis precandidata a los Oscar en cinco categorías",
+      "url": "https://www.abc.es/play/cine/noticias/llega-hoy-bola-negra-plataformas-puede-ver-20270101070000-nt.html"
+    },
     "status": "pending"
   },
   "b4496cf4ebac5e9ac670d4ce6b933fd3": {
@@ -4757,6 +4825,23 @@
     },
     "issue": 67,
     "queued": "2026-12-17T01:24:34Z",
+    "status": "pending"
+  },
+  "efe577929259533ad246727a0d101371": {
+    "article": {
+      "aliases": [
+        "efe577929259533ad246727a0d101371"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Razón",
+      "title": "La bola negra llega al streaming: ¿en qué plataforma puedes verla?",
+      "url": "https://www.larazon.es/cultura/la-bola-negra-llega-al-streaming-en-que-plataforma-puedes-verla_202701016b362ee8187d0d4959c5344e.html"
+    },
     "status": "pending"
   },
   "eff63ecce714ddae1d58dcd6d1adc894": {
