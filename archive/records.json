@@ -505,6 +505,21 @@
     "queued": "2026-12-09T14:09:03Z",
     "status": "pending"
   },
+  "1638bef8aa6cf8c2f99ee692fba1c9f5": {
+    "article": {
+      "aliases": [
+        "1638bef8aa6cf8c2f99ee692fba1c9f5"
+      ],
+      "category": "direccion-y-guion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Mujer Hoy",
+      "title": "Manuel Francisco Reina, escritor e investigador sobre García Lorca: «Hay una pequeña cosita que es lo único que sí me enerva de 'La bola negra'»",
+      "url": "https://www.mujerhoy.com/placeres/cultura/manuel-francisco-reina-escritor-investigador-federico-garcia-lorca-bola-negra-20261230070000-nt.html"
+    },
+    "status": "pending"
+  },
   "178f099628942e8f821bd2012a64078c": {
     "article": {
       "aliases": [
@@ -2281,6 +2296,21 @@
       "source": "20 minutos on MSN",
       "title": "Premios Forqué 2026: dónde ver la gala de premios con 'La bola negra' como favorita",
       "url": "https://www.msn.com/es-es/entretenimiento/premios/premios-forqu%C3%A9-2026-d%C3%B3nde-ver-la-gala-de-premios-con-la-bola-negra-como-favorita/ar-AA2jRleM"
+    },
+    "status": "excluded"
+  },
+  "7926b005cf3e4edf48e56d607d7da357": {
+    "article": {
+      "aliases": [
+        "7926b005cf3e4edf48e56d607d7da357"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": "2026-12-31T17:12:39+00:00",
+      "reason": "Routine news, listings or publicity signals in the headline.",
+      "source": "Next Best Picture",
+      "title": "The 2026 New Jersey Film Critics Circle (NJFCC) Winners",
+      "url": "https://nextbestpicture.com/the-2026-new-jersey-film-critics-circle-njfcc-winners/"
     },
     "status": "excluded"
   },
