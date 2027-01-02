@@ -377,6 +377,21 @@
     },
     "status": "excluded"
   },
+  "106dd8a4c68efa410eae52e0f735ccee": {
+    "article": {
+      "aliases": [
+        "106dd8a4c68efa410eae52e0f735ccee"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Okdiario on MSN",
+      "title": "Final explicado de ‘La bola negra’: qué significa la escena de la nieve y los esquiadores",
+      "url": "https://www.msn.com/es-es/noticias/otras/final-explicado-de-la-bola-negra-qu%C3%A9-significa-la-escena-de-la-nieve-y-los-esquiadores/ar-AA2kKkHi"
+    },
+    "status": "pending"
+  },
   "1282c9e49e081ac45a53a7303140dda7": {
     "article": {
       "aliases": [
@@ -505,6 +520,21 @@
     "queued": "2026-12-09T14:09:03Z",
     "status": "pending"
   },
+  "14e0b67c10700eede4ef014fc3a713d2": {
+    "article": {
+      "aliases": [
+        "14e0b67c10700eede4ef014fc3a713d2"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Okdiario",
+      "title": "Final explicado de ‘La bola negra’: qué significa la escena de la nieve y los esquiadores",
+      "url": "https://okdiario.com/cool/television/final-explicado-bola-negra-que-significa-escena-nieve-esquiadores-21493443"
+    },
+    "status": "duplicate"
+  },
   "1638bef8aa6cf8c2f99ee692fba1c9f5": {
     "article": {
       "aliases": [
@@ -593,6 +623,21 @@
       "url": "https://elpais.com/expres/2026-12-16/la-bola-negra-arrasa-en-las-nominaciones-de-los-goya-y-su-camino-a-por-el-oscar-esta-cada-vez-mas-despejado.html"
     },
     "status": "excluded"
+  },
+  "1a3c801618b6484ca6a5917a6cf47e93": {
+    "article": {
+      "aliases": [
+        "1a3c801618b6484ca6a5917a6cf47e93"
+      ],
+      "category": "produccion",
+      "people": [],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "eldistrito",
+      "title": "La bola negra llega hoy a Movistar Plus: cómo ver la película española que aspira a cinco Oscar",
+      "url": "https://eldistrito.es/la-bola-negra-movistar-plus-estreno-oscar/"
+    },
+    "status": "pending"
   },
   "1a65c9b67f7f71fb62292753699304b0": {
     "article": {
@@ -1301,6 +1346,23 @@
       "url": "https://cadenaser.com/nacional/2026/12/04/la-bola-negra-logra-11-nominaciones-a-los-critics-choice-empatada-con-dune-y-solo-por-detras-de-la-odisea-cadena-ser/"
     },
     "status": "excluded"
+  },
+  "3b8f7ca58d90b6908845113141d22504": {
+    "article": {
+      "aliases": [
+        "3b8f7ca58d90b6908845113141d22504"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "20 minutos",
+      "title": "Denis Villeneuve ('Dune') se rinde ante los Javis tras ver 'La bola negra': \"Pensar que he podido ser una inspiración es un halago\"",
+      "url": "https://www.20minutos.es/cinemania/noticias/denis-villeneuve-dune-se-rinde-ante-los-javis-tras-ver-bola-negra-pensar-que-he-podido-ser-una-inspiracion-es-un-halago_7078334_0.html"
+    },
+    "status": "duplicate"
   },
   "3c823586720a3afeea1543f89918470a": {
     "article": {
@@ -2019,6 +2081,23 @@
     },
     "issue": 44,
     "queued": "2026-12-15T02:03:25Z",
+    "status": "pending"
+  },
+  "616d22466213df964594dbc182c1e0d6": {
+    "article": {
+      "aliases": [
+        "616d22466213df964594dbc182c1e0d6"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "El Periódico",
+      "title": "'La bola negra' es la película más vista de 2026 en España, por delante de 'Spider-Man' y 'La Odisea'",
+      "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261231/bola-negra-pelicula-vista-2026-137964591"
+    },
     "status": "pending"
   },
   "6524bf6b9e7fab4961532cc8b85431fa": {
