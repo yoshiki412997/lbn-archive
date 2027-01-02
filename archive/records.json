@@ -1735,6 +1735,23 @@
     "queued": "2026-12-20T13:12:29Z",
     "status": "pending"
   },
+  "4e87efc63119a258a83017696ecf0f1f": {
+    "article": {
+      "aliases": [
+        "4e87efc63119a258a83017696ecf0f1f"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Vanity Fair España",
+      "title": "Anne Hathaway pide trabajar con los Javis: “Vi La bola negra y me pareció increíble, así que, los Javis, por favor”",
+      "url": "https://www.revistavanityfair.es/articulos/anne-hathaway-pide-trabajar-con-los-javis-bola-negra"
+    },
+    "status": "pending"
+  },
   "4ef914919ade76557d93bdb788c41b89": {
     "article": {
       "aliases": [
@@ -4997,6 +5014,24 @@
     "queued": "2026-12-31T13:19:41Z",
     "status": "pending"
   },
+  "f1640055bf688b36ea7d4eb55bd2b9b7": {
+    "article": {
+      "aliases": [
+        "f1640055bf688b36ea7d4eb55bd2b9b7"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis",
+        "Penélope Cruz"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "Telecinco",
+      "title": "El universo de 'La bola negra' de Los Javis, en Barcelona: de la escultura de San Sebastián al vestuario de Penélope Cruz",
+      "url": "https://www.telecinco.es/noticias/catalunya/20270102/bola-negra-javis-barcelona-escultura-san-sebastian-vestuario-penelope-cruz_18_021060980.html"
+    },
+    "status": "pending"
+  },
   "f19f7797bda818391c3cb4788c1b6d03": {
     "article": {
       "aliases": [
@@ -5243,6 +5278,23 @@
       "url": "https://www.abc.es/play/cine/bola-negra-triunfa-nominaciones-globos-oro-optara-20261207142151-nt.html"
     },
     "status": "excluded"
+  },
+  "fb506b77c3a553cbbce098482637b469": {
+    "article": {
+      "aliases": [
+        "fb506b77c3a553cbbce098482637b469"
+      ],
+      "category": "direccion-y-guion",
+      "people": [
+        "Los Javis"
+      ],
+      "published": null,
+      "reason": "Film relevance detected. Confirm the article’s research value and suggested category.",
+      "source": "La Razón",
+      "title": "La razón por la que 'La bola negra' ha tardado un mes más en llegar al streaming en España",
+      "url": "https://www.larazon.es/television/razon-que-bola-negra-tardado-mes-mas-llegar-streaming-espana_202701026b354594a7447d0a78cf21cc.html"
+    },
+    "status": "pending"
   },
   "fc2d8ac9a20ecf4cf4aa26c31dd0d1e8": {
     "article": {
